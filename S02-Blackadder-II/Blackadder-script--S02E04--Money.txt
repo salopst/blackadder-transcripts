@@ -1,13 +1,19 @@
-Blackadder II, Episode 4 - Money
-Black Adder II, Episode 4
+Title:      Blackadder II: Episode 4: Money
+Credit:     written by
+Author:     Richard Curtis AND Ben Elton
+Credit:     directed by
+Director:   Mandie Fletcher
+Source:
+Notes:      
+            UNOFFICIAL TRANSCRIPTION FROM AIRED SHOW
+            Orignal air date:   5 February 1986
+Copyright:  (c) 1986, British Broadcasting Corporation
 
-Money
+The president of the Bank of the Black Monks calls upon Blackadder in order to collect a £1000 debt.
 
----------------------------------------------------------------------------
+====
 
-
-        [In Edmund's bedroom, Edmund is asleep. Beside his head is a pair
-         of feet. The owner of the feet is named Mollie.]
+[In Edmund's bedroom, Edmund is asleep. Beside his head is a pair of feet. The owner of the feet is named Molly.]
 
 [knock at door]
 
@@ -32,27 +38,27 @@ Baldrick: No, he's a priest.
 
 Edmund: Tell him I'm jewish.
 
-Mollie: (pushing herself out from beneath the covers at the foot of the bed)
+Molly: (pushing herself out from beneath the covers at the foot of the bed)
         Aren't you going to introduce me, then?
 
 Edmund: What?
 
-Mollie: Aren't you going to introduce me to your friend?
+Molly: Aren't you going to introduce me to your friend?
 
 Edmund: Oh very well, but I think you're making a terrible mistake. Baldrick,
         I'm delighted to introduce you to ... I'm sorry, I've forgotten your
         name.
 
-Mollie: Mollie!
+Molly: Molly!
 
-Edmund: Of course, Mollie. Baldrick, this is Mollie, a dear friend of mine.
+Edmund: Of course, Molly. Baldrick, this is Molly, a dear friend of mine.
 
-Mollie: I'm not dear. I'm very reasonable actually, Baldrick. Most girls
+Molly: I'm not dear. I'm very reasonable actually, Baldrick. Most girls
         would charge an extra sixpence for all the horrible things he wants
         to do.
 
-Edmund: Alright, alright. Baldrick, this is Mollie, an inexpensive prostitute.
-        Mollie, this is Baldrick, a pointless peasant. Now let me get some
+Edmund: Alright, alright. Baldrick, this is Molly, an inexpensive prostitute.
+        Molly, this is Baldrick, a pointless peasant. Now let me get some
         sleep.
 
 Baldrick: Well, what about this priest?
@@ -64,9 +70,9 @@ Edmund: Tell him to take his sacred backside out of here, and what's more, if
 
 Baldrick: Yes, My Lord.
 
-Mollie: (sweetly) Bye, Baldrick!
+Molly: (sweetly) Bye, Baldrick!
 
-Baldrick: (just as so) Bye bye, Mollie!
+Baldrick: (just as so) Bye bye, Molly!
 
 Edmund: Get out; go on! (Baldrick leaves) You're a one, aren't you? When you
         should be whispering sweet conversational nothings like "Goodness me,
@@ -74,7 +80,7 @@ Edmund: Get out; go on! (Baldrick leaves) You're a one, aren't you? When you
         between the sheets," you don't say a word, but enter the Creature
         From The Black Latrine and you won't stop jabbering.
 
-Mollie: He was treating me like a human being.
+Molly: He was treating me like a human being.
 
 Edmund: Look, if I had wanted a lecture on the rights of Man, I would have
         gone to bed with Martin Luther.
@@ -122,19 +128,19 @@ Bishop: That's no concern of mine. The debt is now due. Failure to pay back
         a loan is a sin, and we Black Monks, we HATE SIN!
 
 [Bishop lifts up the sheets, revealing that Edmund -- dressed in a brief
-black loincloth -- is in bed with Mollie.]
+black loincloth -- is in bed with Molly.]
 
 Edmund: Ah. Erm, Your Grace, may introduce my mother ...  Mother, this is--
 
-Bishop: (recognises Mollie) Good morning, my dear! (sits on the bed) I hope
+Bishop: (recognises Molly) Good morning, my dear! (sits on the bed) I hope
         you haven't forgotten our appointment.
 
-Mollie: (sweetly) Of course not, Pumpy!
+Molly: (sweetly) Of course not, Pumpy!
 
 Bishop: You know, I have a mind, my pretty, to play "Nuns and Novices," so
         don't forget your wimple.
 
-Mollie: OK!
+Molly: OK!
 
 Bishop: (to Edmund) And, as for you, you come with me.
 
@@ -161,7 +167,7 @@ Edmund: (stands; the beggar grabs onto his leg; he tries to shake him off as
         he speaks) Erm, yes, yes indeed. But, tell me, Bishop, let me just
         test the water here, so to speak. Erm, supposing I was to say to you
         something like, "I'm a close friend of the Queen's, and I think she'd
-        be very interested to hear about you and Mollie and the wimple, so
+        be very interested to hear about you and Molly and the wimple, so
         why don't we just call it quits, eh, Fatso?"
 
 Bishop: I would say, firstly, "The Queen would not believe you," and,
@@ -948,6 +954,9 @@ Percy: (speaks weakly) Hello. (shakes Bishop's hand) It was lovely working
          still eludes him as he half dances, half runs down the path, into
          the distance.]
 
+CREDITS/THEME SONG
+THE BALLAD OF BLACKADDER THE BANKRUPT
+
 Edmund Blackadder                       Take heed the moral of this tale
 ROWAN ATKINSON                         Be not a borrower or lender
 
@@ -969,7 +978,7 @@ PATSY BYRNE                            Who gives a toss?  No-one.
 Bishop of Bath & Wells
 RONALD LACEY
 
-Mollie
+Molly
 CASSIE STUART
 
 Mrs. Pants
@@ -989,7 +998,6 @@ PIERS IBBOTSON
 
 Mr. Pants
 BARRY CRAINE
-
 
 Music by
 HOWARD GOODALL
@@ -1036,15 +1044,14 @@ PRUE SAENGER
 Designer
 ANTONY THORPE
 
-
 Director
 MANDIE FLETCHER
-
 
 Producer
 JOHN LLOYD
 
-(C) BBC MCMLXXXV A.D.
+-------------------------------------------------------------------------------
+        (C) BBC MCMLXXXV A.D.
 
 
-T h e   E n d
+        T h e   E n d
