@@ -1,24 +1,36 @@
-Blackadder II - Episode 2 Head
-Black Adder II, Episode 2
+Title:      Blackadder II: Episode 2: Head
+Credit:     written by
+Author:     Richard Curtis AND Ben Elton
+Credit:     directed by
+Director:   Mandie Fletcher
+Source:
+Notes:      
+            UNOFFICIAL TRANSCRIPTION FROM AIRED SHOW
+            Orignal air date:   16 January 1986
+Copyright:  (c) 1986, British Broadcasting Corporation
 
-Head
+Edmund is "awarded" the post of Lord High Executioner, a position which frequently results in the loss of one's own head.
 
----------------------------------------------------------------------------
+====
 
-The Characters
---------------
-                BLACKADDER    =  BA
-                MELCHETT      =  M
-                QUEENY        =  Q
-                BALDRICK      =  B
-                NURSEY        =  N
-                PERCY         =  P
-                LADY FARROW   =  LF
-                MR. PLOPPY    =  MRP
-                MRS. PLOPPY   =  MRSP
+DRAMATIS PERSONAE
 
-SCENE 1  (Home of Edmund Blackadder)
--------
+EB:		EDMUND BLACKADDER       ROWAN ATKINSON
+B:		BALDRICK                TONY ROBINSON
+LP:		LORD PERCY              TIM MCINNERNY
+Q:		QUEEN ELIZABETH I       MIRANDA RICHARDSON
+M:		MELCHETT                STEPHEN FRY
+N:		NURSIE                  PATSY BYRNE
+LF:             LADY FARROW             HOLLY DE JONG
+EF:             EARL FARROW             PATRICK DUNCAN
+MRP:            MR. PLOPPY              BILL WALLIS
+MRSP:           MRS. PLOPPY             LINDA POLAN
+
+====
+
+SCENE 1  
+[HOME OF EDMUND BLACKADDER]
+
 BA:     Right Baldrick, let's try again shall we? This is called adding. If I
         have two beans, and then I add two more beans, what do I have?
 B:      Some beans.
