@@ -18,8 +18,8 @@ Trouble is in store for Edmund when the baby-eating Bishop of Bath and Wells dro
 
 ## Beer
 
-An embarassing incident with a turnip, an ostrich feather and a fantastically Puritan aunt leads to a right royal to-do in the Blackadder house-hold.
+An embarrassing incident with a turnip, an ostrich feather and a fantastically Puritan aunt leads to a right royal to-do in the Blackadder house-hold.
 
 ## Chains
 
-Edmund is slightly inconvenienced when a fat-headed German chamber-pot boxes him upin a chestful of iron-spikes and leaves him to play charades with a crazed Spanish interrogator...
+Edmund is slightly inconvenienced when a fat-headed German chamber-pot boxes him up in a chestful of iron spikes and leaves him to play charades with a crazed Spanish interrogator...
