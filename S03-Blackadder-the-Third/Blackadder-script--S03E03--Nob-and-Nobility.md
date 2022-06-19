@@ -5,7 +5,7 @@ Credit:     directed by
 Director:   Mandie Fletcher
 Source:     NULL
 Notes:      UNOFFICIAL TRANSCRIPTION FROM AIRED SHOW
-Orignal air date:   1 october 1987
+Original air date:   1 october 1987
 Copyright:  (c) 1987, British Broadcasting Corporation
 Summary:    Blackadder seeks to prove he's just as capable of rescuing people from France as The Scarlet Pimpernel.
 
