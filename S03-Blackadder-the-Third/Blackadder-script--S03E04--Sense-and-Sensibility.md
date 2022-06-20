@@ -11,8 +11,9 @@ Summary:    Following a failed assassination attempt, the Prince Regent hires tw
 
 # Blackadder III: Episode 4: Sense and Sensibility
 
-## DRAMATIS PERSONAE E: Edmund Blackadder
+## DRAMATIS PERSONAE
 
+E: Edmund Blackadder
 B: Baldrick
 G: Prince George
 M: Mrs. Miggins
