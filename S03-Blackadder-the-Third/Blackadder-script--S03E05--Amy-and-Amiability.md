@@ -1,0 +1,949 @@
+Title:      Blackadder III: Episode 5: Amy and Amiability
+Credit:     written by
+Author:     Richard Curtis AND Ben Elton
+Credit:     directed by
+Director:   Mandie Fletcher
+Source:     NULL
+Notes:      UNOFFICIAL TRANSCRIPTION FROM AIRED SHOW
+Original air date: 15 october 1987
+Copyright:   [C] 1987, British Broadcasting Corporation
+Summary:   When Blackadder discovers that the Prince Regent is completely broke, he devises a plan to restore his fortunes through marriage.
+
+# Blackadder III: Episode 5: Amy and Amiability
+
+## DRAMATIS PERSONAE
+
+E: Edmund Blackadder
+B: Baldrick
+G: Prince George
+M: Mrs. Miggins
+A:  Miss Amy Hardwood
+H:  Mr. Hardwood
+SC: Sally Cheapside
+DC: The Duke of Cheapside
+S:  The Shadow
+
+## SCENE 1: THE KITCHEN
+
+> Blackadder sits at breakfast and is overwhelmed by unfriendly mail. Baldrick is plucking a goose.
+
+**Blackadder**:
+Oh God! Bills, bills, bills. One is born, one runs up bills, one dies!
+
+And what have I got to show for it? Nothing. A butler's uniform and a slightly effeminate hairdo! Honestly Baldrick, I sometimes feel like a pelican - whichever way I turn, I've still got an enormous bill in front of me. Pass the biscuit barrel.  [BALDRICK DOES SO] Let's see what's in the kitty shall we?  [SHAKES OUT A FEW COINS] Ninepence! Oh God, what are we going to do?
+
+**Baldrick**:
+Don't worry Mr B., I have a cunning plan to solve the problem.
+
+**Blackadder**:
+Yes Baldrick, let us not forget that you tried to solve the problem of your mother's low ceiling by cutting off her head.
+
+**Baldrick**:
+But this is a really good one. You become a dashing highwayman, then you can pay all your bills and, on top of that, everyone'll want to sleep with you.
+
+**Blackadder**:
+Baldrick, I could become a prostitute and pay my bills, then everyone would want to sleep with me - but I do consider certain professions  beneath me. But besides which, I fail to see why a common thief should be idolised, just because he has a horse between his legs.
+
+**Baldrick**:
+My favourite's the Shadow.  [ADMIRINGLY] What a man! They say he's half-way to being the new Robin Hood.
+
+**Blackadder**:
+Why only half-way?
+
+**Baldrick**:
+Well he steals from the rich, but he hasn't got round to giving it to the poor yet. Look! I've got a poster of him.
+
+[BALDRICK HOLDS UP A POSTER WHICH READS "WANTED FOR HANGING, THE SHADOW.
+REWARD..."]
+
+**Blackadder**:
+Baldrick, I have no desire to get hung for wearing a silly hat. If I want to get rich quick, all I have to do is go upstairs and ask Prince Fathead for a rise.
+
+ [THE PRINCE RINGS.]
+
+**Blackadder**:
+Oop! The bank's open!
+
+## SCENE 2: PRINCE GEORGE'S CHAMBERS
+
+**Blackadder**:
+Good morning sir. May I say how *immensely* rich you're looking? Now, was there anything you wanted? Anything at all? Absolutely anything?
+
+PR: Well yes, old fellow, I was wondering if you could possibly lend me a bit of cash.
+
+**Blackadder**:
+But of course sir. I- cash?
+
+PR: Yes, I'm rotten stinking stoning stinking broke!
+
+**Blackadder**:
+But sir, what about the five thousand pounds that Parliament voted you only last week to drink yourself to death with?
+
+PR: All gone I'm afraid. You see, I've discovered this terrifically fun new game. It's called "cards". What happens is, you sit round the table with your friends, and you deal out five "cards" each, and then the object of the game is to give away all your money as quickly as possible. Do you know it?
+
+**Blackadder**:
+Vaguely sir, yes.
+
+PR: All the chaps say I'm terrific at it.
+
+**Blackadder**:
+I seem to remember I was very bad at it. I always seemed to end up with more money than I started with.
+
+PR: Yes, well, it's all down to practice. I'm a natural apparently. The only drawback, of course, is that it's pretty damned expensive. So, basically, I was wondering if you could lend me a couple of hundred.
+
+**Blackadder**:
+I'm afraid that's impossible sir. I'm as poor as a church mouse that's just had an enormous tax bill on the very day his wife ran off with another mouse, taking all the cheese.
+
+PR: Well what am I going to do?
+
+**Blackadder**:
+Yes, it's a difficult one.
+
+PR: Hmm.
+
+**Blackadder**:
+Let's see now. You can't borrow money, you're not going to inherit any money and obviously you can't earn money. Sir, sir, drastic situations call for drastic measures. If you can't make money, you'll have to marry it.
+
+PR: Marry? Never! I'm a gay bachelor, Blackadder. I'm a roarer, a rogerer, a gorger and a puker! I can't marry, I'm young, I'm firm buttocked, I'm...
+
+**Blackadder**:
+Broke?
+
+PR: Well, yes, I suppose so.
+
+**Blackadder**:
+And don't forget, sir, that the modern Church smiles on roaring and gorging within wedlock, and indeed rogering is keenly encouraged.
+
+PR: And the puking?
+
+**Blackadder**:
+Mmm, I believe still very much down to the conscience of the individual church-goer.
+
+PR: Well yes, tally-ho then Blackadder. Yes, you fix it up. You know the kind of girls I like, they've got to be lovers, laughers, dancers...
+
+**Blackadder**:
+And bonkers!
+
+PR: That goes without saying!
+
+## SCENE 3: THE KITCHEN
+
+(Blackadder is leafing through a book, while in the background Baldrick is
+pulling the giblets out of his bird.)
+
+**Blackadder**:
+Oh God!
+
+**Baldrick**:
+Something wrong, Mr B.?
+
+**Blackadder**:
+I can't find a single person suitable to marry the prince.
+
+**Baldrick**:
+Oh please keep trying. I love a royal wedding. The excitement, the crowds, the souvenir mugs, the worrying about whether the bride's lost weight.
+
+**Blackadder**:
+Unlikely with this lot I'm afraid. If the prince had stipulated "must weigh a quarter of a ton" we'd be laughing. Of the 262 princesses in Europe, 165 are over 80, they're out, 47 are under 10, they're out, and 39 are mad.
+
+**Baldrick**:
+Well they sound ideal.
+
+**Blackadder**:
+Well they would be if they hadn't all got married last week in Munich to the same horse. Which leaves us with two.
+
+**Baldrick**:
+And what about them?
+
+**Blackadder**:
+Well, there's  Grand Duchess Sophia of Turin. We'll never get her to marry him.
+
+**Baldrick**:
+Why not?
+
+**Blackadder**:
+Because she's *met* him.
+
+**Baldrick**:
+Which leaves?
+
+**Blackadder**:
+Caroline of Brunswick as the only available princess in Europe.
+
+**Baldrick**:
+And what's wrong with her?
+
+**Blackadder**:
+"Get more coffee! It's horrid! Change it! Take me roughly from behind! No, not like that, like this! Trousers off! Tackle out! Walk the dog! Where's my presents?"
+
+**Baldrick**:
+ [FLUSTERED] All right! Which one do you want me to do first?
+
+**Blackadder**:
+No, that's what Caroline's like. She is famous for having the worst personality in Germany. And as you can imagine, that's up against some pretty stiff competition.
+
+**Baldrick**:
+So you're stuck then.
+
+**Blackadder**:
+Yes, I'm afraid I am. Unless, oh unless! Pass me the paper Baldrick quick.  [HE OPENS THE PAPER] Baldrick, why has half the front page been cut out?
+
+**Baldrick**:
+I don't know.
+
+**Blackadder**:
+You do know, don't you?
+
+**Baldrick**:
+Yes.
+
+**Blackadder**:
+You've been cutting out the cuttings about the elusive Shadow to put in your highwayman's scrapbook haven't you?
+
+**Baldrick**:
+Oh, I can't help it Mr B. His life is so dark and shadowy and full of fear and trepidation.
+
+**Blackadder**:
+So is going to the toilet in the middle of the night, but you don't keep a scrapbook on it.
+
+**Baldrick**:
+ [SURPRISED] I do.
+
+**Blackadder**:
+Let's see. Now let's see, society pages. You see, it needn't necessarily be a princess. All the Prince wants is someone pretty and rich.
+
+**Baldrick**:
+Oh dear, that rules me out then.
+
+**Blackadder**:
+Now, let me see. "Beau Brummel in purple pants probe." "King talks to tree. Phew what a loony!" God, the Times has really gone downhill recently hasn't it! Aha. Listen to this, listen to this: "Mysterious Northern beauty, Miss Amy Hardwood, comes to London and spends flipping great wadges of cash!" That's our baby!
+
+## SCENE 4: PRINCE GEORGE'S CHAMBERS
+
+ [BLACKADDER IS BRUSHING DOWN THE PRINCE'S JACKET.]
+
+PR: Honestly Blackadder, I don't know why I'm bothering to get dressed. As soon as I get to the Naughty Hellfire Club I'll be debagged and radished for non-payment of debts.
+
+**Blackadder**:
+Radished, sir?
+
+PR: Yes, they pull your breeches down and push a large radish right up your-
+
+**Blackadder**:
+Yes, yes, yes, all right. There's no need to hammer it home.
+
+PR: Well as a matter of fact they do often have to-
+
+**Blackadder**:
+No, no! No! Your em, your money worries are, are, are over sir.
+
+PR: Well hoorah for that!
+
+**Blackadder**:
+I have found you a bride. Her name is Amy, daughter of the noted industrialist, Mr Hardwood.
+
+PR: Oh dammit Blackadder, you know I loathe industrialists. Sad, balding, little proles in their "damn your eyes" whiskers. All puffed up just because they know where to put the legs on a a pair of trousers.
+
+**Blackadder**:
+Eh, believe me, these people are the future. This man probably owns half of Lancashire. His family's got more mills than, than you've got brain cells.
+
+PR: How many mills?
+
+**Blackadder**:
+Seven sir.
+
+PR: Quite a lot of mills then.
+
+**Blackadder**:
+Yes. He has patented a machine called "The Ravelling Nancy".
+
+PR: Mmm, what does it do?
+
+**Blackadder**:
+It ravels cotton sir.
+
+PR: What for?
+
+**Blackadder**:
+That I cannot say sir. I am one of these people who are quite happy to wear cotton, but have no idea how it works. She is also a beauty, sir.
+
+PR: Well if she's gonna be my bird, she'd better be! Right, so what's the plan?
+
+**Blackadder**:
+Well I thought I could take her a short note expressing your honourable intentions.
+
+PR: Yes, yes, I think so too. All right then, well take this down. Eh, "From His Royal Highness, the Prince of Wales to Miss Amy Hardwood. Tally-ho my fine saucy young trollop! Your luck's in! Trip along here with all your cash, and some naughty night attire, and you'll be staring at my bedroom ceiling from now till Christmas, you lucky tart! Yours with the deepest respect etc, signed George. PS Woof woof!" Well, what do you think?
+
+**Blackadder**:
+It's very *moving* sir. Would you mind if I change just one tiny aspect of it?
+
+PR: Which one?
+
+**Blackadder**:
+The words.
+
+PR: Oh yes, I'll, I'll, I'll leave the details to you Blackadder. Just make  sure she knows I'm all man... with a bit of animal thrown in. Rrrrgh!
+
+**Blackadder**:
+Certainly sir.  [SCORES OUT THE PRINCE'S LETTER]
+
+The Home of Amy Hardwood
+------------------------
+
+**Blackadder**:
+From his Royal Highness the Prince of Wales to Miss Amy Hardwood:- "The upturned tilt of you tiny wee nosy, smells as sweet as a great big posy." Fanciful stuff of course madam, but, but from the heart.
+
+A:  He says my nosy is tiny ?
+
+**Blackadder**:
+And wee, madam.
+
+A:  Well he must be an awful clever clogs, because you see, my nosy is tiny, and so wee, that I sometimes think the pixies gave it to me!
+
+**Blackadder**:
+He continues. "Oh Lady Amy, queen of all your sex." I apologise for the word, madam, but Prince George is a man of passion.
+
+A:  Oh, don't worry, I can get pretty cross myself sometimes. Tell me Mr. Blackadder, I've heard a teensy rumour that the Prince has the manners of a boy cow's dingle dangle. What do you have to say to that?
+
+**Blackadder**:
+Oh, that is a lie madam. Prince George is shy and just pretends to be bluff and crass and unbelievably thick and gittish, whilst deep down he is a soft little marshmallowy, pigletty type of creature.
+
+A:  Oh I'm so glad, because you see, I'm a delicate tiny thing myself, weak and silly and like a little fluffy rabbit. So I could never marry a horrible heffalump, or I might get squished. Tell me, when can I meet the lovely Prince?
+
+**Blackadder**:
+ [SURPRISED] You want to meet him?
+
+A:  Well if we're going to get married I think I probably ought to. I know! Tell him to come and serenade me tonight. I'll be on my balcony in my jim-jams.
+
+**Blackadder**:
+Certainly madam.
+
+ [MR HARDWOOD ENTERS.]
+
+H:  Ay up! Who's this big girl's blouse then ?
+
+A:  Father, this is Mr. Blackadder, he's come a-wooing from the Prince.
+
+**Blackadder**:
+You have a beautiful and charming daughter, sir.
+
+H:  Indeed I do. I love her more than any pig, and that's saying summat!
+
+**Blackadder**:
+It certainly is.
+
+H:  And let me tell you, I'd no more place her in the hands of an unworthy man than I'd place my John Thomas in the hands of a lunatic with a pair of scissors.
+
+**Blackadder**:
+An attitude that does you credit sir.
+
+H:  I'd rather take off all my clothes and paint my bottom blue than give her to a man who didn't love her!
+
+**Blackadder**:
+What self-respecting father could do more ?
+
+H:  On the other hand, if he's a prince, he can have her for ten bob and a pickled egg.
+
+**Blackadder**:
+I can see where your daughter gets her ready wit, sir.
+
+H:  I thank you.
+
+**Blackadder**:
+Although where she gets her good looks and charm is perhaps more of a mystery.
+
+H:  No one ever made money out of good looks and charm.
+
+**Blackadder**:
+You obviously haven't met Lady Hamilton, sir.  [BOWS SLIGHTLY AND LEAVES]
+
+The Kitchens
+------------
+
+ [BALDRICK IS FORCING STUFFING INTO HIS GOOSE.]
+
+**Blackadder**:
+I tell you Baldrick, I'm not looking forward to this evening. Trying to serenade a light fluffy bunny of a girl in the company of an arrogant half German yob with a mad dad.
+
+**Baldrick**:
+Well, he is the Prince of Wales.
+
+**Blackadder**:
+Have you ever been to Wales, Baldrick?
+
+**Baldrick**:
+No, but I've often thought I'd like to.
+
+**Blackadder**:
+Well don't, it's a ghastly place. Huge gangs of tough sinewy men roam the valleys terrifying people with their close harmony singing. You need half a pint of phlegm in your throat just to pronounce the placenames. Never ask for directions in Wales Baldrick, you'll be washing spit out of your hair for a fortnight.
+
+**Baldrick**:
+So, eh, being Prince of it isn't considered a plus?  [HAMMERS A LARGE ORANGE INTO THE GOOSE]
+
+**Blackadder**:
+I fear not, no. But the crucial thing is that they must never be left alone together before the marriage.
+
+**Baldrick**:
+But isn't that a bit unfair on her?
+
+**Blackadder**:
+Well it's not exactly fair on him either. The girl is wetter than a haddock's bathing costume. But you know Baldrick, the world isn't fair. If it was, things like this wouldn't happen would they?  [HITS BALDRICK AROUND THE BACK OF THE HEAD]
+
+Under Amy's Balcony
+-------------------
+
+(The Prince and Blackadder are hiding behind some bushes. They speak in
+whispers.)
+
+PR: All right, so what's the plan? Shin up the drain and ask her if she'll take delivery of your consignment of German sausage?
+
+**Blackadder**:
+No sir, as we rehearsed, poetry first, sausage later.
+
+PR: Right. So what do you think? "Harold the Horny Hunter" should do the trick.
+
+**Blackadder**:
+Just remind me of it, sir?
+
+PR:  [LOUDLY] "Harold the Horny hunter, had an enormous horn..."
+
+**Blackadder**:
+Shh yes yes. It is absolutely excellent sir, however, might I suggest an alternative?  [HANDS THE PRINCE A POEM]
+
+PR: "Lovely little dumpling, how in love I am. Let me be your shepardkins, you can be my lamb." Well, I think we'll be very lucky if she doesn't just come out onto the balcony and vomit over us, but still, let's give it a whirl.
+
+**Blackadder**:
+Just stand right here sir. Right. Call for her romantically.
+
+PR: Right.  [SHOUTS] Oy! Come on out here, you rollicking trolloping sauce bottle!
+
+A:  George?
+
+PR: Woof woof!
+
+ [AMY APPEARS ON THE BALCONY. BLACKADDER GRABS THE PRINCE, COVERING HIS MOUTH.]
+
+A:  Is that you?
+
+**Blackadder**:
+Y-y-yes, yes 'tis I, your gorgeous little love bundle.
+
+A:  Oh George, I think you must be the snuggly wuggliest lambkin in the whole of Toyland.
+
+PR: Yuch!  [BLACKADDER SILENCES HIM AGAIN]
+
+A:  What was that?
+
+**Blackadder**:
+Am, em. Nothing, there was just a little fly in my throaty. Yuch! Yuchh!
+
+A:  Do you want a hanky-wanky to gob the phlegmy wemmy woo into?  [SHE LEANS OVER THE BALCONY, PULLING A HANDKERCHIEF FROM THE TOP OF HER DRESS]
+
+PR: Phwoah! Crikey!
+
+A:  Oh, what was that? Is there someone down there with you?
+
+**Blackadder**:
+No, no, no, it was just the wind whistling through the trees and making a noise that sounded like "phwoaaaah.. crikeeeeee".
+
+A:  Oh joy! Then come Prince Cuddlykitten, climb up my ivy.
+
+PR: Sausage time!  [STRIDES FORWARD]
+
+A:  There is someone down there with you!
+
+**Blackadder**:
+Oh my God, yes, yes, so there is, a filthy intruder spying on our love.
+
+A:  Oh hit him George, hit him!
+
+**Blackadder**:
+Very well.  [WHISPERS TO THE PRINCE] Would you mind screaming, Your Highness.  [LOUDLY] Take that.  [PUNCHES HIM IN THE FACE] And that!  [KNEES HIM IN THE GROIN] And that!  [HITS HIS BACK; THE PRINCE FALLS TO THE GROUND]
+
+A:  Oh, oh, oh you're so brave! And I'm so worn out with all the excitement that I'd better go sleepy-bo-bos, otherwise I'll be all cross in the morning. Nighty-night Georgy Porgy!
+
+**Blackadder**:
+Nighty-wighty Amy-wamy.  [SHE VANISHES; TO THE PRINCE] I think it worked, sir. In the morning I shall go in and ask her father; you go out and start spending his money. I can't stand meanness when it comes to wedding presents. And well done sir, you were brilliant.
+
+PR: Was I?
+
+**Blackadder**:
+Yes sir.
+
+PR: But I'm in agony!
+
+**Blackadder**:
+Well, that's love for you.
+
+The Home of Amy Hardwood
+------------------------
+
+**Blackadder**:
+Sir, I come as emissary of the Prince of Wales with the most splendid news. He wants your daughter Amy for his wife.
+
+H:  Well his wife can't have her! Outrageous, sir, to come here with such a suggestion!  [STANDS UP ANGRILY] Why, sir, or I shall take off my belt and by thunder me trousers will fall down!
+
+**Blackadder**:
+No sir. Sir, you misunderstand. He wants to marry your lovely daughter.
+
+H:  Ah, ah.  [FALLS BACK INTO HIS CHAIR, AMAZED] Can it be possibly true? Surely love has never crossed such boundaries of class?  [CLUTCHES AMY'S HAND]
+
+A:  But what about you and Mum?
+
+H:  Well yes, yes, I grant thee when I first met her I was the farmer's son and she was just the lass who ate the dung, but that was an exception.
+
+A:  And Aunty Dot and Uncle Ted.
+
+H:  Yes, yes alright, he was a pig poker and she was the Duchess of Argyle, but-
+
+A:  And Aunty Ruth and Uncle Isiah, she was a milkmaid and he was-
+
+H:  The Pope! Yes, yes, all right. Don't argue. Suffice it to say if you marry we need never be poor or hungry again. Sir, we accept.
+
+**Blackadder**:
+Good. So obviously you'll be wanting an enormous cer-e-mon-y- what did you say?
+
+H:  Well obviously, eh, now we're marrying quality, we'll never be poor or hungry again.
+
+**Blackadder**:
+Meaning that you're poor and hungry at the moment?
+
+H:   [WITH FEELING] Oh yes! We've been living off lard butties for five years now. I'm so poor I use my underpants for drying dishes.
+
+**Blackadder**:
+So you're skint?
+
+H:  Aye.
+
+**Blackadder**:
+Well in that case, the wedding's off. Good day.
+
+A:  Oh but what about Georgy's lovey-wovey poems that won my hearty-wearty?
+
+**Blackadder**:
+All writteny witteny by mewee I'm afraidy-waidy. Goodbye.
+
+The Prince's Lounge
+-------------------
+
+**Blackadder**:
+Sir, you know I told you to go out and spend a lot of money on wedding presents, well appar-
+
+PR:  [SITTING AMONGST A HUGE COLLECTION OF GLITTERING OBJECTS] Yes?
+
+**Blackadder**:
+Nothing.
+
+The Kitchens
+------------
+
+ [BLACKADDER ENTERS, PUTTING ON A LARGE BLACK CAPE.]
+
+**Blackadder**:
+Crisis Baldrick, crisis! No marriage, no money, more bills! For the first time in my life I've decided to follow a suggestion of yours. Saddle Prince George's horse.
+
+**Baldrick**:
+Oh sir, you're not going to become a highwayman, are you?
+
+**Blackadder**:
+No, I'm auditioning for the part of Arnold the Bat in Sheridon's new comedy.
+
+**Baldrick**:
+Oh, that's all right then.
+
+**Blackadder**:
+Baldrick, have you no idea what irony is?
+
+**Baldrick**:
+Yeah, it's like goldy and bronzy, only it's made of iron.
+
+**Blackadder**:
+Never mind, never mind, just saddle the Prince's horse.
+
+**Baldrick**:
+That'll be difficult, he wrapped it round that gas lamp in the Strand last night.
+
+**Blackadder**:
+Well saddle my horse then.
+
+**Baldrick**:
+What d'you think you've been eating for the last two months?
+
+**Blackadder**:
+Well go out into the street and hire me a horse.
+
+**Baldrick**:
+Hire you a horse? For ninepence? On Jewish New Year in the rain? A bare fortnight after the dreaded horse plague of old London Town? With the blacksmith's strike in its fifteenth week and the Dorset horse fetishists fair tomorrow?
+
+**Blackadder**:
+Right, well get this on then.  [HANDS BALDRICK A BRIDLE AND BIT] It looks as though you could do with the exercise.
+
+Robbing the Cheapside Coach
+---------------------------
+
+SC: Honestly Papa. Ever since Mother died you've tried to stop me growing up. I'm not a little girl, I'm a grown woman. In fact I might as well tell you now Papa: I'm pregnant, and I'm an opium fiend, and I'm in love with a poet called Shelley who's a famous whoopsy, and Mother didn't die, I killed her!
+
+DC: Oh.  [CHEERILY] Well, never mind.
+
+**Blackadder**:
+ [OFF-SCREEN] Stand and deliver!  [THE COACH STARTS TO PULL UP]
+
+DC: Oh no! Oh no no no no no, disaster! It's the Shadow. We're doomed, doomed!
+
+**Blackadder**:
+ [DRAWS UP OUTSIDE THE WINDOW] Ah, good evening Duke, and the lovely Miss Cheapside. Your cash bags please.  [THE DUKE HANDS HIM A BAG OF MONEY] There we are.
+
+DC: You'll never get away with this, you scoundrel, you'll be caught and damn well hung!
+
+SC:  [TO CAMERA] I think he looks pretty well-
+
+**Blackadder**:
+Madam, please, no jests about me looking pretty well hung already, we have no time.
+
+SC: Pity.
+
+**Blackadder**:
+Now sir, turn out your pockets.
+
+DC: Never sir. A man's pockets are his own private kingdom. I'll protect them with my life!
+
+**Blackadder**:
+Oh I see, you've got something embarrassing in there have you? Perhaps a particularly repulsive handkerchief, hmm? One of those fellows who has a big blow and then doesn't change it for a week? Let's have a look shall we?  [TAKES THE HANDKERCHIEF AND PULLS OUT A JEWEL] Aha!
+
+SC: Highwayman, I also have a jewel. I fear however that I have placed it here, beneath my petticoats, for protection.
+
+**Blackadder**:
+Well in that case madam, I think I'll leave it. I'm not sure I fancy the idea of a jewel that's been in someone's pants. A single kiss of those soft lips is all I require.
+
+DC: Never sir! A man's soft lips are his own private kingdom. I shall defend them with my life.
+
+**Blackadder**:
+I'm not talking to you, Grandad.
+
+SC:  [KISSES HIM LONG AND HARD] Oh, I'm overcome. Take me with you to live the life of the wild rogue, cuddling under haystacks and making love in the branches of tall trees!
+
+**Blackadder**:
+Madam, sadly I must decline. I fear my horse would collapse with you on top of him as well as me!
+
+**Baldrick**:
+ [APPEARS NEXT TO BLACKADDER, WEARING HIS HARNESS] I could try!
+
+**Blackadder**:
+No Quicksilver, you couldn't.
+
+**Baldrick**:
+But that's not fair then. I've had you on my back for ten miles and I haven't even got a kiss out of it.
+
+**Blackadder**:
+Oh alright, very well then.  [KISSES BALDRICK] All fair now?
+
+**Baldrick**:
+Not really, no.
+
+**Blackadder**:
+Teh, no pleasing some horses. Hi-ho Quicksilver.
+
+**Baldrick**:
+Neiighh!
+
+SC:  [ACCUSINGLY] Papa, you did nothing to defend my honour.
+
+DC: Oh shut your face, you pregnant junky fag-hag!
+
+A Grassy Knoll in the Forest
+----------------------------
+
+**Blackadder**:
+Well Baldrick, a good night's work I think. It's time to divide the loot, and I think it's only fair that we should share it equally.
+
+**Baldrick**:
+Which I suppose is highwayman's talk for you get the cash, I get the snotty hanky.
+
+**Blackadder**:
+No, no. No, we did this robbery together, so you get half the cash.  [HANDS HIM A MONEY-BAG]
+
+**Baldrick**:
+Oh, thank you Mr B.
+
+**Blackadder**:
+This robbery, on the other hand, I'm doing alone.  [HOLDS HIS PISTOL TO BALDRICK'S HEAD] Hand it over, your money or your life!  [BALDRICK COMPLIES] You see? All fair and above board.
+
+**Baldrick**:
+Fair enough. As long as I haven't been cheated, I don't mind.
+
+S:  Hands up! I am the Shadow and I never miss.
+
+**Blackadder**:
+Oh no.
+
+S:  You, the one that looks like a pig.
+
+**Blackadder**:
+He's talking to you Baldrick.
+
+S:  Skedaddle.  [SHOOTS AT BALDRICK'S FEET; BALDRICK RUNS AWAY] So who have we here?  [TAKES OFF BLACKADDER'S CAP] Well, a well set up fellow indeed. Sir, a kiss.
+
+**Blackadder**:
+Sorry, I'm not sure I heard that correctly.
+
+SH: Oh dear, maybe your ears need unblocking.  [HOLDS HIS GUN TO BLACKADDER'S HEAD]
+
+**Blackadder**:
+Oh I see, a kiss, oh of course, of course, of course, and then perhaps a little light supper, some dancing, who, who knows where it might lead?
+
+(The Shadow wraps his cloak around Blackadder, kisses him, and then sweeps
+off his cap revealing long golden hair - it is Amy Hardwood.)
+
+**Blackadder**:
+Good lord! It's you!
+
+A:   [DEEP SHADOW VOICE] Of course.
+
+**Blackadder**:
+But your voice, it's-
+
+A:   [NORMAL VOICE] Clever, isn't it?
+
+**Blackadder**:
+Does your father know you're out?
+
+A:  He had to go.
+
+**Blackadder**:
+You mean he's dead?
+
+A:  Yes, dead as that squirrel!
+
+**Blackadder**:
+Which squirrel?  [SHE SHOOTS A SQUIRREL, WHICH FALLS WITH AN "EEP" AND A THUD] Oh, that squirrel. Of course, you killed him for ruining your chances of marrying Prince George.
+
+A:  Huh, I despise the Prince. Don't you know it's you I want? I want a real man. A man who can sew on a button. A man who knows where the towels are kept. And yes, I crave your fabulous sinewy body.
+
+**Blackadder**:
+Well, you're only human.
+
+A:  Here's the plan, brown eyes. You rob the Prince of everything he's got, right down to the clothes he's standing in. I'll get my stash and meet you here and then we'll run away to the West Indies.
+
+**Blackadder**:
+Well I don't know I'll have to think about it.  [PAUSE] I've thought about it, it's a brilliant plan. I'll see you here tomorrow.
+
+ [AMY SHOOTS ANOTHER SQUIRREL - "EEP", THUD.]
+
+The Kitchens
+------------
+
+**Blackadder**:
+ [FINISHING LOADING UP A BARROW OF VALUABLES] Right, I'm off.
+
+**Baldrick**:
+Oh sir, but what about the danger? Look, the reward is going up day by day.  [HOLDS UP A POSTER, "REWARD 5000 POUNDS"]
+
+**Blackadder**:
+Pah! I laugh in the face of danger. I drop ice cubes down the vest of fear. Things couldn't be better Baldrick. She'll get me abroad and make me rich, then I'll probably drop her and get two hundred concubines to share my bed.
+
+**Baldrick**:
+Won't they rather prickly?
+
+**Blackadder**:
+Concubines Baldrick, not porcupines.
+
+**Baldrick**:
+Oh. I still can't believe you're leaving me behind.
+
+**Blackadder**:
+Oh, don't you worry. When we're established on our plantation in Barbados, I'll send for you. No more sad little London for you Balders, from now on you will stand out in life as an individual.
+
+**Baldrick**:
+Will I?
+
+**Blackadder**:
+Well of course you will, all the other slaves will be black.
+
+ [BLACKADDER STARTS TO WHEEL OUT HIS BARROW; MRS. MIGGINS RUSHES IN.]
+
+MM: Oh! Mr Blackadder, oh, what's all this I hear about you buying a bathing costume and forty gallons of coconut oil? Are you going abroad then sir?
+
+**Blackadder**:
+Yes, I'm off.
+
+MM: Oh sir, what a tragic end to all my dreams. And I'd always hoped that you'd settle down and marry me and that together we might await the slither of tiny Adders.  [SHE SOBS AGAINST BLACKADDER'S CHEST]
+
+**Blackadder**:
+Mrs M., if we were the last three humans on Earth, I'd be trying to start a family with Baldrick!
+
+ [MRS. MIGGINS SCREAMS AND CRIES.]
+
+On a Grassy Knoll
+-----------------
+
+**Blackadder**:
+Well, here I am, all packed and ready to go.
+
+A:  Oh darling, I'm so pleased to see you, and I've got a little surprise
+for you. Close your eyes and open your mouth.
+
+**Blackadder**:
+ [DOES SO] Mmmm.
+
+A:   [POINTS HER PISTOL IN BLACKADDER'S MOUTH] Ha, ha. Hand over the loot, goat brains!
+
+**Blackadder**:
+Ha ha ha ha ha ha ha. I, I always said the bedrock of a good relationship was being able to laugh together. Good, well done. So, which way to Barbados?
+
+A:  You're not going to Barbados. Get away from the cart, Mr Slimey, or I'll fill you so full of lead we could sharpen your head and call you a pencil.
+
+**Blackadder**:
+This is turning into a really rotten evening.
+
+A:  Yes, well you better make the most of it, because it's your last. And it's a pity, because it's usually against my principles to shoot dumb animals.
+
+**Blackadder**:
+Except squirrels?
+
+A:  Yes! Bastards! I hate them with their long tails and their stupid twitchy noses.  [SHOOTS TWO SQUIRRELS, "EEP", "EEP"] I shall return at midnight to collect the loot, when I'll fill you so full of holes I could market you as a new English cheese!  [SHADOW VOICE] Ha ha ha ha ha!
+
+**Blackadder**:
+Oh God! What a way to die! Shot by a transvestite on an unrealistic grassy knoll!
+
+ [BALDRICK WANDERS UP.]
+
+**Baldrick**:
+Morning Mr B.
+
+**Blackadder**:
+Bal- Baldrick? Baldrick! Thank you for introducing me to a genuinely new experience.
+
+**Baldrick**:
+What experience is that?
+
+**Blackadder**:
+Being pleased to see you! Now what are you doing here, you revolting animal?
+
+**Baldrick**:
+I've come for the Shadow's autograph. You know I'm a great fan of the Shadow's.
+
+**Blackadder**:
+Yes, yes, just untie me Baldrick, come on.
+
+**Baldrick**:
+What, has he gone? Oh what a pity, I wanted him to autograph my new poster. Look, his reward has gone up to ten thousand pound.
+
+**Blackadder**:
+Good lord, ten thousand pounds.
+
+**Baldrick**:
+Yep.
+
+**Blackadder**:
+That gives me an idea. Baldrick, take this cartload of loot back to the palace and meet me back here at midnight, with ten soldiers, a restless lynch mob and a small portable gallows.
+
+The Prince's Bedroom
+--------------------
+
+ [BLACKADDER ENTERS WITH THE PRINCE'S BREAKFAST TRAY.]
+
+PR: Aha, brekkers! I could eat fourteen trays of it this morning and still have room for a dolphin on toast!
+
+**Blackadder**:
+Any particular reason for this gluttonous levity sir?
+
+PR: Well, what do you think Blackadder, I'm in love! I'm in love, I'm in love, I'm in love. Oh Amy, bless all ten of your tiny little pinkies. Oh, let's see what's in the paper.  [READS] Oh my God, she's been arrested and hanged!
+
+**Blackadder**:
+ [CASUALLY] Oh really?
+
+PR: It turns out she was a highwayman!
+
+**Blackadder**:
+Teh, these modern girls.
+
+PR: Apparently someone tipped off the authorities and collected the ten thousand pound reward. What a greasy sneak. Oh, if only I could get my hands on him.
+
+**Blackadder**:
+Teh, you can't trust anyone these days sir.
+
+PR: It says here that she had an accomplice.
+
+ [ALARMED, BLACKADDER DROPS THE BREAKFAST TRAY.]
+
+PR: But they don't know who it was.
+
+ [THE TRAY FLIES BACK UP UNTO BLACKADDER'S HANDS.]
+
+PR: Amy, Amy, Amy, I shall never forget you, never ever, ever ever!  [SOBS INTO HIS PILLOW] Right, what's for breakfast?
+
+**Blackadder**:
+Kedgeree, sir.
+
+PR: Great. Actually, come to think of it Blackadder, I didn't need to get  married anyway. I've got pots of money.
+
+**Blackadder**:
+Really?
+
+PR: Mmm. The most extraordinary thing happened. I was a bit peckish during the night, so I nipped downstairs to the biscuit barrel.
+
+**Blackadder**:
+ [WORRIED] The biscuit barrel?
+
+PR: And do you know what I found inside?  [BLACKADDER NODS DESPAIRINGLY] Ten thousand pounds that I never knew I had! I've got so much money now I don't know what to do with it!
+
+**Blackadder**:
+How about a game of cards sir?
+
+**Prince**:
+Excellent idea!
+
+[END CREDITS BEGIN]
+
+-------------------------------------------------------------------------------
+
+                                 For the
+                        BENEFIT of SEVERAL VIEWERS
+                         MR. CURTIS & MR. ELTON'S
+                            Much admir'd Comedy
+                           B L A C K   A D D E R
+                             T h e   T H I R D
+                                    OR
+                             AMY and AMIABILITY
+             was performed with appropriate Scenery Dresses etc.
+                                    by
+                             EDMUND BLACKADDER,
+                           butler to the Prince,
+                            Mr. ROWAN ATKINSON
+                   Baldrick, a dogsbody, Mr. TONY ROBINSON
+              The Prince Regent, their master, Mr. HUGH LAURIE
+                     Mrs. Miggins, a coffee shoppekeeper,
+                         Miss. HELEN ATKINSON-WOOD
+                      Amy Hardwood, the elusive Shadow,
+                          Miss. MIRANDA RICHARDSON
+                 Mr. Hardwood, her father, Mr. WARREN CLARKE
+               Sally Cheapside, a young lady of dubious virtue,
+                             Miss BARBARA HORNE
+                      The Duke of Cheapside, her father,
+                               Mr. ROGER AVON
+
+             MUSIC (never perform'd before), Mr. HOWARD GOODALL
+
+                 designer of graphics, Mr. GRAHAM McCALLUM
+                    buyer of properties, Miss. JUDY FARR
+            supervisor of production operatives, Mr. ALLAN FLOOD
+               designer of visual effects, Mr. STUART MURDOCH
+                 designer of costumes, Miss. ANNIE HARDINGE
+                  designer of make-up, Miss. VICKY POCOCK
+                     mixer of vision, Miss. SUE COLLINS
+                    supervisor of cameras, Mr. RON GREEN
+                  editor of videotape, Mr. CHRIS WADSWORTH
+                   director of lighting, Mr. RON BRISTOW
+               co-ordinator of technicalities, Mr. JOHN LATUS
+                  supervisor of sound, Mr. PETER BARVILLE
+               assistant to production, Miss. NIKKI COCKCROFT
+               assistant manager of floors, Mr. DUNCAN COOPER
+                  manager of production, Miss. OLIVIA HILL
+                      the designer, Mr. ANTONY THORPE
+                    the director, Miss. MANDIE FLETCHER
+
+                          the producer, Mr. LLOYD
+
+                To conclude with Rule Britannia in full chorus
+                             NO MONEY RETURN'D
+                            (C) BBC  MCMLXXXVII
