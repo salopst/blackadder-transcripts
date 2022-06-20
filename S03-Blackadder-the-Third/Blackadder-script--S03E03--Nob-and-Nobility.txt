@@ -46,7 +46,7 @@ Miggins:  But French is all the fashion!  My coffee shop is full of
           Pimpernel.  [an odd squishy noise is heard occasionally,
                        starting now]
 
-Edmund:  The Scarlet Pimpernel is >not< wonderful, Mrs Miggins.  There is
+Edmund:  The Scarlet Pimpernel is *not* wonderful, Mrs Miggins.  There is
          no reason whatsoever to admire someone for filling London with
          a load of garlic-chewing French toffs crying "Oh la la!" and looking
          for sympathy all the time just because their fathers had their heads
@@ -54,14 +54,14 @@ Edmund:  The Scarlet Pimpernel is >not< wonderful, Mrs Miggins.  There is
 
          I'll have a cup of coffee and some shepherd's pie, please.
 
-Miggins:  [put off]  We don't serve >pies< anymore!  My French clientele
-          consider >pies< uncouth.
+Miggins:  [put off]  We don't serve *pies* anymore!  My French clientele
+          consider *pies* uncouth.
 
 Edmund:  I hardly think that a nation that eats snails and would go to bed
          with the kitchen sink if it put on a tutu is in any position to
          preach couthness.
 
-         So what >is< on the menu?  [he picks up the small menu and flips it
+         So what *is* on the menu?  [he picks up the small menu and flips it
          over looking at it casually]
 
 Miggins:  Well, today's hot choice is Chicken Pimpernel in a Scarlet Sauce,
@@ -263,7 +263,7 @@ Edmund:  "Us"?
 
 Prince:  Yes.
 
-Edmund:  >You're< coming, Sir?
+Edmund:  *You're* coming, Sir?
 
 Prince:  Well, certainly.
 
@@ -320,7 +320,7 @@ Edmund:  We are told that, when the box was opened, the whole world turned
          interest lies therein.
 
          [to Prince]  However, Your Highness, it is trousers exactly like
-         these that >you< will have to wear if we are to pass safely into
+         these that *you* will have to wear if we are to pass safely into
          France.
 
 Prince:  Mmm, ahem, yes, well, you know, er, on second thought, I think I
@@ -331,7 +331,7 @@ Prince:  Mmm, ahem, yes, well, you know, er, on second thought, I think I
 Edmund:  I understand perfectly, Sir.
 
 Prince:  Also, the chances of me scoring if I look and smell like him
-         are >zero<.
+         are *zero*.
 
 Edmund:  Well, that's true, Sir.  We shall return presently to bid you
          farewell.
@@ -343,7 +343,7 @@ Baldrick:  Mr B, I've been having second thoughts about this trip to France.
 Edmund:  Oh?  Why?
 
 Baldrick:  Well, as far as I can see, looking and smelling like this,
-           there's not much chance of >me< scoring, either.
+           there's not much chance of *me* scoring, either.
 
         [Edmund thwaps him on the head.]
 
@@ -443,7 +443,7 @@ Edmund:  Ah, Mrs Miggins...  I'd like a massive plate of pig's trotters,
          frog's legs and snail's ears, please -- all drenched in your lovely
          Scarlet Pimpernel Sauce.
 
-Miggins:  Not so hostile to the frenchies >now<, Mr B...
+Miggins:  Not so hostile to the frenchies *now*, Mr B...
 
 Edmund:  Certainly not, Mrs M.  I'd sooner be hostile to my own servant.
          [baps Baldrick on the back of the head]
@@ -500,7 +500,7 @@ Edmund:  No, no, I won't.  [propositioning]  Now, listen, Frou Frou ...
          Would you like to earn some money?
 
 Frou Frou:  No, I wouldn't.  I would like other people to earn it and then
-            >give< it to me, just like in France in the good old days.
+            *give* it to me, just like in France in the good old days.
 
 Edmund:  Yes, but this is a chance to return to the good old days.
 
@@ -510,7 +510,7 @@ Frou Frou:  Oh, how I would love that!  I hate this life!  The food is
 
 Edmund:  Yes, yes, yes, all right...  Now, listen; the plan is this:
          I have a bet on with someone that I can get a Frenchman out
-         of Paris.  I want >you< to be that Frenchman.  All you have to
+         of Paris.  I want *you* to be that Frenchman.  All you have to
          do is come to the embassy with me, say that I rescued you, and
          then walk away with fifty guineas and all the vol-au-vents
          you can stuff in your pockets.  What do you say?
@@ -550,7 +550,7 @@ Edmund:  [articulate]  I have rescued an [pushes the end of his nose up]
          aristocrat, from [makes claw-like hands] the clutches of the
          evil revolutionaries.  Please take me to the ambassador.
 
-Soldier:  No, I won't.  I >am< an [makes claw hands] "evil revolutionarie,"
+Soldier:  No, I won't.  I *am* an [makes claw hands] "evil revolutionarie,"
           and have [slices finger across his neck] murdered the [pushes up
           his nose] ambassadeur, and turned him into [slaps the back and
           front of one hand against the other, then puts that same hand to
@@ -612,10 +612,10 @@ Edmund:  [pulling Frou Frou away from the barred window]  Excuse me,
          I mean, come on, come on, me old mucker, just, just let
          me go -- you've got nothing against me...
 
-Soldier:  On the contrarie!  I >hate< you English with your boring trousers
+Soldier:  On the contrarie!  I *hate* you English with your boring trousers
           and your shiny toilet paper, and your ridiculous preconception that
           Frenchmen are great lovers -- [looks both ways, then speaks a bit
-          softly] >I'm< French, and I'm hung like a baby carrot and a couple
+          softly] *I'm* French, and I'm hung like a baby carrot and a couple
           of petit-pois.
 
 Edmund:  [obscured by laughter]
@@ -636,7 +636,7 @@ Edmund:  Hah!  [knocks Baldrick off the bed; Baldrick falls to the floor, and
          The Scarlet Pimpernel is the most overrated human being since
          Judas Iscariot won the A.D. 31 Best Disciple Competition.
 
-Frou Frou:  Well, if he >should< fail us, here: I these have these suicide
+Frou Frou:  Well, if he *should* fail us, here: I these have these suicide
             pills.  One for me [pulls pill out of his ear]; one for you
             [pulls one out of a nostril]; and one for the dwarf [pulls one
             out of his bottom -- various silly noises accompany each].
@@ -651,7 +651,7 @@ Frou Frou:  Ah, the Pimpernel!!
 
 Baldrick:  Hurray!
 
-Soldier:  [entering]  Ah, the >ambassador<, hurray...
+Soldier:  [entering]  Ah, the *ambassador*, hurray...
           [moves his fingers about, bounces on his toes]
           Hmm, I've got nothing to do...  So I think I will torture ...
           [points to Frou Frou, forces him to stand, and shouts]
@@ -853,7 +853,7 @@ Smedley:  No -- after the depression comes [jumps off the bed and grabs
           bastard!!!  [turns to Baldrick]  What you are staring at???
           [punches Baldrick]
 
-Edmund:  ...and after the >temper< comes death.
+Edmund:  ...and after the *temper* comes death.
 
 Smedley:  No! After the temper comes the, err... comes the, err...
 
@@ -874,7 +874,7 @@ Smedley:  Oh, no! I forgot one!  After the forgetfulness comes a moment of
           and knowing that in a minute we're all going to be free! free!!
           free!!!
 
-Edmund:  [getting tired of this]  ...and >then< death?
+Edmund:  [getting tired of this]  ...and *then* death?
 
 Smedley:  No -- you jump into a corner first.
           [jumps into a corner; dies]
@@ -953,7 +953,7 @@ Edmund:  Well, I wouldn't know.
 
 Frou Frou:  I, on the other hand, would.  [stands]  Because, you see, Sir
             [removes glasses, wig and false nose, revealing himself to be
-            Lord Topper], >I< am the Scarlet Pimpernel.
+            Lord Topper], *I* am the Scarlet Pimpernel.
 
 Edmund:  Uh oh...
 
@@ -965,7 +965,7 @@ Topper:  Yes, Your Highness.
 
 Prince:  Well, by gads and by jingo with dumplings, steak and kidneys,
          and a good solid helping of sprouts!  I can't believe it!
-         >You're< the fellow who has single-handedly saved all those
+         *You're* the fellow who has single-handedly saved all those
          damned frenchies from the chop?
 
 Topper:  Not quite single-handedly, Sir.  I operated with the help of my
@@ -1033,7 +1033,7 @@ Edmund:  Well, judging from the ridiculous ostentatiousness of his death,
 Prince:  Well, then, that's a damn shame, because I wanted to give him this
          enormous postal order.  [holds it up]
 
-Edmund:  Please, Sir, let me finish.  I would say that he was...>n't<.
+Edmund:  Please, Sir, let me finish.  I would say that he was...*n't*.
          [deeply concentrating now]  You see, the Scarlet Pimpernel would
          never ever reveal his identity -- that's his great secret.
          So, what you're actually looking for is someone who has, say,
@@ -1041,7 +1041,7 @@ Edmund:  Please, Sir, let me finish.  I would say that he was...>n't<.
          "Are you the Scarlet Pimpernel?" he replies, "Absolutely not,"
          Sir.
 
-Prince:  But, wait a minute!  Blackadder, >you've< just been to France,
+Prince:  But, wait a minute!  Blackadder, *you've* just been to France,
          and you've rescued a French aristocrat...  Oh, Blackadder!
          Are you the Scarlet Pimpernel?
 

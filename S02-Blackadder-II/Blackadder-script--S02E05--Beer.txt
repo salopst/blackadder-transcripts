@@ -232,7 +232,7 @@ EDMUND:  Yeah!
 Melchett:  [expecting that Edmund is bragging]  eeaaaahh...
 
 EDMUND:  You ought to come around sometime and have a look at the
-         underside of >my< table!
+         underside of *my* table!
 
 Melchett:  Bah...
 
@@ -276,7 +276,7 @@ Queen:  Does that happen when you have lots of brilliant ideas?
         Your foot falls off?
 
 Nursie:  It certainly does.  My brother, he had this brilliant idea of
-         cutting his toenails with a scythe, and >his< foot fell off...
+         cutting his toenails with a scythe, and *his* foot fell off...
 
 
         [Scene changes to Edmund's house.  Percy has quill in hand, taking
@@ -438,7 +438,7 @@ BALDRICK:  Yes, it is, My Lord.
 EDMUND:  Then what is so funny?
 
 PERCY:  Well, My Lord, while Baldrick and I were preparing the Turnip
-        Surprise, >we< had a surprise -- we came across a turnip that was
+        Surprise, *we* had a surprise -- we came across a turnip that was
         exactly the same shape...as a thingy!
 
         [Percy and Baldrick laugh.]
@@ -648,7 +648,7 @@ Partridge:  'Stuck in'! Way-hey! Get it?
 
 Monk:  No...  [Piddle doesn't, either]
 
-Partridge:  Well, it sounds a bit rude, doesn't it!  'Stuck >in<'!
+Partridge:  Well, it sounds a bit rude, doesn't it!  'Stuck *in*'!
 
         [The boozers laugh, as there's a knock at the front door.]
 
@@ -789,7 +789,7 @@ EDMUND:  Good.
 
 PERCY:  ...apart from that colossal drunken roar.
 
-EDMUND:  [kicks Percy off his chair]  Oh, >that< noise -- it's the
+EDMUND:  [kicks Percy off his chair]  Oh, *that* noise -- it's the
          catholics next door, I'm afraid.
 
 Aunt:  [stands angrily, makes a very disapproving noise]
@@ -827,7 +827,7 @@ Melchett:  I notice you're not drinking, Blackadder...
 
 EDMUND:  Oh, don't you worry about me, Melchers -- I'm holding my own here.
 
-Partridge:  Way-hey! 'Holding my own'!  Now, that sounds >incredibly< rude!
+Partridge:  Way-hey! 'Holding my own'!  Now, that sounds *incredibly* rude!
 
         [The boozers laugh.]
 
@@ -884,7 +884,7 @@ EDMUND:  [looks behind himself as though he didn't really see]  No...
 
 Aunt:  He called you 'Edmund'...
 
-EDMUND:  Oh, >know< >him<...oh, yes, I do.
+EDMUND:  Oh, *know* *him*...oh, yes, I do.
 
 Aunt:  Then can you explain what he meant by 'great booze-up'?
 
@@ -894,7 +894,7 @@ EDMUND:  [thinks ... ... ... thinks ... ... ... thinks ... ... ... thinks
 
          Yes, I can...  My friend...is...a missionary...and...on his last
          visit abroad...brought back with him...the chief of a famous
-         tribe...  >His< name is Great Bu...  He's been suffering from
+         tribe...  *His* name is Great Bu...  He's been suffering from
          sleeping sickness...and he has obviously just woken...because, as
          you heard, "Great Bu's up"...
 
@@ -957,11 +957,11 @@ EDMUND:  Ah.
          not a metal mug like all the others have, everyone can see that the
          liquid is water -- particularly when Baldrick spills some.]
 
-Piddle:  [standing, shouts]  My god! He's right!  It >is< water!
+Piddle:  [standing, shouts]  My god! He's right!  It *is* water!
 
         [Edmund kicks Baldrick in the shin.]
 
-Monk:  Come on, lads -- let's give him a >real< drink!  [he gives a pitcher
+Monk:  Come on, lads -- let's give him a *real* drink!  [he gives a pitcher
        to Edmund]
 
 EDMUND:  Well, fine...
@@ -1043,7 +1043,7 @@ Uncle:  Look, er... [checks to see that Aunt doesn't hear him]
         [Percy looks behind himself, confused, trying to find this jester.]
 
 Uncle:  Oh, and, by the way, I loved the turnip -- very funny!
-        >Exactly< the same shape...as a thingy!  [leaves]
+        *Exactly* the same shape...as a thingy!  [leaves]
 
         [Aunt enters Baldrick's bedroom by accident.]
 
@@ -1093,7 +1093,7 @@ Queen:  Do you know who I am!
 
         [Edmund comes out from the main room.  Percy is behind him.]
 
-EDMUND:  Yes! >I< know who you are!
+EDMUND:  Yes! *I* know who you are!
 
 [Piddle?]:  Who?
 
@@ -1101,7 +1101,7 @@ EDMUND:  You're Merlin, The Happy Pig!!!
 
         [The boozers cheer.]
 
-Queen:  Wrong, I'm afraid.  I >am< the Queen of England.
+Queen:  Wrong, I'm afraid.  I *am* the Queen of England.
 
         [Everyone slowly and clumsily (save Percy) falls to their knees.]
 

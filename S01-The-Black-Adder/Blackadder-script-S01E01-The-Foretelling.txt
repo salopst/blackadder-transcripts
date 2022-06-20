@@ -125,7 +125,7 @@ Percy:  [still trying to show off]  Well, we could if we wanted to!
 
 Edmund:  Ah, but we won't, Percy, and I shall prove to all that I am a man!
 
-Percy:  But you >are< a man, My Lord.
+Percy:  But you *are* a man, My Lord.
 
 Edmund:  But how shall it be proved, Percy...?
 
@@ -240,7 +240,7 @@ Edmund:  [drawing his sword]  Wait! That's my horse!  [swings his sword;
          lops King's head clean off.  He's rather surprised at his strength
          but quickly gets a cocky feeling, and laughs a bit.]  There, that'll
          teach you!  [He picks up the helmeted head]  You won't be doing
-         >that< again, now will you?  [He lifts the helmet's face shield,
+         *that* again, now will you?  [He lifts the helmet's face shield,
          then lowers the shield]
 
          Oh my god.  It's Uncle Richard.
@@ -327,7 +327,7 @@ Edmund:  Get your hands off!  [Percy feebly helps in this process]
 
 Man:  If you leave me alone here, I'll die.
 
-Edmund:  If you don't leave >me< alone, I'll kill you myself!  [Baldrick
+Edmund:  If you don't leave *me* alone, I'll kill you myself!  [Baldrick
          bops the man on the head with his blunt object.  The man falls to
          one side.]  Now; leave him here, come on!  [Edmund, Baldrick, and
          Percy make their way out.]
@@ -368,7 +368,7 @@ Edmund:  Oh my god!  They're here already!  [He begins to run down the hall,
 
 Baldrick:  Er, My Lord, they're coming from the hills.
 
-Edmund:  [still shouting]  Oh, sorry.  Run >away< from the hills!  Run away
+Edmund:  [still shouting]  Oh, sorry.  Run *away* from the hills!  Run away
          from the hills!  If you see the hills, run the other way!
 
         [Percy arrives.]
@@ -420,11 +420,11 @@ Richard:  Henry Tunip?  Have you lost your conkers?
 
 Mother:  So you won?
 
-Richard:  Yes, of course!  >We< won!  We won!  Victory!
+Richard:  Yes, of course!  *We* won!  We won!  Victory!
 
         [General cheers from his entourage.]
 
-Mother:  So, I suppose now >you< want to ravish me...
+Mother:  So, I suppose now *you* want to ravish me...
 
 Richard:  [shocked]  Yes, yes, in a moment...  [He turns to Lord Chiswick,
           one of his entourage.]  The woman's insatiable!  [He shouts.]
@@ -538,11 +538,11 @@ Percy:  ...and it's ours! all ours!
 
 Edmund:  What?
 
-Baldrick:  >Yourscould< be `Coverdale')]
+Baldrick:  *Yourscould* be `Coverdale')]
 
 Edmund:  Lord Coverdale...
 
-Harry:  ...who fought on >our< side, I believe.
+Harry:  ...who fought on *our* side, I believe.
 
 Edmund:  Er, yes... I think Lord Coverdale saw me slaying, erm...
 
@@ -581,7 +581,7 @@ Edmund:  Ah, yes, will never walk again!
 
 Harry:  ...will conduct the thanksgiving service.
 
-Edmund:  Oh, Bath and >Wells<...
+Edmund:  Oh, Bath and *Wells*...
 
 Harry:  [Turns to Percy.]  Ah, Lord Percy!  Edmund tells me that you managed
         to turn up late for the battle, [he begins walking out] so there's
@@ -717,7 +717,7 @@ Ghost (of Richard III):  Oh yes, very fetching.
 
         [Edmund turns, and screams for about six seconds.]
 
-Ghost:  ...and hello to >you<.
+Ghost:  ...and hello to *you*.
 
 Edmund:  Uh, uh, er, hello...hello...er...goodness me...I hadn't...
          expected...to see you...like this.
@@ -847,7 +847,7 @@ Edmund:  Eugh!  [he goes back to the his normal spot and the end of table]
 King:  [speaking across where Ghost is, to Harry]  How many prisoners have
        you got, Harry?
 
-Ghost:  I'm not Harry -- I'm... I'm Richard.  >He's< Harry.         \
+Ghost:  I'm not Harry -- I'm... I'm Richard.  *He's* Harry.         \
                                                                      >
 Harry:  I've still got the [?] of [?] down in the dungeons, Father. /
 
@@ -902,7 +902,7 @@ Edmund:  I didn't!
 
 King:  Well then, who did?
 
-Harry:  It >was< actually Edmund who interrupted, Sire.
+Harry:  It *was* actually Edmund who interrupted, Sire.
 
 Ghost:  Hang the little slug!
 
@@ -1008,7 +1008,7 @@ Edmund:  [excited]  Really?
 
 Witches tutti:  Yes!  Your Majesty!  [they bow]
 
-Edmund:  Well, that >is< good news, isn't it?  [mounting his horse]
+Edmund:  Well, that *is* good news, isn't it?  [mounting his horse]
          God be with you, you snaggletoothed vultures!
          History, here I come!
 

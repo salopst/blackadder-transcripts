@@ -6,7 +6,7 @@ Director:   Mandie Fletcher
 Source:     NULL
 Notes:      UNOFFICIAL TRANSCRIPTION FROM AIRED SHOW
 Original air date: 15 october 1987
-Copyright:   [C] 1987, British Broadcasting Corporation
+Copyright:   (c) 1987, British Broadcasting Corporation
 Summary:   When Blackadder discovers that the Prince Regent is completely broke, he devises a plan to restore his fortunes through marriage.
 
 # Blackadder III: Episode 5: Amy and Amiability
@@ -30,22 +30,23 @@ S:  The Shadow
 **Blackadder**:
 Oh God! Bills, bills, bills. One is born, one runs up bills, one dies!
 
-And what have I got to show for it? Nothing. A butler's uniform and a slightly effeminate hairdo! Honestly Baldrick, I sometimes feel like a pelican - whichever way I turn, I've still got an enormous bill in front of me. Pass the biscuit barrel.  [BALDRICK DOES SO] Let's see what's in the kitty shall we?  [SHAKES OUT A FEW COINS] Ninepence! Oh God, what are we going to do?
+And what have I got to show for it? Nothing. A butler's uniform and a slightly effeminate hairdo! Honestly Baldrick, I sometimes feel like a pelican
+— whichever way I turn, I've still got an enormous bill in front of me. Pass the biscuit barrel.  [BALDRICK DOES SO] Let's see what's in the kitty shall we?  [SHAKES OUT A FEW COINS] Nine-pence! Oh God, what are we going to do?
 
 **Baldrick**:
 Don't worry Mr B., I have a cunning plan to solve the problem.
 
 **Blackadder**:
-Yes Baldrick, let us not forget that you tried to solve the problem of your mother's low ceiling by cutting off her head.
+Yes Baldrick. Let us not forget that you tried to solve the problem of your mother's low ceiling by cutting off her head.
 
 **Baldrick**:
 But this is a really good one. You become a dashing highwayman, then you can pay all your bills and, on top of that, everyone'll want to sleep with you.
 
 **Blackadder**:
-Baldrick, I could become a prostitute and pay my bills, then everyone would want to sleep with me - but I do consider certain professions  beneath me. But besides which, I fail to see why a common thief should be idolised, just because he has a horse between his legs.
+Baldrick, I could become a prostitute and pay my bills, and everyone would want to sleep with me— but I do consider certain professions beneath me. But besides which, I fail to see why a common thief should be idolized, just because he has a horse between his legs.
 
 **Baldrick**:
-My favourite's the Shadow.  [ADMIRINGLY] What a man! They say he's half-way to being the new Robin Hood.
+My favourite's The Shadow.  [ADMIRINGLY] What a man! They say he's half-way to being the new Robin Hood.
 
 **Blackadder**:
 Why only half-way?
@@ -53,78 +54,96 @@ Why only half-way?
 **Baldrick**:
 Well he steals from the rich, but he hasn't got round to giving it to the poor yet. Look! I've got a poster of him.
 
-[BALDRICK HOLDS UP A POSTER WHICH READS "WANTED FOR HANGING, THE SHADOW.
-REWARD..."]
+> He produces a poster of a man in a hat and a kerchief. It reads:
+     ```
+     WANTED FOR HANGING
+        THE SHADOW
+       REWARD £1,000
+     ```
 
 **Blackadder**:
 Baldrick, I have no desire to get hung for wearing a silly hat. If I want to get rich quick, all I have to do is go upstairs and ask Prince Fathead for a rise.
 
- [THE PRINCE RINGS.]
+> A ring on the bell.
 
 **Blackadder**:
 Oop! The bank's open!
 
 ## SCENE 2: PRINCE GEORGE'S CHAMBERS
+>
+Prince George is sitting at his desk— it is also a mess of papers.
 
 **Blackadder**:
-Good morning sir. May I say how *immensely* rich you're looking? Now, was there anything you wanted? Anything at all? Absolutely anything?
+Good morning, Sir. May I say how *immensely* rich you're looking? Now, was there anything you wanted? Anything at all? Absolutely anything?
 
-PR: Well yes, old fellow, I was wondering if you could possibly lend me a bit of cash.
-
-**Blackadder**:
-But of course sir. I- cash?
-
-PR: Yes, I'm rotten stinking stoning stinking broke!
+**Prince**:
+Well yes, old fellow, I was wondering if you could possibly lend me a bit of cash.
 
 **Blackadder**:
-But sir, what about the five thousand pounds that Parliament voted you only last week to drink yourself to death with?
+But of course, Sir. I— cash?
 
-PR: All gone I'm afraid. You see, I've discovered this terrifically fun new game. It's called "cards". What happens is, you sit round the table with your friends, and you deal out five "cards" each, and then the object of the game is to give away all your money as quickly as possible. Do you know it?
+**Prince**:
+Yes, I'm rotten stinking stony stinking broke!
 
 **Blackadder**:
-Vaguely sir, yes.
+But, Sir! What about the five thousand pounds that Parliament voted you only last week to drink yourself to death with?
 
-PR: All the chaps say I'm terrific at it.
+**Prince**:
+All gone I'm afraid. You see, I've discovered this terrifically fun new game. It's called "cards". What happens is, you sit round the table, with your friends, and you deal out five "cards" each, and then the object of the game is to give away all your money as quickly as possible. Do you know it?
+
+**Blackadder**:
+Vaguely, Sir, yes.
+
+**Prince**:
+All the chaps say I'm terrific at it.
 
 **Blackadder**:
 I seem to remember I was very bad at it. I always seemed to end up with more money than I started with.
 
-PR: Yes, well, it's all down to practice. I'm a natural apparently. The only drawback, of course, is that it's pretty damned expensive. So, basically, I was wondering if you could lend me a couple of hundred.
+**Prince**:
+Yes, well, it's all down to practise. I'm a natural, apparently. The only drawback, of course, is that it's pretty damned expensive. So, basically, I was wondering if you could lend me a couple of hundred.
 
 **Blackadder**:
 I'm afraid that's impossible sir. I'm as poor as a church mouse that's just had an enormous tax bill on the very day his wife ran off with another mouse, taking all the cheese.
 
-PR: Well what am I going to do?
+**Prince**:
+Well what am I going to do?
 
 **Blackadder**:
 Yes, it's a difficult one.
 
-PR: Hmm.
+**Prince**:
+Hmm.
 
 **Blackadder**:
-Let's see now. You can't borrow money, you're not going to inherit any money and obviously you can't earn money. Sir, sir, drastic situations call for drastic measures. If you can't make money, you'll have to marry it.
+Let's see now. You can't borrow money, you're not going to inherit any money, and obviously you can't earn money. Sir, sir, drastic situations call for drastic measures. If you can't make money, you'll have to marry it.
 
-PR: Marry? Never! I'm a gay bachelor, Blackadder. I'm a roarer, a rogerer, a gorger and a puker! I can't marry, I'm young, I'm firm buttocked, I'm...
+**Prince**:
+Marry? Never! I'm a gay bachelor, Blackadder. I'm a roarer, a rogerer, a gorger and a puker! I can't marry, I'm young, I'm firm buttocked, I'm...
 
 **Blackadder**:
 Broke?
 
-PR: Well, yes, I suppose so.
+**Prince**:
+Well, yes, I suppose so.
 
 **Blackadder**:
-And don't forget, sir, that the modern Church smiles on roaring and gorging within wedlock, and indeed rogering is keenly encouraged.
+And don't forget, Sir, that the modern Church smiles on roaring and gorging within wedlock, and indeed rogering is keenly encouraged.
 
-PR: And the puking?
+**Prince**:
+And the puking?
 
 **Blackadder**:
 Mmm, I believe still very much down to the conscience of the individual church-goer.
 
-PR: Well yes, tally-ho then Blackadder. Yes, you fix it up. You know the kind of girls I like, they've got to be lovers, laughers, dancers...
+**Prince**:
+Well yes, tally-ho then Blackadder. Yes, you fix it up. You know the kind of girls I like, they've got to be lovers, laughers, dancers...
 
 **Blackadder**:
 And bonkers!
 
-PR: That goes without saying!
+**Prince**:
+That goes without saying!
 
 ## SCENE 3: THE KITCHEN
 
@@ -222,67 +241,80 @@ Now, let me see. "Beau Brummel in purple pants probe." "King talks to tree. Phew
 
  [BLACKADDER IS BRUSHING DOWN THE PRINCE'S JACKET.]
 
-PR: Honestly Blackadder, I don't know why I'm bothering to get dressed. As soon as I get to the Naughty Hellfire Club I'll be debagged and radished for non-payment of debts.
+**Prince**:
+Honestly Blackadder, I don't know why I'm bothering to get dressed. As soon as I get to the Naughty Hellfire Club I'll be debagged and radished for non-payment of debts.
 
 **Blackadder**:
 Radished, sir?
 
-PR: Yes, they pull your breeches down and push a large radish right up your-
+**Prince**:
+Yes, they pull your breeches down and push a large radish right up your-
 
 **Blackadder**:
 Yes, yes, yes, all right. There's no need to hammer it home.
 
-PR: Well as a matter of fact they do often have to-
+**Prince**:
+Well as a matter of fact they do often have to-
 
 **Blackadder**:
 No, no! No! Your em, your money worries are, are, are over sir.
 
-PR: Well hoorah for that!
+**Prince**:
+Well hoorah for that!
 
 **Blackadder**:
 I have found you a bride. Her name is Amy, daughter of the noted industrialist, Mr Hardwood.
 
-PR: Oh dammit Blackadder, you know I loathe industrialists. Sad, balding, little proles in their "damn your eyes" whiskers. All puffed up just because they know where to put the legs on a a pair of trousers.
+**Prince**:
+Oh dammit Blackadder, you know I loathe industrialists. Sad, balding, little proles in their "damn your eyes" whiskers. All puffed up just because they know where to put the legs on a a pair of trousers.
 
 **Blackadder**:
 Eh, believe me, these people are the future. This man probably owns half of Lancashire. His family's got more mills than, than you've got brain cells.
 
-PR: How many mills?
+**Prince**:
+How many mills?
 
 **Blackadder**:
 Seven sir.
 
-PR: Quite a lot of mills then.
+**Prince**:
+Quite a lot of mills then.
 
 **Blackadder**:
 Yes. He has patented a machine called "The Ravelling Nancy".
 
-PR: Mmm, what does it do?
+**Prince**:
+Mmm, what does it do?
 
 **Blackadder**:
 It ravels cotton sir.
 
-PR: What for?
+**Prince**:
+What for?
 
 **Blackadder**:
 That I cannot say sir. I am one of these people who are quite happy to wear cotton, but have no idea how it works. She is also a beauty, sir.
 
-PR: Well if she's gonna be my bird, she'd better be! Right, so what's the plan?
+**Prince**:
+Well if she's gonna be my bird, she'd better be! Right, so what's the plan?
 
 **Blackadder**:
 Well I thought I could take her a short note expressing your honourable intentions.
 
-PR: Yes, yes, I think so too. All right then, well take this down. Eh, "From His Royal Highness, the Prince of Wales to Miss Amy Hardwood. Tally-ho my fine saucy young trollop! Your luck's in! Trip along here with all your cash, and some naughty night attire, and you'll be staring at my bedroom ceiling from now till Christmas, you lucky tart! Yours with the deepest respect etc, signed George. PS Woof woof!" Well, what do you think?
+**Prince**:
+Yes, yes, I think so too. All right then, well take this down. Eh, "From His Royal Highness, the Prince of Wales to Miss Amy Hardwood. Tally-ho my fine saucy young trollop! Your luck's in! Trip along here with all your cash, and some naughty night attire, and you'll be staring at my bedroom ceiling from now till Christmas, you lucky tart! Yours with the deepest respect etc, signed George. PS Woof woof!" Well, what do you think?
 
 **Blackadder**:
 It's very *moving* sir. Would you mind if I change just one tiny aspect of it?
 
-PR: Which one?
+**Prince**:
+Which one?
 
 **Blackadder**:
 The words.
 
-PR: Oh yes, I'll, I'll, I'll leave the details to you Blackadder. Just make  sure she knows I'm all man... with a bit of animal thrown in. Rrrrgh!
+**Prince**:
+Oh yes, I'll, I'll, I'll leave the details to you Blackadder. Just make  sure she knows I'm all man... with a bit of animal thrown in. Rrrrgh!
 
 **Blackadder**:
 Certainly sir.  [SCORES OUT THE PRINCE'S LETTER]
@@ -395,31 +427,37 @@ Under Amy's Balcony
 (The Prince and Blackadder are hiding behind some bushes. They speak in
 whispers.)
 
-PR: All right, so what's the plan? Shin up the drain and ask her if she'll take delivery of your consignment of German sausage?
+**Prince**:
+All right, so what's the plan? Shin up the drain and ask her if she'll take delivery of your consignment of German sausage?
 
 **Blackadder**:
 No sir, as we rehearsed, poetry first, sausage later.
 
-PR: Right. So what do you think? "Harold the Horny Hunter" should do the trick.
+**Prince**:
+Right. So what do you think? "Harold the Horny Hunter" should do the trick.
 
 **Blackadder**:
 Just remind me of it, sir?
 
-PR:  [LOUDLY] "Harold the Horny hunter, had an enormous horn..."
+**Prince**:
+ [LOUDLY] "Harold the Horny hunter, had an enormous horn..."
 
 **Blackadder**:
 Shh yes yes. It is absolutely excellent sir, however, might I suggest an alternative?  [HANDS THE PRINCE A POEM]
 
-PR: "Lovely little dumpling, how in love I am. Let me be your shepardkins, you can be my lamb." Well, I think we'll be very lucky if she doesn't just come out onto the balcony and vomit over us, but still, let's give it a whirl.
+**Prince**:
+"Lovely little dumpling, how in love I am. Let me be your shepardkins, you can be my lamb." Well, I think we'll be very lucky if she doesn't just come out onto the balcony and vomit over us, but still, let's give it a whirl.
 
 **Blackadder**:
 Just stand right here sir. Right. Call for her romantically.
 
-PR: Right.  [SHOUTS] Oy! Come on out here, you rollicking trolloping sauce bottle!
+**Prince**:
+Right.  [SHOUTS] Oy! Come on out here, you rollicking trolloping sauce bottle!
 
 A:  George?
 
-PR: Woof woof!
+**Prince**:
+Woof woof!
 
  [AMY APPEARS ON THE BALCONY. BLACKADDER GRABS THE PRINCE, COVERING HIS MOUTH.]
 
@@ -430,7 +468,8 @@ Y-y-yes, yes 'tis I, your gorgeous little love bundle.
 
 A:  Oh George, I think you must be the snuggly wuggliest lambkin in the whole of Toyland.
 
-PR: Yuch!  [BLACKADDER SILENCES HIM AGAIN]
+**Prince**:
+Yuch!  [BLACKADDER SILENCES HIM AGAIN]
 
 A:  What was that?
 
@@ -439,7 +478,8 @@ Am, em. Nothing, there was just a little fly in my throaty. Yuch! Yuchh!
 
 A:  Do you want a hanky-wanky to gob the phlegmy wemmy woo into?  [SHE LEANS OVER THE BALCONY, PULLING A HANDKERCHIEF FROM THE TOP OF HER DRESS]
 
-PR: Phwoah! Crikey!
+**Prince**:
+Phwoah! Crikey!
 
 A:  Oh, what was that? Is there someone down there with you?
 
@@ -448,7 +488,8 @@ No, no, no, it was just the wind whistling through the trees and making a noise 
 
 A:  Oh joy! Then come Prince Cuddlykitten, climb up my ivy.
 
-PR: Sausage time!  [STRIDES FORWARD]
+**Prince**:
+Sausage time!  [STRIDES FORWARD]
 
 A:  There is someone down there with you!
 
@@ -465,12 +506,14 @@ A:  Oh, oh, oh you're so brave! And I'm so worn out with all the excitement that
 **Blackadder**:
 Nighty-wighty Amy-wamy.  [SHE VANISHES; TO THE PRINCE] I think it worked, sir. In the morning I shall go in and ask her father; you go out and start spending his money. I can't stand meanness when it comes to wedding presents. And well done sir, you were brilliant.
 
-PR: Was I?
+**Prince**:
+Was I?
 
 **Blackadder**:
 Yes sir.
 
-PR: But I'm in agony!
+**Prince**:
+But I'm in agony!
 
 **Blackadder**:
 Well, that's love for you.
@@ -529,7 +572,8 @@ The Prince's Lounge
 **Blackadder**:
 Sir, you know I told you to go out and spend a lot of money on wedding presents, well appar-
 
-PR:  [SITTING AMONGST A HUGE COLLECTION OF GLITTERING OBJECTS] Yes?
+**Prince**:
+ [SITTING AMONGST A HUGE COLLECTION OF GLITTERING OBJECTS] Yes?
 
 **Blackadder**:
 Nothing.
@@ -842,50 +886,60 @@ The Prince's Bedroom
 
  [BLACKADDER ENTERS WITH THE PRINCE'S BREAKFAST TRAY.]
 
-PR: Aha, brekkers! I could eat fourteen trays of it this morning and still have room for a dolphin on toast!
+**Prince**:
+Aha, brekkers! I could eat fourteen trays of it this morning and still have room for a dolphin on toast!
 
 **Blackadder**:
 Any particular reason for this gluttonous levity sir?
 
-PR: Well, what do you think Blackadder, I'm in love! I'm in love, I'm in love, I'm in love. Oh Amy, bless all ten of your tiny little pinkies. Oh, let's see what's in the paper.  [READS] Oh my God, she's been arrested and hanged!
+**Prince**:
+Well, what do you think Blackadder, I'm in love! I'm in love, I'm in love, I'm in love. Oh Amy, bless all ten of your tiny little pinkies. Oh, let's see what's in the paper.  [READS] Oh my God, she's been arrested and hanged!
 
 **Blackadder**:
  [CASUALLY] Oh really?
 
-PR: It turns out she was a highwayman!
+**Prince**:
+It turns out she was a highwayman!
 
 **Blackadder**:
 Teh, these modern girls.
 
-PR: Apparently someone tipped off the authorities and collected the ten thousand pound reward. What a greasy sneak. Oh, if only I could get my hands on him.
+**Prince**:
+Apparently someone tipped off the authorities and collected the ten thousand pound reward. What a greasy sneak. Oh, if only I could get my hands on him.
 
 **Blackadder**:
 Teh, you can't trust anyone these days sir.
 
-PR: It says here that she had an accomplice.
+**Prince**:
+It says here that she had an accomplice.
 
  [ALARMED, BLACKADDER DROPS THE BREAKFAST TRAY.]
 
-PR: But they don't know who it was.
+**Prince**:
+But they don't know who it was.
 
  [THE TRAY FLIES BACK UP UNTO BLACKADDER'S HANDS.]
 
-PR: Amy, Amy, Amy, I shall never forget you, never ever, ever ever!  [SOBS INTO HIS PILLOW] Right, what's for breakfast?
+**Prince**:
+Amy, Amy, Amy, I shall never forget you, never ever, ever ever!  [SOBS INTO HIS PILLOW] Right, what's for breakfast?
 
 **Blackadder**:
 Kedgeree, sir.
 
-PR: Great. Actually, come to think of it Blackadder, I didn't need to get  married anyway. I've got pots of money.
+**Prince**:
+Great. Actually, come to think of it Blackadder, I didn't need to get  married anyway. I've got pots of money.
 
 **Blackadder**:
 Really?
 
-PR: Mmm. The most extraordinary thing happened. I was a bit peckish during the night, so I nipped downstairs to the biscuit barrel.
+**Prince**:
+Mmm. The most extraordinary thing happened. I was a bit peckish during the night, so I nipped downstairs to the biscuit barrel.
 
 **Blackadder**:
  [WORRIED] The biscuit barrel?
 
-PR: And do you know what I found inside?  [BLACKADDER NODS DESPAIRINGLY] Ten thousand pounds that I never knew I had! I've got so much money now I don't know what to do with it!
+**Prince**:
+And do you know what I found inside?  [BLACKADDER NODS DESPAIRINGLY] Ten thousand pounds that I never knew I had! I've got so much money now I don't know what to do with it!
 
 **Blackadder**:
 How about a game of cards sir?

@@ -1,19 +1,28 @@
-Blackadder III, Episode 5 - Amy and Amiability
-Black Adder III, Episode 5
+Title:      Blackadder III: Episode 5: Amy and Amiability
+Credit:     written by
+Author:     Richard Curtis AND Ben Elton
+Credit:     directed by
+Director:   Mandie Fletcher
+Source:     NULL
+Notes:      UNOFFICIAL TRANSCRIPTION FROM AIRED SHOW
+Original air date: 8 october 1987
+Copyright:  (c) 1987, British Broadcasting Corporation
+Summary:    Following a failed assassination attempt, the Prince Regent hires two actors to tutor him in public speaking.
 
-Amy and Amiability
+# Blackadder III: Episode 5: Amy and Amiability
 
----------------------------------------------------------------------------
+## DRAMATIS PERSONAE
 
-E:  Edmund Blackadder
-B:  Baldrick
-PR: Prince Regent George
+E: Edmund Blackadder
+B: Baldrick
+G: Prince George
+M: Mrs. Miggins
 A:  Miss Amy Hardwood
 H:  Mr. Hardwood
 SC: Sally Cheapside
 DC: The Duke of Cheapside
 S:  The Shadow
-MM: Mrs. Miggins
+
 
 The Palace Kitchens
 -------------------
