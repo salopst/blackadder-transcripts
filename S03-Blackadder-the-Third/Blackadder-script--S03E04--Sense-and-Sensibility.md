@@ -178,16 +178,18 @@ Shoo, Baldrick! Carry on with your cleaning elsewhere. And by the end of tonight
 > Baldrick exits with resignation.
 
 **Prince**:
-Crickey, Blackadder, I'm dicing with death here. The sooner I can show how unusually sensitive I am, the better. [He BURPS] Oh, I just had another brilliant thought.
+Crickey, Blackadder, I'm dicing with death here. The sooner I can show how unusually sensitive I am, the better.
+[He BURPS]
+Oh, I just had another brilliant thought.
 
 **Blackadder**:
-[SKEPTICALLY] Another one, Your Highness?
+[SKEPTICALLY] Another one, your Highness?
 
 **Prince**:
 Yes, another one, actually! You remember that one I, I had about, uh, wearing underwear on the outside to save on laundry bills? Well, what I'm thinking to myself is, "Hello, why don't we ask those two actor chappies we saw tonight to teach me how to recite your speech?" Brilliant, eh?
 
 **Blackadder**:
-No, Your Highness. Feeble.
+No, your Highness. Feeble.
 
 **Prince**:
 What?
@@ -277,7 +279,7 @@ Oh no, mustn't upset the punters. Bums on seats, laddie, bums on seats.
 And what play is this?
 
 **Mossop**:
-It is a piece we penned ourselves, called "The Bloody Murder of the Foul Prince Romero and His Enormous-Bosomed Wife".
+It is a piece we penned ourselves, called "The Bloody Murder of the Foul Prince Romero and His Enormously Bosomed Wife".
 
 **Blackadder**:
 A philosophical work then.
@@ -486,9 +488,7 @@ By the "Scottish Play", I assume you mean *Macbeth*.
 **Keanrick and Mossop**:
 Aahhhhh!
 [SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
-
 Hot potato, orchestra stalls, Puck will make amends.
-
 [PINCH EACH OTHERS NOSES]
 Aaahh!
 
@@ -512,7 +512,6 @@ Good lord, you mean you have to do *that* every time I say *Macbeth*?
 **Keanrick and Mossop**:
 Aahhhhh!
 [SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
-
 Hot potato, orchestra stalls, Puck will make amends.
 [PINCH EACH OTHERS NOSES]
 Aaahh!
@@ -532,7 +531,6 @@ Rather than *Macbeth*?
 **Keanrick and Mossop**:
 Aahhhhh!
 [SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
-
 Hot potato, orchestra stalls, Puck will make amends.
 [PINCH EACH OTHERS NOSES]
 Aaahh!
@@ -590,7 +588,7 @@ What a great honour that it is to be invited here to make merry in the halls of 
 Eeergh!
 
 **Keanrick**:
-Now, Your Highness, shall we begin straight away?
+Now, your Highness, shall we begin straight away?
 
 **Prince**:
 Absolutely, yes. Now, I've got this... um...
@@ -617,12 +615,12 @@ Right. Well, that's sort of like this...
 [THE PRINCE FOLLOWS SUIT, UNINTENTIONALLY COMICALLY.]
 
 **Keanrick**:
-Excellent, Your Highness. Even more so...
+Excellent, your Highness. Even more so...
 
 **Prince**:
 What, oh, like that?
 
-> All three stand with legs riduclously apart. There is a creak.
+> All three stand with legs ridiculously apart. There is a creak.
 
 What was that noise?
 
@@ -723,55 +721,71 @@ You really do walk into these things, don't you, Baldrick?
 Excellent. And now, Sir, at last— the speech.
 
 **Prince**:
-Right. [UNFOLDS HIS SPEECH AND PREPARES TO READ; COUGHS] Ahemm...
+Right. [UNFOLDS HIS SPEECH AND PREPARES TO READ; COUGHS] Ahem...
 
 **Keanrick**:
-No, no, no, no... Your Royal Highness. What have you forgotten?
+No, no, no, no. Your Royal Highness. What have you forgotten?
 
 **Prince**:
 Oh now look, if I stand any more heroically than *this*, I'm in danger of seriously disappointing my future Queen.
 
 **Keanrick**:
-No, no, Your Highness, not the stance... the *roar*.
+No, no, your Highness, not the stance... the *roar*.
 
 **Prince**:
 You want me to roar?
 
 **Mossop**:
-Well, of course we wish you to roar. All the great orators roar before commencing with their speeches. It is the way of things. Ah, Mr. Keanrick, from your Hamlet, please.
+Well, of course we wish you to roar. All the great orators roar before commencing with their speeches. It is the way of things. Ah, Mr. Keanrick, from your *Hamlet*, please.
+
+> Keanrick takes a stance, then...
 
 **Keanrick**:
-Hh-hmm... [ORATES] OOOOoooohhhhh... To be or not to be.
+Hh-hmm. "OOOOoooohhhhh, To be or not to be..."
+
+> Defintely a roar.
 
 **Mossop**:
-From your Julius Caesar.
+From your *Julius Caesar*...
 
 **Keanrick**:
-OoooHHHHOOOOHHH... Friends, Romans, countrymen...
+"OOOOoooohhhhh, Friends, Romans, countrymen..."
 
-[BLACKADDER ENTERS, CARRYING A TRAY.]
+[BLACKADDER ENTERS CASUALLY, CARRYING A TRAY.]
 
 **Mossop**:
 From your leading character, in a play connected with Scotland.
 
 **Blackadder**:
-That's *Macbeth*, isn't it? As: Aahhhhh! Hot potato, off his drawers, pluck to make amends. Owwwwww, oh, oww..
+That's *Macbeth*, isn't it?
+
+**Keanrick and Mossop**:
+Aahhhhh!
+[SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
+Hot potato, orchestra stalls, Puck will make amends.
+[PINCH EACH OTHERS NOSES]
+Aaahh!
 
 **Mossop**:
 [VERY NASALLY] Let's all roar together, shall we? One, two, three...
 
-(The actors and the Prince roar - the Prince's roar being louder and
-embarrassingly long.)
+> They all roar, Prince George loudest and longest of all.
 
 **Keanrick**:
-Excellent, Your Highness. Now shall we try putting it all together?
+Excellent, our Highness. Now shall we try putting it all together?
+
+> Prince George does the stance, the facial expression, gives the loudest roar of all.
 
 **Prince**:
-[ADOPTS HIS HEROIC STANCE, SCREWS UP HIS FACE] RRROOOAAAAHHHHHHhhh...
-    [GLANCES AT HIS SPEECH] Unaccustomed as I am to public speaking...
+RRROOOAAAAHHHHHHhhh...
+[GLANCES AT HIS SPEECH] "Unaccustomed as I am to public speaking..."
 
 **Keanrick**:
-No, no, no, alas, I fear you mew it like a frightened tree. May I see the speech? [THE ACTORS MUTTER TOGETHER, LAUGHING] Who wrote this dribble?
+No, no, no, sirem no. Alas, I fear you mew it like a frightened tree. And may I see the speech?
+
+[THE ACTORS READ, MUTTER TOGETHER WIT RIDICULING LAUGH.]
+
+Who wrote this dribble?
 
 [ALL LOOK AT EDMUND.]
 
@@ -783,15 +797,19 @@ Is there a problem with the speech?
 **Prince**:
 Well, yes, there is a problem, actually. The problem is that you wrote it, Mr. Hopelessly-Drivelly-Can't-Write-For-Toffee-Crappy-Butler-Weed!
 
-(The actors laugh again. There is a long pause, then Blackadder drops his
-tray, obviously insulted.)
+[THE ACTORS LAUGH AGAIN. THERE IS A LONG PAUSE, THEN BLACKADDER DROPS HIS TRAY, OBVIOUSLY INSULTED.]
 
 **Blackadder**
-Whoops! The Kitchens
-------------
+Whoops!
+
+> He exits. Perhaps for the last time.
+
+## SCENE 10: THE KITCHEN
+
+> Blackadder enters. Baldrick is scrubbing the steps.
 
 **Baldrick**:
-They want their supper, Sir?
+Shall I get their supper, Sir?
 
 **Blackadder**:
 Yes, preferably something that has first passed through the digestive system of the cat. And you'll have to take it up yourself.
@@ -800,15 +818,22 @@ Yes, preferably something that has first passed through the digestive system of 
 Why?
 
 **Blackadder**
-Because I'm leaving, Baldrick. I'm about to enter the job market.
-    [READS THE NEWSPAPER] Right, let's see... Situations vacant: Mr. and Mrs. Pitt are looking for a baby-minder to take Pitt the Younger to Parliament... there's a fellow called George Stevenson has invented a moving kettle... wants someone to help with the marketing... oh, and there's a foreign opportunity here. Treacherous, malicious, unprincipled cad, preferably non-smoker, wanted to be King of Sardinia. No time wasters please. By Napoleon Bonaparte, PO Box 1, Paris. Right! We're on our way! The Prince's Dining Room
-------------------------
+Because I'm leaving, Baldrick. I'm about to enter the job market.Right, let's see...
+
+> He picks up a newspaper and settles for a good read.
+
+Situations Vacant: Mr. and Mrs. Pitt are looking for a baby-minder to take Pitt the Younger to Parliament. There's a fellow called George Stevenson has invented a moving kettle... wants someone to help with the marketing. Oh, and there's a foreign opportunity here— "Treacherous, malicious, unprincipled cad, preferably non-smoker wanted to be King of Sardinia. No time wasters please. By Napoleon Bonaparte, PO Box 1, Paris".
+Right! We're on our way!
+
+## SCENE 11: THE DINING ROOM
+
+> Prince George and the actors are at supper.
 
 **Mossop**:
-Oh, ah, Sir... about costume. Any thoughts?
+Oh, ah, Sir, about costume. Any thoughts?
 
 **Prince**:
-Well, enormous trousers, certainly. And I thought perhaps an Admiral's uniform, because we know what all the nice girls love, don't we?
+Well, enormous trousers, certainly. Uhm. And I thought perhaps an admiral's uniform, because we know what all the nice girls love, don't we?
 
 [THEY ALL LAUGH.]
 
@@ -816,7 +841,10 @@ Well, enormous trousers, certainly. And I thought perhaps an Admiral's uniform, 
 I'll tell you what, why don't I go and try them on for you?
 
 **Mossop**:
-Oh, super. G:  Help yourselves to  wine. You'll need a stiff drink when you see the size of these damn trousers!
+Oh, what a super idea.
+
+**Prince**:
+Help yourselves to wine. You'll need a stiff drink when you see the size of these damn trousers!
 
 [THE ACTORS LAUGH AGAIN. THE PRINCE LEAVES; THE LAUGHTER DIES ABRUPTLY.]
 
@@ -827,17 +855,20 @@ Oh, my dear, what a ghastly evening!
 You're so right, love.
 
 **Keanrick**:
-Look, while he's gone, why don't we have a quick read-through of "The Murder of Prince Romero and His Enormous-Bosomed Wife"?
+Look, while he's gone, why don't we have a quick read-through of "The Murder of Prince Romero and His Enormously Bosomed Wife"?
 
 **Mossop**:
-Act 1, Scene 1?
+Act one, Scene one?
 
 **Keanrick**:
 Hmmm.
 
 **Mossop**
-Spring has come, with all its gentle showers. Methinks it's time to hack the Prince to death. The Kitchens
-------------
+"Spring has come, with all its gentle showers. Methinks it's time to hack the Prince to death..."
+
+## SCENE 12: THE KITCHEN
+
+> Blackadder is all packed and ready to go, with hat and cape on.
 
 **Blackadder**:
 Baldrick, I would like to say how much I will miss your honest and friendly companionship.
@@ -846,12 +877,16 @@ Baldrick, I would like to say how much I will miss your honest and friendly comp
 Aaahh, thank you Mr. B.
 
 **Blackadder**:
-But as we both know, it'll be an utter lie. I will therefore confine myself to saying simply, "Sod off," and if I ever meet you again, it'll be twenty billion years too soon.
+But as we both know, it'll be an utter lie. I will therefore confine myself to saying simply, "Sod off and if I ever meet you again, it'll be twenty billion years too soon."
+
+> And he leaves forever...
 
 [BLACKADDER WALKS OUT OF THE ROOM...]
 
 **Baldrick**:
 Goodbye, you lazy big-nosed, rubber-faced bastard.
+
+> Or not. Blackadder reappears in the doorway.
 
 [...BUT NOT OUT OF EARSHOT; HE COMES BACK IN. BALDRICK LOOKS WORRIED.]
 
@@ -859,49 +894,63 @@ Goodbye, you lazy big-nosed, rubber-faced bastard.
 I fear, Baldrick, that you will soon be eating those badly chosen words. I wouldn't bet you a single groat that you can survive five minutes here without me.
 
 **Baldrick**:
-Oh come on, Mr. B., it's not as though we're gonna get murdered or anything the minute you leave, is it?
+Oh come on, Mr. B., it's not as though we're going to get murdered or anything the minute you leave, is it?
 
 **Blackadder**:
 Hope springs eternal, Baldrick.
 
+> And he leaves again. The bell rings.
+
 [BLACKADDER LEAVES; THE BELL RINGS.]
 
 **Baldrick**
-Coming! The Prince's Dining Room
-------------------------
+Coming!
 
-(The actors are still rehearsing their play. Baldrick opens the door and
-listens.)
+## SCENE 13: THE DINING ROOM
+
+> Baldrick walks along the corridor towards the dining room. He is about to knock but hears the actors talking very loudly. They don't notice him.
+
+[THE ACTORS ARE STILL REHEARSING THEIR PLAY. BALDRICK OPENS THE DOOR AND LISTENS.]
 
 **Keanrick**:
-Oooooaaahhh, let's kill the Prince. Who will strike first?
+Oooooaaahhh. Let's kill the Prince. Who will strike first?
 
 **Mossop**:
 Let me, and let this dagger's point prick out his soft eyeball and sup with glee upon its exquisite jelly.
+
+> Baldrick is terrified at what he has just heard.
 
 **Keanrick**:
 Have you the stomach?
 
 **Mossop**:
-I have not killed him yet, Sir, but when I do, I shall have the stomach and the liver, too, and the floppily-doppolies in their horrid glue.
+I have not killed him yet, Sir,  
+But when I do,  
+I shall have the stomach  
+And the liver, too,
+And the floppily-doppolies
+In their horrid glue.
 
 **Keanrick**:
-If a servant shall hear us in our plotting?
+What if a servant shall hear us in our plotting?
 
 **Mossop**:
-Ah ha! Then shall we  have servant sausages for tea!
-
-**Keanrick**:
+Ah ha! Then shall we have servant sausages for tea,  
 And servant rissoles shall our supper be!
 
-[BALDRICK RUNS OFF IN TERROR, IN SEARCH OF THE PRINCE.] The Prince's Dressing-room
---------------------------
+[BALDRICK RUNS OFF IN TERROR, IN SEARCH OF THE PRINCE.]
+
+## SCENE 14: PRINCE GEORGE'S CHAMBERS
+
+> Prince George is trying on his big trousers. Baldrick charges in, terrified and yelling.
 
 **Baldrick**:
-[SHOUTING] Murder! Murder! The Revolution's started!!
+Murder! Murder! The Revolution's started!!
 
 **Prince**:
-[WEARING A HUGE PAIR OF TROUSERS] What?!
+What?!
+
+> He draws his sword and gets Baldrick by the throat.
 
 **Baldrick**:
 A plot, a plot to kill you!
@@ -910,13 +959,13 @@ A plot, a plot to kill you!
 Ah, so you've come clean at last, have you, you bloody little poor person!
 
 **Baldrick**:
-No, look, the actors downstairs, they're anarchists!
+No, not me— the actors downstairs— they're anarchists!
 
 **Prince**:
 Anarchists!?
 
 **Baldrick**:
-Yeah, I heard them plotting. They're gonna poke out your liver, turn me into rissole, and suck on your exquisite floppily-doppolies!
+Yeah, I heard them plotting. They're going to poke out your liver, turn me into rissole, and suck on your exquisite floppily-doppolies!
 
 **Prince**:
 Oh, what are we going to do?
@@ -937,34 +986,36 @@ What? Why?
 You were rude to him, so he left.
 
 **Prince**:
-Oh no! What a mad, blundering, incredibly handsome nincompoop I've been! What are we to do? If we go downstairs, they'll chop us up and eat us alive! We're doomed, doomed!
+Oh no! What a mad, blundering, incredibly handsome young nincompoop I've been! What are we to do? If we go downstairs, they'll chop us up and eat us alive! We're doomed, doomed! Doomed!
 
 [BALDRICK WHINES. SUSPENSE MUSIC STRIKES UP...]
 
-**Prince**:
-SHhh! Oh...
+**Baldrick**:
+SHhh! Shhh! Oh...
+
+> They hear footsteps in the distance, getting closer. They both cower. Blackadder enters.
 
 (Baldrick whimpers. We hear footsteps, getting closer. Baldrick and
 George clutch each other. There is a creak, just before... Blackadder
 enters.)
 
 **Blackadder**:
-Good evening, Your Highness.
+[HE CONSUTS HIS WATCH] Good evening, your Highness.
 
 **Prince**:
-Oh, Blackadder.
+Oh, Blackadder!
 
 **Blackadder**:
-Four minutes, twenty-two seconds, Baldrick. You owe me a groat.
+Four minutes  twenty-two seconds. Baldrick, you owe me a groat.
 
 **Prince**:
 Thank God you're here! We desperately need you!
 
 **Blackadder**:
-Who, me, Sir? Mr. Thicky-Black-Thicky-Adder-Thicky?
+Who? Me, Sir? Mr. Thicky-Black-Thicky-Adder-Thicky?
 
 **Prince**:
-Oh tish!
+Oh! Tish! Nonsense!
 
 **Blackadder**:
 Mr. Hopelessly-Drivelly-Can't-Write-For-Toffee-Crappy-Butler-Weed?
@@ -976,56 +1027,80 @@ Yes, I'm...
 Mr. Brilliantly-Undervalued-Butler who hasn't had a raise in a fortnight?
 
 **Prince**:
-Take an extra thousand? Guineas? Per month?
+Take an extra thousand...
+
+> Blackadder inspects his nails casually.
+
+ ...Guineas?... Per month?
 
 **Blackadder**:
 All right. What's your problem?
 
 **Prince**:
-Well look, the actors have turned out to be vicious anarchists! They intend to kill us all!
+Well, the actors have turned out to be vicious anarchists!
+
+> Blackadder is a touch skeptical.
+
+They intend to kill us all!
 
 **Blackadder**:
-What, are they going to *bore* us to death?
+What, are they going to do— *bore* us to death?
 
 **Prince**:
-No, no, no, stab us! Baldrick overheard them.
+No, no, no! Stab us! Baldrick overheard them.
 
 **Baldrick**:
-I did!
+I did.
 
 **Blackadder**:
 Are you sure they meant it, Sir?
 
 **Prince**:
-Quite sure, Baldrick, how far apart were their legs?
+Quite sure. Baldrick, how far apart were their legs?
 
 **Baldrick**:
-Oh, this far. [SPREADS HIS LEGS]
+Oh, this far.
+[SPREADS HIS LEGS]
 
 **Prince**
-And their nipples? B: That far. [INDICATES ON HIS CHEST] E: Alright, Sir, I'll see what I can do. The Prince's Dining Room
-------------------------
+And their nipples?
+
+**Baldrick**:
+That far.
+[INDICATES ON HIS CHEST]
+
+**Blackadder**:
+Alright, Sir, I'll see what I can do.
+
+## SCENE 15: CORRIDOR AND DINING ROOM
+
+> Blackadder reaches the door to the dining room and listens.
 
 **Mossop**:
-To torture him, I lust. Let's singe his hair, and up his nostrils hot bananas thrust.
+To torture him, I lust  
+Let's singe his hair,
+And up his nostrils
+Hot bananas thrust.
 
 **Blackadder**:
 Rehearsal's going well, gentlemen?
 
 **Mossop**:
-Begone. A mere butler with the intellectual capacity of a squashed apricot can be of no use to us.
+Begone!
+A mere butler with the intellectual capacity of a squashed apricot can be of no use to us.
 
 **Keanrick**:
-Indeed yes, Sir. Your participation is as irritating as a potted cactus in a monkey's pajamas.
+Yes indeed. Yes, Sir. Your participation is as irritating as a potted cactus in a monkey's pajamas.
 
 **Blackadder**
-Well, in that case, I won't interrupt you any longer. Sorry to disturb you. The Prince's Dressing-room
---------------------------
+Well, in that case, I won't interrupt you any longer. Sorry to disturb, Gentlemen.
 
-[BALDRICK AND THE PRINCE ARE COWERING UNDER THE TABLE.]
+## SCENE 16: PRINCE GEORGE'S CHAMBERS
+
+> Prince George and Baldrick are hiding under the table. Blackadder enters.
 
 **Prince**:
-Blackadder, thank God you're safe! Well, what happened?
+Oh, Blackadder! Thank God you're safe! Well, what happened?
 
 **Blackadder**:
 Sir, there was no need to panic. It was all perfectly straightforward.
@@ -1036,48 +1111,71 @@ Well?
 **Blackadder**:
 They're traitors, Sir. They must be arrested, brutally tortured and executed forthwith.
 
-**Prince**
-Bravo! [BANGS HIS HEAD UNDER THE TABLE] The Prince's Lounge
--------------------
+[THE PRINCE AND BALDRICK CHEER IN UNISON; PRINCE BANGS HIS HEAD ON THE TABLE]
 
-[LATER. THE ACTORS ARE TIED UP WITH TWO GUARDS HOLDING THEM.]
+**Prince**:
+Bravo!
+
+**Baldrick**:
+Hooray!
+
+SCENE 17: THE DINING ROOM
+> Two soldiers have Mossop and Keanrick bound. Blackadder, Baldrick, and Prince George look on.
 
 **Mossop**:
-But Your Highness, there's been a terrible mistake.
+But, your Highness, there's been a terrible mistake.
 
 **Blackadder**:
-That's what they were bound to say, Sir.
+That's what they were *bound* to say, Sir.
 
 **Keanrick**:
-It was a play, Sir, a play! Look, all the words you heard written down on that page.
+It was a play, Sir. A play! Look, all the words you heard written down on that paper.
 
 **Blackadder**:
-Textbook, stuff again, you see. The criminals' vanity always makes them make one tiny, but fatal, mistake. Theirs was to have their entire conspiracy printed and published in plain manuscript. (to Guards) Take them away! As: Mercy, we beg for mercy... please sir.
+Textbook, stuff again, you see. The criminals' vanity always makes them make one tiny, but fatal, mistake. Theirs was to have their entire conspiracy printed and published in plain manuscript.
+[TO GUARDS]
+Take them away!
+
+> The actors are led out, bound— and bound for certain death.
+
+**Mossop and Keanrick**:
+Mercy! We beg for mercy... please, Sir.
 
 **Blackadder**:
-I have got only one thing to say to you... *Macbeth*! As: Aahhhhh! Hot potato, off his drawers, pluck to make amends...
+I have got only one thing to say to you... *Macbeth*!
 
-[THE ACTORS ARE LED OUT.]
+**Keanrick and Mossop**:
+Aahhhhh!
+[SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
+Hot potato, orchestra stalls, Puck will make amends.
+[PINCH EACH OTHERS NOSES]
+Aaahh!
+
+[THE ACTORS ARE DRAGGED AWAY.]
 
 **Prince**:
 Well done, Bladder! How can I ever thank you?
 
 **Blackadder**:
-Well, you can start by not calling me "Bladder", Sir. [CALLS OUT] Macbeth!
+Well, you can start by not calling me "Bladder", Sir.
 
-[DISTANT SOUNDS OF THE ACTORS' RITUAL DRIFT IN FROM OUTSIDE...]
+> He shoult out into the hall.
+
+*Macbeth*!
+
+[DISTANT SOUNDS OF THE ACTORS' SUPERSTITIOUS RITUAL DRIFT IN FROM OUTSIDE...]
 
 **Prince**:
 Of course, Bladder. No sooner said than done. No hard feelings?
 
 **Blackadder**:
-No sir. It's good to be back in the saddle. Did I say saddle? I mean harness.
+No sir. It's good to be back in the saddle— did I say "saddle"? I mean "harness".
 
 **Prince**:
 Bravo! So we're the best of friends as ever we were.
 
 **Blackadder**:
-Absolutely sir.
+Absolutely, Sir.
 
 **Prince**:
 Hurrah!
@@ -1095,8 +1193,59 @@ I was hoping you might play the title role, Sir.
 What a roaringly good idea! What's the play called?
 
 **Blackadder**:
-Thick Jack Clot Sits in the Stocks and Gets Pelted with Rancid Tomatoes.
+"Thick Jack Clot Sits in the Stocks and Gets Pelted with Rancid Tomatoes".
 
 **Prince**:
-Excellent! For the BENEFIT of SEVERAL VIEWERS MR. CURTIS & MR. ELTON'S Much admir'd Comedy B L A C K   A D D E R T h e   T H I R D OR SENSE and SENILITY was performed with appropriate Scenery Dresses etc. by EDMUND BLACKADDER, butler to the Prince, Mr. ROWAN ATKINSON Baldrick, a dogsbody, Mr. TONY ROBINSON The Prince Regent, their master, Mr. HUGH LAURIE Keanrick, - thespians, Mr. HUGH PADDICK Mossop, /            Mr. KENNETH CONNOR Mrs. Miggins, a coffee shoppekeeper, Miss. HELEN ATKINSON-WOOD Anarchist, Mr. BEN ELTON MUSIC [NEVER PERFORM'D BEFORE], Mr. HOWARD GOODALL designer of graphics, Mr. GRAHAM McCALLUM buyer of properties, Miss. JUDY FARR designer of costumes, Miss. ANNIE HARDINGE designer of make-up, Miss. VICKY POCOCK mixer of vision, Miss. HEATHER GILDER supervisor of cameras, Mr. RON GREEN editor of videotape, Mr. CHRIS WADSWORTH director of lighting, Mr. RON BRISTOW co-ordinator of technicalities, Mr. RAY HIDER supervisor of sound, Mr. PETER BARVILLE assistant to production, Miss. NIKKI COCKCROFT assistant manager of floors, Mr. DUNCAN COOPER manager of production, Miss. OLIVIA HILL the designer, Mr. ANTONY THORPE the director, Miss. MANDIE FLETCHER the producer, Mr. LLOYD To conclude with Rule Britannia in full chorus NO MONEY RETURN'D
-                            [C] BBC  MCMLXXXVII
+Excellent!
+
+[END CREDITS BEGIN]
+
+-------------------------------------------------------------------------------
+
+                                 For the
+                        BENEFIT of SEVERAL VIEWERS
+                         MR. CURTIS & MR. ELTON'S
+                            Much admir'd Comedy
+                           B L A C K   A D D E R
+                             T h e   T H I R D
+                                    OR
+                            INK and INCAPABILITY
+             was performed with appropriate Scenery Dresses etc.
+                                    by
+                             EDMUND BLACKADDER,
+                           butler to the Prince,
+                            Mr. ROWAN ATKINSON
+                   Baldrick, a dogsbody, Mr. TONY ROBINSON
+              The Prince Regent, their master, Mr. HUGH LAURIE
+              Dr. Samuel Johnson, noted for his fat dictionary,
+                            Mr. ROBBIE COLTRANE
+                     Mrs. Miggins, a coffee shoppekeeper,
+                         Miss. HELEN ATKINSON-WOOD
+               Mossop,   \              Mr. HUGH PADDICK 
+                          >  thespians
+               Keanrick, /              Mr. KENNETH CONNOR 
+
+             MUSIC [NEVER PERFORM'D BEFORE], Mr. HOWARD GOODALL
+
+                 designer of graphics, Mr. GRAHAM McCALLUM
+                    buyer of properties, Miss. JUDY FARR
+                 designer of costumes, Miss. ANNIE HARDINGE
+                  designer of make-up, Miss. VICKY POCOCK
+                    mixer of vision, Miss. ANGELA WILSON
+                    supervisor of cameras, Mr. RON GREEN
+                  editor of videotape, Mr. CHRIS WADSWORTH
+                   director of lighting, Mr. RON BRISTOW
+               co-ordinator of technicalities, Mr. JOHN LATUS
+                  supervisor of sound, Mr. PETER BARVILLE
+               assistant to production, Miss. NIKKI COCKCROFT
+               assistant manager of floors, Mr. DUNCAN COOPER
+                  manager of production, Miss. OLIVIA HILL
+                      the designer, Mr. ANTONY THORPE
+
+                    the director, Miss. MANDIE FLETCHER
+
+                          the producer, Mr. LLOYD
+
+                To conclude with Rule Britannia in full chorus
+                             NO MONEY RETURN'D
+                            [C] BBC  MCMLXXXVII 
