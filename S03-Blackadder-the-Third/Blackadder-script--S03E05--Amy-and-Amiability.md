@@ -46,7 +46,9 @@ But this is a really good one. You become a dashing highwayman, then you can pay
 Baldrick, I could become a prostitute and pay my bills, and everyone would want to sleep with me— but I do consider certain professions beneath me. But besides which, I fail to see why a common thief should be idolized, just because he has a horse between his legs.
 
 **Baldrick**:
-My favourite's The Shadow.  [ADMIRINGLY] What a man! They say he's half-way to being the new Robin Hood.
+My favourite's The Shadow.
+
+[ADMIRINGLY] What a man! They say he's half-way to being the new Robin Hood.
 
 **Blackadder**:
 Why only half-way?
@@ -107,7 +109,7 @@ Yes, well, it's all down to practise. I'm a natural, apparently. The only drawba
 I'm afraid that's impossible sir. I'm as poor as a church mouse that's just had an enormous tax bill on the very day his wife ran off with another mouse, taking all the cheese.
 
 **Prince**:
-Well what am I going to do?
+Well, what am I going to do?
 
 **Blackadder**:
 Yes, it's a difficult one.
@@ -116,7 +118,7 @@ Yes, it's a difficult one.
 Hmm.
 
 **Blackadder**:
-Let's see now. You can't borrow money, you're not going to inherit any money, and obviously you can't earn money. Sir, sir, drastic situations call for drastic measures. If you can't make money, you'll have to marry it.
+Let's see now. You can't borrow money, you're not going to inherit any money, and obviously you can't earn money. Sir, Sir, drastic situations call for drastic measures. If you can't make money, you'll have to marry it.
 
 **Prince**:
 Marry? Never! I'm a gay bachelor, Blackadder. I'm a roarer, a rogerer, a gorger and a puker! I can't marry, I'm young, I'm firm buttocked, I'm...
@@ -128,7 +130,7 @@ Broke?
 Well, yes, I suppose so.
 
 **Blackadder**:
-And don't forget, Sir, that the modern Church smiles on roaring and gorging within wedlock, and indeed rogering is keenly encouraged.
+And don't forget, Sir, that the modern Church smiles on roaring and gorging within wedlock. And indeed rogering is keenly encouraged.
 
 **Prince**:
 And the puking?
@@ -147,8 +149,7 @@ That goes without saying!
 
 ## SCENE 3: THE KITCHEN
 
-(Blackadder is leafing through a book, while in the background Baldrick is
-pulling the giblets out of his bird.)
+> Blackadder is consulting a large tome. Baldrick is gutting a chicken. Blackadder slams the book shut.
 
 **Blackadder**:
 Oh God!
@@ -163,7 +164,7 @@ I can't find a single person suitable to marry the prince.
 Oh please keep trying. I love a royal wedding. The excitement, the crowds, the souvenir mugs, the worrying about whether the bride's lost weight.
 
 **Blackadder**:
-Unlikely with this lot I'm afraid. If the prince had stipulated "must weigh a quarter of a ton" we'd be laughing. Of the 262 princesses in Europe, 165 are over 80, they're out, 47 are under 10, they're out, and 39 are mad.
+Unlikely with this lot, I'm afraid. If the prince had stipulated "must weigh a quarter of a ton", we'd be laughing. Of the 262 princesses in Europe, 165 are over 80, they're out, 47 are under 10, they're out, and 39 are mad.
 
 **Baldrick**:
 Well they sound ideal.
@@ -175,7 +176,7 @@ Well they would be if they hadn't all got married last week in Munich to the sam
 And what about them?
 
 **Blackadder**:
-Well, there's  Grand Duchess Sophia of Turin. We'll never get her to marry him.
+Well, there's Grand Duchess Sophia of Turin. We'll never get her to marry him.
 
 **Baldrick**:
 Why not?
@@ -193,10 +194,14 @@ Caroline of Brunswick as the only available princess in Europe.
 And what's wrong with her?
 
 **Blackadder**:
+[SUDDENLY SHOUTING]
+
 "Get more coffee! It's horrid! Change it! Take me roughly from behind! No, not like that, like this! Trousers off! Tackle out! Walk the dog! Where's my presents?"
 
 **Baldrick**:
- [FLUSTERED] All right! Which one do you want me to do first?
+> Baldrick is very shaken by this outburst.
+
+All right! Which one do you want me to do first?
 
 **Blackadder**:
 No, that's what Caroline's like. She is famous for having the worst personality in Germany. And as you can imagine, that's up against some pretty stiff competition.
@@ -205,7 +210,11 @@ No, that's what Caroline's like. She is famous for having the worst personality 
 So you're stuck then.
 
 **Blackadder**:
-Yes, I'm afraid I am. Unless, oh unless! Pass me the paper Baldrick quick.  [HE OPENS THE PAPER] Baldrick, why has half the front page been cut out?
+Yes, I'm afraid I am. Unless, oh unless! Pass me the paper Baldrick, quick.
+
+[HE OPENS THE PAPER]
+
+Baldrick, why has half the front page been cut out?
 
 **Baldrick**:
 I don't know.
@@ -226,7 +235,8 @@ Oh, I can't help it Mr B. His life is so dark and shadowy and full of fear and t
 So is going to the toilet in the middle of the night, but you don't keep a scrapbook on it.
 
 **Baldrick**:
- [SURPRISED] I do.
+ [SURPRISED]
+ I do.
 
 **Blackadder**:
 Let's see. Now let's see, society pages. You see, it needn't necessarily be a princess. All the Prince wants is someone pretty and rich.
@@ -235,26 +245,26 @@ Let's see. Now let's see, society pages. You see, it needn't necessarily be a pr
 Oh dear, that rules me out then.
 
 **Blackadder**:
-Now, let me see. "Beau Brummel in purple pants probe." "King talks to tree. Phew what a loony!" God, the Times has really gone downhill recently hasn't it! Aha. Listen to this, listen to this: "Mysterious Northern beauty, Miss Amy Hardwood, comes to London and spends flipping great wadges of cash!" That's our baby!
+Now, let me see. "Beau Brummel in purple pants probe." "King talks to tree. Phew what a loony!" God, *The Times* has really gone downhill recently hasn't it! Aha. Listen to this, listen to this: "Mysterious Northern beauty, Miss Amy Hardwood, comes to London and spends flipping great wadges of cash!" That's our baby!
 
 ## SCENE 4: PRINCE GEORGE'S CHAMBERS
 
- [BLACKADDER IS BRUSHING DOWN THE PRINCE'S JACKET.]
+> Blackadder is brushing down the prince's coat.
 
 **Prince**:
 Honestly Blackadder, I don't know why I'm bothering to get dressed. As soon as I get to the Naughty Hellfire Club I'll be debagged and radished for non-payment of debts.
 
 **Blackadder**:
-Radished, sir?
+"Radished", sir?
 
 **Prince**:
-Yes, they pull your breeches down and push a large radish right up your-
+Yes, they pull your breeches down and push a large radish right up your—
 
 **Blackadder**:
 Yes, yes, yes, all right. There's no need to hammer it home.
 
 **Prince**:
-Well as a matter of fact they do often have to-
+Well as a matter of fact they do often have to...
 
 **Blackadder**:
 No, no! No! Your em, your money worries are, are, are over sir.
@@ -266,7 +276,7 @@ Well hoorah for that!
 I have found you a bride. Her name is Amy, daughter of the noted industrialist, Mr Hardwood.
 
 **Prince**:
-Oh dammit Blackadder, you know I loathe industrialists. Sad, balding, little proles in their "damn your eyes" whiskers. All puffed up just because they know where to put the legs on a a pair of trousers.
+Oh dammit, Blackadder, you know I loathe industrialists. Sad, balding, little proles in their "damn your eyes" weskits. All puffed up just because they know where to put the legs on a pair of trousers.
 
 **Blackadder**:
 Eh, believe me, these people are the future. This man probably owns half of Lancashire. His family's got more mills than, than you've got brain cells.
@@ -293,7 +303,7 @@ It ravels cotton sir.
 What for?
 
 **Blackadder**:
-That I cannot say sir. I am one of these people who are quite happy to wear cotton, but have no idea how it works. She is also a beauty, sir.
+That I cannot say sir. I am one of these people who are quite happy to wear cotton, but have no idea how it works. She is also a beauty, Sir.
 
 **Prince**:
 Well if she's gonna be my bird, she'd better be! Right, so what's the plan?
@@ -302,7 +312,7 @@ Well if she's gonna be my bird, she'd better be! Right, so what's the plan?
 Well I thought I could take her a short note expressing your honourable intentions.
 
 **Prince**:
-Yes, yes, I think so too. All right then, well take this down. Eh, "From His Royal Highness, the Prince of Wales to Miss Amy Hardwood. Tally-ho my fine saucy young trollop! Your luck's in! Trip along here with all your cash, and some naughty night attire, and you'll be staring at my bedroom ceiling from now till Christmas, you lucky tart! Yours with the deepest respect etc, signed George. PS Woof woof!" Well, what do you think?
+Yes, yes, I think so too. All right then, well take this down. Eh, "From His Royal Highness, the Prince of Wales to Miss Amy Hardwood. Tally-ho my fine, saucy young trollop! Your luck's in! Trip along here with all your cash, and some naughty night attire, and you'll be staring at my bedroom ceiling from now till Christmas, you lucky tart! Yours with the deepest respect etc, signed George. PS Woof woof!" Well, what do you think?
 
 **Blackadder**:
 It's very *moving* sir. Would you mind if I change just one tiny aspect of it?
@@ -317,85 +327,106 @@ The words.
 Oh yes, I'll, I'll, I'll leave the details to you Blackadder. Just make  sure she knows I'm all man... with a bit of animal thrown in. Rrrrgh!
 
 **Blackadder**:
-Certainly sir.  [SCORES OUT THE PRINCE'S LETTER]
+Certainly sir.  
 
-The Home of Amy Hardwood
-------------------------
+[SCORES OUT THE PRINCE'S LETTER]
+
+## SCENE 5: AMY HARDWOOD'S ROOM
+
+> The room is very fluffy and pretty. Blackadder is reading to Amy, who is a total drip. It is not quite the same letter.
 
 **Blackadder**:
-From his Royal Highness the Prince of Wales to Miss Amy Hardwood:- "The upturned tilt of you tiny wee nosy, smells as sweet as a great big posy." Fanciful stuff of course madam, but, but from the heart.
+"From his Royal Highness, the Prince of Wales to Miss Amy Hardwood:— The upturned tilt of you tiny, wee nosey, smells as sweet as a great big posy." Fanciful stuff of course madam, but, but from the heart.
 
-A:  He says my nosy is tiny ?
+**Amy**:
+He says my nosey is tiny ?
 
 **Blackadder**:
 And wee, madam.
 
-A:  Well he must be an awful clever clogs, because you see, my nosy is tiny, and so wee, that I sometimes think the pixies gave it to me!
+**Amy**:
+Wel,l he must be an awful clever clogs, because you see, my nosey is tiny, and so wee, that I sometimes think the pixies gave it to me!
+
+> She gives a tiny tinkling laugh.
+> Blackadder is stony-faced. Not really his type of woman.
 
 **Blackadder**:
-He continues. "Oh Lady Amy, queen of all your sex." I apologise for the word, madam, but Prince George is a man of passion.
+He continues... "Oh Lady Amy, queen of all your sex"... I apologize for the word, Madam, but Prince George is a man of passion.
 
-A:  Oh, don't worry, I can get pretty cross myself sometimes. Tell me Mr. Blackadder, I've heard a teensy rumour that the Prince has the manners of a boy cow's dingle dangle. What do you have to say to that?
-
-**Blackadder**:
-Oh, that is a lie madam. Prince George is shy and just pretends to be bluff and crass and unbelievably thick and gittish, whilst deep down he is a soft little marshmallowy, pigletty type of creature.
-
-A:  Oh I'm so glad, because you see, I'm a delicate tiny thing myself, weak and silly and like a little fluffy rabbit. So I could never marry a horrible heffalump, or I might get squished. Tell me, when can I meet the lovely Prince?
+**Amy**:
+Oh, don't worry, I can get pretty cross myself sometimes. Tell me, Mr. Blackadder, I've heard a teensy rumour that the Prince has the manners of a boy cow's dingle-dangle. What do you have to say to that?
 
 **Blackadder**:
- [SURPRISED] You want to meet him?
+Oh, that is a lie, Madam. Prince George is shy and just pretends to be bluff and crass and unbelievably thick and gittish, whilst deep down he is a soft little marshmallowy, pigletty type of creature.
 
-A:  Well if we're going to get married I think I probably ought to. I know! Tell him to come and serenade me tonight. I'll be on my balcony in my jim-jams.
+**Amy**:
+Oh I'm so glad, because you see, I'm a delicate tiny thing myself, weak and silly and like a little fluffy rabbit. So I could never marry a horrible heffalump, or I might get squished. Tell me, when can I meet the lovely Prince?
+
+**Blackadder**:
+ [SURPRISED]
+ You want to meet him?
+
+**Amy**:
+Well if we're going to get married I think I probably ought to. I know! Tell him to come and serenade me tonight. I'll be on my balcony in my jim-jams.
 
 **Blackadder**:
 Certainly madam.
 
- [MR HARDWOOD ENTERS.]
+> He is about to go when Mr Hardwood enters. A definitively bluff Northerner.
 
-H:  Ay up! Who's this big girl's blouse then ?
+**Hardwood**:
+Eh up! Who's this big girl's blouse, then ?
 
-A:  Father, this is Mr. Blackadder, he's come a-wooing from the Prince.
+**Amy**:
+Father, this is Mr. Blackadder, he's come a-wooing from the Prince.
 
 **Blackadder**:
-You have a beautiful and charming daughter, sir.
+You have a beautiful and charming daughter, Sir.
 
-H:  Indeed I do. I love her more than any pig, and that's saying summat!
+**Hardwood**:
+Indeed I do. I love her more than any pig, and that's saying summat!
 
 **Blackadder**:
 It certainly is.
 
-H:  And let me tell you, I'd no more place her in the hands of an unworthy man than I'd place my John Thomas in the hands of a lunatic with a pair of scissors.
+**Hardwood**:
+And let me tell you, I'd no more place her in the hands of an unworthy man than I'd place my John Thomas in the hands of a lunatic with a pair of scissors.
 
 **Blackadder**:
-An attitude that does you credit sir.
+An attitude that does you credit, Sir.
 
-H:  I'd rather take off all my clothes and paint my bottom blue than give her to a man who didn't love her!
-
-**Blackadder**:
-What self-respecting father could do more ?
-
-H:  On the other hand, if he's a prince, he can have her for ten bob and a pickled egg.
+**Hardwood**:
+I'd rather take off all my clothes and paint my bottom blue than give her to a man who didn't love her!
 
 **Blackadder**:
-I can see where your daughter gets her ready wit, sir.
+What self-respecting father could do more?
 
-H:  I thank you.
+**Hardwood**:
+On the other hand, if he's a prince, he can have her for ten bob and a pickled egg.
+
+**Blackadder**:
+I can see where your daughter gets her ready wit, Sir.
+
+**Hardwood**:
+I thank you.
 
 **Blackadder**:
 Although where she gets her good looks and charm is perhaps more of a mystery.
 
-H:  No one ever made money out of good looks and charm.
+**Hardwood**:
+No one ever made money out of good looks and charm.
 
 **Blackadder**:
-You obviously haven't met Lady Hamilton, sir.  [BOWS SLIGHTLY AND LEAVES]
+You obviously haven't met Lady Hamilton, Sir.
 
-The Kitchens
-------------
+[HE BOWS SLIGHTLY AND LEAVES]
 
- [BALDRICK IS FORCING STUFFING INTO HIS GOOSE.]
+# SCENE 6: THE KITCHEN
+
+> Baldrick is stuffing a chicken whilst Blackadder wanders around the room behind him.
 
 **Blackadder**:
-I tell you Baldrick, I'm not looking forward to this evening. Trying to serenade a light fluffy bunny of a girl in the company of an arrogant half German yob with a mad dad.
+I tell you, Baldrick, I'm not looking forward to this evening. Trying to serenade a light fluffy bunny of a girl in the company of an arrogant half-German yob with a mad dad.
 
 **Baldrick**:
 Well, he is the Prince of Wales.
@@ -407,10 +438,11 @@ Have you ever been to Wales, Baldrick?
 No, but I've often thought I'd like to.
 
 **Blackadder**:
-Well don't, it's a ghastly place. Huge gangs of tough sinewy men roam the valleys terrifying people with their close harmony singing. You need half a pint of phlegm in your throat just to pronounce the placenames. Never ask for directions in Wales Baldrick, you'll be washing spit out of your hair for a fortnight.
+Well don't. It's a ghastly place. Huge gangs of tough, sinewy men roam the valleys terrifying people with their close-harmony singing. You need half a pint of phlegm in your throat just to pronounce the place-names. Never ask for directions in Wales, Baldrick— you'll be washing spit out of your hair for a fortnight.
 
 **Baldrick**:
-So, eh, being Prince of it isn't considered a plus?  [HAMMERS A LARGE ORANGE INTO THE GOOSE]
+So, eh, being Prince of it isn't considered a plus?
+[HAMMERS A LARGE ORANGE INTO THE CHICKEN]
 
 **Blackadder**:
 I fear not, no. But the crucial thing is that they must never be left alone together before the marriage.
@@ -419,19 +451,19 @@ I fear not, no. But the crucial thing is that they must never be left alone toge
 But isn't that a bit unfair on her?
 
 **Blackadder**:
-Well it's not exactly fair on him either. The girl is wetter than a haddock's bathing costume. But you know Baldrick, the world isn't fair. If it was, things like this wouldn't happen would they?  [HITS BALDRICK AROUND THE BACK OF THE HEAD]
+Well it's not exactly fair on him either. The girl is wetter than a haddock's bathing costume. But you know, Baldrick, the world isn't fair. If it was, things like this wouldn't happen would they?
 
-Under Amy's Balcony
--------------------
+[HITS BALDRICK AROUND THE BACK OF THE HEAD]
 
-(The Prince and Blackadder are hiding behind some bushes. They speak in
-whispers.)
+## SCENE 7: THE HARDWOOD'S BALCONY
+
+> The Prince and Blackadder are hiding behind some bushes underneath the balcony. They speak in whispers.
 
 **Prince**:
-All right, so what's the plan? Shin up the drain and ask her if she'll take delivery of your consignment of German sausage?
+All right, so what's the plan? Shin up the drain and ask her if she'll take delivery of a consignment of German sausage?
 
 **Blackadder**:
-No sir, as we rehearsed, poetry first, sausage later.
+No,  Sir, As we rehearsed, poetry first, sausage later.
 
 **Prince**:
 Right. So what do you think? "Harold the Horny Hunter" should do the trick.
@@ -442,66 +474,109 @@ Just remind me of it, sir?
 **Prince**:
  [LOUDLY] "Harold the Horny hunter, had an enormous horn..."
 
-**Blackadder**:
-Shh yes yes. It is absolutely excellent sir, however, might I suggest an alternative?  [HANDS THE PRINCE A POEM]
-
-**Prince**:
-"Lovely little dumpling, how in love I am. Let me be your shepardkins, you can be my lamb." Well, I think we'll be very lucky if she doesn't just come out onto the balcony and vomit over us, but still, let's give it a whirl.
+ > He'd love to finish this delicate masterpiece, but Blackadder corrects him..
 
 **Blackadder**:
-Just stand right here sir. Right. Call for her romantically.
+Shh. Yes, yes. It is absolutely excellent, Sir, however, might I suggest an alternative?
+
+> Blackadder takes the lyrics from his pocket and hands them to Prince George.
 
 **Prince**:
-Right.  [SHOUTS] Oy! Come on out here, you rollicking trolloping sauce bottle!
+"Lovely little dumpling,
+How in love I am.
+Let me be your shepardkins,
+You can be my lamb."
 
-A:  George?
-
-**Prince**:
-Woof woof!
-
- [AMY APPEARS ON THE BALCONY. BLACKADDER GRABS THE PRINCE, COVERING HIS MOUTH.]
-
-A:  Is that you?
+Well, I think we'll be very lucky if she doesn't just come out onto the balcony and vomit over us, but still, let's give it a whirl.
 
 **Blackadder**:
-Y-y-yes, yes 'tis I, your gorgeous little love bundle.
-
-A:  Oh George, I think you must be the snuggly wuggliest lambkin in the whole of Toyland.
+Just stand right here, Sir. Right. Call for her romantically.
 
 **Prince**:
-Yuch!  [BLACKADDER SILENCES HIM AGAIN]
+Right.  
 
-A:  What was that?
+> Steadies himself— then with huge and hideous volume...
+
+OI! COME ON OUT HERE, YOU ROLLICKING, TROLLOPING SAUCE BOTTLE!
+
+**Amy**:
+George?
+
+**Prince**:
+WOOF WOOF!
+
+> Blackadder clamps his hand over Prince George's mouth and pushes him behind a stone plant pot. Amy comes out on to the balcony.
+
+**Amy**:
+Is that you?
+
+> Blackadder feels he has to intercede.
+
+**Blackadder**:
+Y-y-yes, yes. 'Tis I, your gorgeous little love bundle.
+
+**Amy**:
+Oh George, I think you must be the snuggly wuggliest lambkin in the whole of Toyland!
+
+**Prince**:
+Yuch!  
+
+[BLACKADDER SILENCES HIM AGAIN]
+
+**Amy**:
+What was that?
 
 **Blackadder**:
 Am, em. Nothing, there was just a little fly in my throaty. Yuch! Yuchh!
 
-A:  Do you want a hanky-wanky to gob the phlegmy wemmy woo into?  [SHE LEANS OVER THE BALCONY, PULLING A HANDKERCHIEF FROM THE TOP OF HER DRESS]
+**Amy**:
+Do you want a hanky-wanky to gob the phlegmy-wemmy-woo into?
+
+> Amy takes a handkerchief from her bosom.
 
 **Prince**:
 Phwoah! Crikey!
 
-A:  Oh, what was that? Is there someone down there with you?
+**Amy**:
+Oh, what was that? Is there someone down there with you?
 
 **Blackadder**:
-No, no, no, it was just the wind whistling through the trees and making a noise that sounded like "phwoaaaah.. crikeeeeee".
+No, no, no, it was just the wind whistling through the trees and making a noise that sounded like "phwoaaaah...crikeeeeee".
 
-A:  Oh joy! Then come Prince Cuddlykitten, climb up my ivy.
+**Amy**:
+Oh joy! Then come Prince Cuddly Kitten, climb up my ivy.
+
+> Prince George stands up and stride towards the balcony.
 
 **Prince**:
-Sausage time!  [STRIDES FORWARD]
+Sausage time!
 
-A:  There is someone down there with you!
-
-**Blackadder**:
-Oh my God, yes, yes, so there is, a filthy intruder spying on our love.
-
-A:  Oh hit him George, hit him!
+**Amy**:
+There *is* someone down there with you!
 
 **Blackadder**:
-Very well.  [WHISPERS TO THE PRINCE] Would you mind screaming, Your Highness.  [LOUDLY] Take that.  [PUNCHES HIM IN THE FACE] And that!  [KNEES HIM IN THE GROIN] And that!  [HITS HIS BACK; THE PRINCE FALLS TO THE GROUND]
+Oh my God, yes! Yes, so there is, a filthy intruder spying on our love.
 
-A:  Oh, oh, oh you're so brave! And I'm so worn out with all the excitement that I'd better go sleepy-bo-bos, otherwise I'll be all cross in the morning. Nighty-night Georgy Porgy!
+**Amy**:
+Oh hit him, George! Hit him!
+
+**Blackadder**:
+Very well.  
+[WHISPERS TO THE PRINCE]
+Would you mind screaming, Your Highness.
+
+[LOUDLY]
+
+Take that.  [PUNCHES HIM IN THE FACE]
+
+And that!  [KNEES HIM IN THE GROIN]
+
+And that!
+
+[HITS HIS BACK; THE PRINCE FALLS TO THE GROUND]
+
+**Amy**:
+Oh, oh, oh, you're so brave! And I'm so worn out with all the excitement that I'd better go sleepy-bobos, otherwise I'll be all cross in the morning. Nighty-night Georgy Porgy!
 
 **Blackadder**:
 Nighty-wighty Amy-wamy.  [SHE VANISHES; TO THE PRINCE] I think it worked, sir. In the morning I shall go in and ask her father; you go out and start spending his money. I can't stand meanness when it comes to wedding presents. And well done sir, you were brilliant.
@@ -531,15 +606,18 @@ No sir. Sir, you misunderstand. He wants to marry your lovely daughter.
 
 H:  Ah, ah.  [FALLS BACK INTO HIS CHAIR, AMAZED] Can it be possibly true? Surely love has never crossed such boundaries of class?  [CLUTCHES AMY'S HAND]
 
-A:  But what about you and Mum?
+**Amy**:
+But what about you and Mum?
 
 H:  Well yes, yes, I grant thee when I first met her I was the farmer's son and she was just the lass who ate the dung, but that was an exception.
 
-A:  And Aunty Dot and Uncle Ted.
+**Amy**:
+And Aunty Dot and Uncle Ted.
 
 H:  Yes, yes alright, he was a pig poker and she was the Duchess of Argyle, but-
 
-A:  And Aunty Ruth and Uncle Isiah, she was a milkmaid and he was-
+**Amy**:
+And Aunty Ruth and Uncle Isiah, she was a milkmaid and he was-
 
 H:  The Pope! Yes, yes, all right. Don't argue. Suffice it to say if you marry we need never be poor or hungry again. Sir, we accept.
 
@@ -561,7 +639,8 @@ H:  Aye.
 **Blackadder**:
 Well in that case, the wedding's off. Good day.
 
-A:  Oh but what about Georgy's lovey-wovey poems that won my hearty-wearty?
+**Amy**:
+Oh but what about Georgy's lovey-wovey poems that won my hearty-wearty?
 
 **Blackadder**:
 All writteny witteny by mewee I'm afraidy-waidy. Goodbye.
@@ -741,32 +820,38 @@ off his cap revealing long golden hair - it is Amy Hardwood.)
 **Blackadder**:
 Good lord! It's you!
 
-A:   [DEEP SHADOW VOICE] Of course.
+**Amy**:
+ [DEEP SHADOW VOICE] Of course.
 
 **Blackadder**:
 But your voice, it's-
 
-A:   [NORMAL VOICE] Clever, isn't it?
+**Amy**:
+ [NORMAL VOICE] Clever, isn't it?
 
 **Blackadder**:
 Does your father know you're out?
 
-A:  He had to go.
+**Amy**:
+He had to go.
 
 **Blackadder**:
 You mean he's dead?
 
-A:  Yes, dead as that squirrel!
+**Amy**:
+Yes, dead as that squirrel!
 
 **Blackadder**:
 Which squirrel?  [SHE SHOOTS A SQUIRREL, WHICH FALLS WITH AN "EEP" AND A THUD] Oh, that squirrel. Of course, you killed him for ruining your chances of marrying Prince George.
 
-A:  Huh, I despise the Prince. Don't you know it's you I want? I want a real man. A man who can sew on a button. A man who knows where the towels are kept. And yes, I crave your fabulous sinewy body.
+**Amy**:
+Huh, I despise the Prince. Don't you know it's you I want? I want a real man. A man who can sew on a button. A man who knows where the towels are kept. And yes, I crave your fabulous sinewy body.
 
 **Blackadder**:
 Well, you're only human.
 
-A:  Here's the plan, brown eyes. You rob the Prince of everything he's got, right down to the clothes he's standing in. I'll get my stash and meet you here and then we'll run away to the West Indies.
+**Amy**:
+Here's the plan, brown eyes. You rob the Prince of everything he's got, right down to the clothes he's standing in. I'll get my stash and meet you here and then we'll run away to the West Indies.
 
 **Blackadder**:
 Well I don't know I'll have to think about it.  [PAUSE] I've thought about it, it's a brilliant plan. I'll see you here tomorrow.
@@ -823,28 +908,33 @@ On a Grassy Knoll
 **Blackadder**:
 Well, here I am, all packed and ready to go.
 
-A:  Oh darling, I'm so pleased to see you, and I've got a little surprise
+**Amy**:
+Oh darling, I'm so pleased to see you, and I've got a little surprise
 for you. Close your eyes and open your mouth.
 
 **Blackadder**:
  [DOES SO] Mmmm.
 
-A:   [POINTS HER PISTOL IN BLACKADDER'S MOUTH] Ha, ha. Hand over the loot, goat brains!
+**Amy**:
+ [POINTS HER PISTOL IN BLACKADDER'S MOUTH] Ha, ha. Hand over the loot, goat brains!
 
 **Blackadder**:
 Ha ha ha ha ha ha ha. I, I always said the bedrock of a good relationship was being able to laugh together. Good, well done. So, which way to Barbados?
 
-A:  You're not going to Barbados. Get away from the cart, Mr Slimey, or I'll fill you so full of lead we could sharpen your head and call you a pencil.
+**Amy**:
+You're not going to Barbados. Get away from the cart, Mr Slimey, or I'll fill you so full of lead we could sharpen your head and call you a pencil.
 
 **Blackadder**:
 This is turning into a really rotten evening.
 
-A:  Yes, well you better make the most of it, because it's your last. And it's a pity, because it's usually against my principles to shoot dumb animals.
+**Amy**:
+Yes, well you better make the most of it, because it's your last. And it's a pity, because it's usually against my principles to shoot dumb animals.
 
 **Blackadder**:
 Except squirrels?
 
-A:  Yes! Bastards! I hate them with their long tails and their stupid twitchy noses.  [SHOOTS TWO SQUIRRELS, "EEP", "EEP"] I shall return at midnight to collect the loot, when I'll fill you so full of holes I could market you as a new English cheese!  [SHADOW VOICE] Ha ha ha ha ha!
+**Amy**:
+Yes! Bastards! I hate them with their long tails and their stupid twitchy noses.  [SHOOTS TWO SQUIRRELS, "EEP", "EEP"] I shall return at midnight to collect the loot, when I'll fill you so full of holes I could market you as a new English cheese!  [SHADOW VOICE] Ha ha ha ha ha!
 
 **Blackadder**:
 Oh God! What a way to die! Shot by a transvestite on an unrealistic grassy knoll!
