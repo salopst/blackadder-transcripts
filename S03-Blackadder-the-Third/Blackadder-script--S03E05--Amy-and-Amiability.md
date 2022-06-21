@@ -18,7 +18,8 @@ B: Baldrick
 G: Prince George
 M: Mrs. Miggins
 A:  Miss Amy Hardwood
-H:  Mr. Hardwood
+DC: Duke of Cheapside
+Mr. Hardwood
 SC: Sally Cheapside
 DC: The Duke of Cheapside
 S:  The Shadow
@@ -57,11 +58,12 @@ Why only half-way?
 Well he steals from the rich, but he hasn't got round to giving it to the poor yet. Look! I've got a poster of him.
 
 > He produces a poster of a man in a hat and a kerchief. It reads:
-     ```
+
+```
      WANTED FOR HANGING
         THE SHADOW
        REWARD £1,000
-     ```
+```
 
 **Blackadder**:
 Baldrick, I have no desire to get hung for wearing a silly hat. If I want to get rich quick, all I have to do is go upstairs and ask Prince Fathead for a rise.
@@ -579,13 +581,17 @@ And that!
 Oh, oh, oh, you're so brave! And I'm so worn out with all the excitement that I'd better go sleepy-bobos, otherwise I'll be all cross in the morning. Nighty-night Georgy Porgy!
 
 **Blackadder**:
-Nighty-wighty Amy-wamy.  [SHE VANISHES; TO THE PRINCE] I think it worked, sir. In the morning I shall go in and ask her father; you go out and start spending his money. I can't stand meanness when it comes to wedding presents. And well done sir, you were brilliant.
+Nighty-wighty Amy-wamy.
+
+> She goes in. Blackadder helps the prince up.
+
+I think it worked, Sir. In the morning I shall go in and ask her father. You go out and start spending his money. I can't stand meanness when it comes to wedding presents. And well done, Sir, you were brilliant.
 
 **Prince**:
 Was I?
 
 **Blackadder**:
-Yes sir.
+Yes, Sir.
 
 **Prince**:
 But I'm in agony!
@@ -593,83 +599,111 @@ But I'm in agony!
 **Blackadder**:
 Well, that's love for you.
 
-The Home of Amy Hardwood
-------------------------
+## SCENE 8: AMY HARDWOOD' ROOM
+
+> Blackadder stands before Mr Hardwood.
 
 **Blackadder**:
-Sir, I come as emissary of the Prince of Wales with the most splendid news. He wants your daughter Amy for his wife.
+Sir, I come as emissary of the Prince of Wales with the most splendid news. He wants your daughter, Amy, for his wife.
 
-H:  Well his wife can't have her! Outrageous, sir, to come here with such a suggestion!  [STANDS UP ANGRILY] Why, sir, or I shall take off my belt and by thunder me trousers will fall down!
+**Hardwood**:
+Well his wife can't have her! Outrageous, Sir, to come here with such a suggestion!  [STANDS UP ANGRILY]
+
+Mind, Sir, or I shall take off my belt... and by thunder me trousers will fall down!
 
 **Blackadder**:
-No sir. Sir, you misunderstand. He wants to marry your lovely daughter.
+No, Sir. Sir, you misunderstand. He wants to marry your lovely daughter.
 
-H:  Ah, ah.  [FALLS BACK INTO HIS CHAIR, AMAZED] Can it be possibly true? Surely love has never crossed such boundaries of class?  [CLUTCHES AMY'S HAND]
+**Hardwood**:
+Ah, ah.
+
+[FALLS BACK INTO HIS CHAIR, AMAZED]
+
+Can it be possibly true? Surely love has never crossed such boundaries of class?  
+
+[CLUTCHES AMY'S HAND]
 
 **Amy**:
 But what about you and Mum?
 
-H:  Well yes, yes, I grant thee when I first met her I was the farmer's son and she was just the lass who ate the dung, but that was an exception.
+**Hardwood**:
+Well, yes, yes— I grant thee when I first met her I was the farmer's son, and she was just the lass who ate the dung. But that was an exception.
 
 **Amy**:
 And Aunty Dot and Uncle Ted.
 
-H:  Yes, yes alright, he was a pig poker and she was the Duchess of Argyle, but-
+**Hardwood**:
+Yes, yes alright— he was a pig poker and she was the Duchess of Argyle, but...
 
 **Amy**:
-And Aunty Ruth and Uncle Isiah, she was a milkmaid and he was-
+And Aunty Ruth and Uncle Isiah. She was a milkmaid and he was...
 
-H:  The Pope! Yes, yes, all right. Don't argue. Suffice it to say if you marry we need never be poor or hungry again. Sir, we accept.
+**Hardwood**:
+The Pope! Yes, yes, all right. Don't argue. Suffice it to say if you marry we need never be poor or hungry again. Sir, we accept.
 
 **Blackadder**:
-Good. So obviously you'll be wanting an enormous cer-e-mon-y- what did you say?
+Good. So obviously you'll be wanting an enormous cer-e-mon-y... What did you say?
 
-H:  Well obviously, eh, now we're marrying quality, we'll never be poor or hungry again.
+**Hardwood**:
+Well obviously, eh, now we're marrying quality... we'll never be poor or hungry again.
 
 **Blackadder**:
 Meaning that you're poor and hungry at the moment?
 
-H:   [WITH FEELING] Oh yes! We've been living off lard butties for five years now. I'm so poor I use my underpants for drying dishes.
+**Hardwood**:
+[WITH FEELING]
+
+Oh, yes! We've been living off lard butties for five years now. I'm so poor I use my underpants for drying dishes.
 
 **Blackadder**:
-So you're skint?
+So, you're skint?
 
-H:  Aye.
+**Hardwood**:
+Aye.
 
 **Blackadder**:
-Well in that case, the wedding's off. Good day.
+Well, in that case, the wedding's off. Good day.
 
 **Amy**:
 Oh but what about Georgy's lovey-wovey poems that won my hearty-wearty?
 
 **Blackadder**:
-All writteny witteny by mewee I'm afraidy-waidy. Goodbye.
+All writteny-witteny by mee-wee, I'm afraidy-waidy. Goodbye.
 
-The Prince's Lounge
--------------------
+> He exits with callous abruptness.
+
+**Amy**:
+Aaahh!
+
+> She beats the door in love-lorn despair.
+
+## SCENE 9: PRINCE GEORGE'S CHAMBERS
+
+> Blackadder enters, worried.
 
 **Blackadder**:
-Sir, you know I told you to go out and spend a lot of money on wedding presents, well appar-
+Sir, you know I told you to go out and spend a lot of money on wedding presents, well appa-
+
+> Blackadder looks around— the entire room is utterly full of golden clutter. The prince is idly inspecting a golden candlestick.
 
 **Prince**:
- [SITTING AMONGST A HUGE COLLECTION OF GLITTERING OBJECTS] Yes?
+Yes?
 
 **Blackadder**:
 Nothing.
 
-The Kitchens
-------------
+## SCENE 10: THE KITCHEN
 
- [BLACKADDER ENTERS, PUTTING ON A LARGE BLACK CAPE.]
+[BLACKADDER ENTERS, PUTTING ON A LARGE BLACK CAPE.]
 
 **Blackadder**:
-Crisis Baldrick, crisis! No marriage, no money, more bills! For the first time in my life I've decided to follow a suggestion of yours. Saddle Prince George's horse.
+Crisis Baldrick! Crisis! No marriage, no money, more bills! For the first time in my life I've decided to follow a suggestion of yours. Saddle Prince George's horse.
 
 **Baldrick**:
-Oh sir, you're not going to become a highwayman, are you?
+Oh, Sir, you're not going to become a highwayman, are you?
 
 **Blackadder**:
-No, I'm auditioning for the part of Arnold the Bat in Sheridon's new comedy.
+No, I'm auditioning for the part of Arnold the Bat in Sheridan's new comedy.
 
 **Baldrick**:
 Oh, that's all right then.
@@ -680,154 +714,232 @@ Baldrick, have you no idea what irony is?
 **Baldrick**:
 Yeah, it's like goldy and bronzy, only it's made of iron.
 
+> Blackadder picks up a tricornered hat and puts it on.
+
 **Blackadder**:
-Never mind, never mind, just saddle the Prince's horse.
+Never mind, ever mind. Just saddle the prince's horse.
 
 **Baldrick**:
 That'll be difficult, he wrapped it round that gas lamp in the Strand last night.
 
+> Blackadder takes two pistols out of a box.
+
 **Blackadder**:
-Well saddle my horse then.
+Well, saddle my horse then.
 
 **Baldrick**:
-What d'you think you've been eating for the last two months?
+What do you think you've been eating for the last two months?
 
 **Blackadder**:
-Well go out into the street and hire me a horse.
+Well, go out into the street and hire me a horse.
 
 **Baldrick**:
-Hire you a horse? For ninepence? On Jewish New Year in the rain? A bare fortnight after the dreaded horse plague of old London Town? With the blacksmith's strike in its fifteenth week and the Dorset horse fetishists fair tomorrow?
+Hire you a horse? For ninepence? On Jewish New Year in the rain? A bare fortnight after the dreaded horse plague of old London Town? With the blacksmith's strike in its fifteenth week and the Dorset Horse-Fetishists Fair tomorrow?
 
 **Blackadder**:
-Right, well get this on then.  [HANDS BALDRICK A BRIDLE AND BIT] It looks as though you could do with the exercise.
+Right, well get this on then.
 
-Robbing the Cheapside Coach
----------------------------
+> He chucks a bit and blinkers to Baldrick.
 
-SC: Honestly Papa. Ever since Mother died you've tried to stop me growing up. I'm not a little girl, I'm a grown woman. In fact I might as well tell you now Papa: I'm pregnant, and I'm an opium fiend, and I'm in love with a poet called Shelley who's a famous whoopsy, and Mother didn't die, I killed her!
+It looks as though you could do with the exercise.
 
-DC: Oh.  [CHEERILY] Well, never mind.
+## SCENE11: A STAGECOACH
+
+> A dark and stormy night on a remote highway. The Duke off Cheapside and his daughter, Sally, are inside the stagecoach.
+
+**Sally**:
+Honestly Papa. Ever since Mother died you've tried to stop me growing up. I'm not a little girl, I'm a grown woman. In fact, I might as well tell you now Papa: I'm pregnant. And I'm an opium fiend, and I'm in love with a poet called Shelley who's a famous whoopsy, and mother didn't die, I killed her!
+
+**Cheapside**:
+[CHEERILY] Oh, well, never mind.
+
+> There is a shot
 
 **Blackadder**:
- [OFF-SCREEN] Stand and deliver!  [THE COACH STARTS TO PULL UP]
+Stand and deliver!
 
-DC: Oh no! Oh no no no no no, disaster! It's the Shadow. We're doomed, doomed!
+[THE COACH STARTS TO PULL UP]
+
+**Cheapside**:
+Oh no! Oh no no no no no! Disaster! It's the Shadow. We're doomed, doomed!
+
+> Blackadder's head appears at the window of the coach.
 
 **Blackadder**:
- [DRAWS UP OUTSIDE THE WINDOW] Ah, good evening Duke, and the lovely Miss Cheapside. Your cash bags please.  [THE DUKE HANDS HIM A BAG OF MONEY] There we are.
+Ah, good evening, Duke. And the lovely Miss Cheapside. Your cash bags please.  
 
-DC: You'll never get away with this, you scoundrel, you'll be caught and damn well hung!
+[THE DUKE HANDS HIM A BAG OF MONEY]
+There we are.
 
-SC:  [TO CAMERA] I think he looks pretty well-
+**Cheapside**:
+You'll never get away with this, you scoundrel, you'll be caught and damn well hung!
+
+**Sally**:
+[FLIRTILY, TO CAMERA]
+I think he looks pretty well-
 
 **Blackadder**:
 Madam, please, no jests about me looking pretty well hung already, we have no time.
 
-SC: Pity.
+**Sally**:
+Pity.
 
 **Blackadder**:
 Now sir, turn out your pockets.
 
-DC: Never sir. A man's pockets are his own private kingdom. I'll protect them with my life!
+**Cheapside**:
+Never, Sir. A man's pockets are his own private kingdom. I'll protect them with my life!
 
 **Blackadder**:
-Oh I see, you've got something embarrassing in there have you? Perhaps a particularly repulsive handkerchief, hmm? One of those fellows who has a big blow and then doesn't change it for a week? Let's have a look shall we?  [TAKES THE HANDKERCHIEF AND PULLS OUT A JEWEL] Aha!
+Oh I see, you've got something embarrassing in there, have you?
+Perhaps a particularly repulsive handkerchief, hmm? One of those fellows who has a big blow and then doesn't change it for a week? Let's have a look shall we?
 
-SC: Highwayman, I also have a jewel. I fear however that I have placed it here, beneath my petticoats, for protection.
+> He takes the handkerchief and pulls out a jewel
+
+Aha!
+
+**Sally**:
+Highwayman, I also have a jewel. I fear however that I have placed it here, beneath my petticoats, for protection.
 
 **Blackadder**:
-Well in that case madam, I think I'll leave it. I'm not sure I fancy the idea of a jewel that's been in someone's pants. A single kiss of those soft lips is all I require.
+Well in that case, Madam, I think I'll leave it. I'm not sure I fancy the idea of a jewel that's been in someone's pants. A single kiss of those soft lips is all I require.
 
-DC: Never sir! A man's soft lips are his own private kingdom. I shall defend them with my life.
+**Cheapside**:
+Never sir! A man's soft lips are his own private kingdom. I shall defend them with my life.
 
 **Blackadder**:
 I'm not talking to you, Grandad.
 
-SC:  [KISSES HIM LONG AND HARD] Oh, I'm overcome. Take me with you to live the life of the wild rogue, cuddling under haystacks and making love in the branches of tall trees!
+**Sally**:
+[KISSES HIM LONG AND HARD]
+
+Oh, I'm overcome. Take me with you to live the life of the wild rogue, cuddling under haystacks and making love in the branches of tall trees!
 
 **Blackadder**:
 Madam, sadly I must decline. I fear my horse would collapse with you on top of him as well as me!
 
 **Baldrick**:
- [APPEARS NEXT TO BLACKADDER, WEARING HIS HARNESS] I could try!
+[APPEARS NEXT TO BLACKADDER, WEARING HIS HARNESS]
+I could try!
 
 **Blackadder**:
-No Quicksilver, you couldn't.
+No, Quicksilver, you couldn't.
 
 **Baldrick**:
 But that's not fair then. I've had you on my back for ten miles and I haven't even got a kiss out of it.
 
 **Blackadder**:
-Oh alright, very well then.  [KISSES BALDRICK] All fair now?
+Oh, alright, very well then.
+
+> Sally looks worried, but Blackadder kisses Baldrick.
+
+All fair now?
 
 **Baldrick**:
 Not really, no.
 
 **Blackadder**:
-Teh, no pleasing some horses. Hi-ho Quicksilver.
+Chh! There's no pleasing some horses.
+
+Hi-ho, Quicksilver!
 
 **Baldrick**:
 Neiighh!
 
-SC:  [ACCUSINGLY] Papa, you did nothing to defend my honour.
+> They disappear.
 
-DC: Oh shut your face, you pregnant junky fag-hag!
+**Sally**:
+[ACCUSINGLY]
 
-A Grassy Knoll in the Forest
-----------------------------
+Papa, you did nothing to defend my honour.
+
+**Cheapsidw**:
+Oh, shut your face, you pregnant junky fag-hag!
+
+## SCENE 12: GRASSY KNOLL IN A LEAFY COPSE
+
+> Blackadder and Baldrick sit down to count the loot in a convenient copse.
 
 **Blackadder**:
-Well Baldrick, a good night's work I think. It's time to divide the loot, and I think it's only fair that we should share it equally.
+Well, Baldrick, a good night's work I think. It's time to divide the loot. And I think it's only fair that we should share it equally.
 
 **Baldrick**:
 Which I suppose is highwayman's talk for you get the cash, I get the snotty hanky.
 
 **Blackadder**:
-No, no. No, we did this robbery together, so you get half the cash.  [HANDS HIM A MONEY-BAG]
+No, no. No, we did this robbery together, so you get half the cash.
+
+> He hands over one of the bags
 
 **Baldrick**:
-Oh, thank you Mr B.
+Oh, thank you, Mr B.
 
 **Blackadder**:
-This robbery, on the other hand, I'm doing alone.  [HOLDS HIS PISTOL TO BALDRICK'S HEAD] Hand it over, your money or your life!  [BALDRICK COMPLIES] You see? All fair and above board.
+*This* robbery, on the other hand, I'm doing alone.
+
+> He aims the pistol at Baldrick's head.
+
+Hand it over. Your money or your life!  
+
+> Baldrick hands the bag back.
+
+You see? All fair and above board.
 
 **Baldrick**:
 Fair enough. As long as I haven't been cheated, I don't mind.
 
-S:  Hands up! I am the Shadow and I never miss.
+> At which point, suddenly out of the blue, another highwayman enters. It is the Shadow.
+
+**Shadow**:
+Hands up! I am the Shadow and I never miss.
 
 **Blackadder**:
-Oh no.
+[VERY DEPRESSED] Oh, no.
 
-S:  You, the one that looks like a pig.
+**Shadow**:
+You, the one that looks like a pig.
 
 **Blackadder**:
-He's talking to you Baldrick.
+He's talking to you, Baldrick.
 
-S:  Skedaddle.  [SHOOTS AT BALDRICK'S FEET; BALDRICK RUNS AWAY] So who have we here?  [TAKES OFF BLACKADDER'S CAP] Well, a well set up fellow indeed. Sir, a kiss.
+**Shadow**:
+Skedaddle!
+
+> He fires at Baldrick's feet as he scuttles off.
+
+So, who have we here?
+
+> He takes off Blackadder's tricorne hat.
+
+Well! ! well set-up fellow indeed. Sir, a kiss.
 
 **Blackadder**:
 Sorry, I'm not sure I heard that correctly.
 
-SH: Oh dear, maybe your ears need unblocking.  [HOLDS HIS GUN TO BLACKADDER'S HEAD]
+**Shadow**:
+Oh dear, maybe your ears need unblocking.  
+
+> He puts his pistol to Blackadder's head.
 
 **Blackadder**:
-Oh I see, a kiss, oh of course, of course, of course, and then perhaps a little light supper, some dancing, who, who knows where it might lead?
+Oh, I see, a kiss! Oh, of course, of course, of course... and then perhaps a little light supper, some dancing, who, who knows where it might lead?
 
-(The Shadow wraps his cloak around Blackadder, kisses him, and then sweeps
-off his cap revealing long golden hair - it is Amy Hardwood.)
+> So, The Shadow envelopes Blackadder in his cloak. A big kiss it is, during which the Shadow pulls off his hat. Long, golden hair cascades down. He is a she, and she is Amy Hardwood.
+At the end of the kiss, she removes her mask.
 
 **Blackadder**:
 Good lord! It's you!
 
-**Amy**:
- [DEEP SHADOW VOICE] Of course.
+**Shadow**:
+[DEEP SHADOW VOICE]
+Of course.
 
 **Blackadder**:
 But your voice, it's-
 
 **Amy**:
- [NORMAL VOICE] Clever, isn't it?
+[NORMAL VOICE]
+Clever, isn't it?
 
 **Blackadder**:
 Does your father know you're out?
@@ -842,45 +954,66 @@ You mean he's dead?
 Yes, dead as that squirrel!
 
 **Blackadder**:
-Which squirrel?  [SHE SHOOTS A SQUIRREL, WHICH FALLS WITH AN "EEP" AND A THUD] Oh, that squirrel. Of course, you killed him for ruining your chances of marrying Prince George.
+Which squirrel?  
+
+> She shoots at a tree. There is a little squak, followed by a little thud.
+
+Oh, *that* squirrel. Of course, you killed him for ruining your chances of marrying Prince George.
 
 **Amy**:
-Huh, I despise the Prince. Don't you know it's you I want? I want a real man. A man who can sew on a button. A man who knows where the towels are kept. And yes, I crave your fabulous sinewy body.
+[SCOFFS]
+Huh, I despise the Prince. Don't you know it's you I want? I want a real man. A man who can sew on a button. A man who knows where the towels are kept.
+
+> Blackadder smiles bashfully.
+
+And yes— I crave your fabulous sinewy body.
 
 **Blackadder**:
 Well, you're only human.
 
 **Amy**:
-Here's the plan, brown eyes. You rob the Prince of everything he's got, right down to the clothes he's standing in. I'll get my stash and meet you here and then we'll run away to the West Indies.
+Here's the plan, Brown Eyes: you rob the Prince of everything he's got, right down to the clothes he's standing in. I'll get my stash and meet you here... and then we'll run away to the West Indies!
 
 **Blackadder**:
-Well I don't know I'll have to think about it.  [PAUSE] I've thought about it, it's a brilliant plan. I'll see you here tomorrow.
+Well, I don't know I'll have to think about it.
 
- [AMY SHOOTS ANOTHER SQUIRREL - "EEP", THUD.]
+[NO PAUSE]
 
-The Kitchens
-------------
+I've thought about it, it's a brilliant plan. I'll see you here tomorrow.
+
+[AMY SHOOTS ANOTHER SQUIRREL - "EEP", THUD.]
+
+SCENE 13: THE KITCHEN
+> Blackadder is packing silver into a chest.
 
 **Blackadder**:
- [FINISHING LOADING UP A BARROW OF VALUABLES] Right, I'm off.
+Right, I'm off.
 
 **Baldrick**:
-Oh sir, but what about the danger? Look, the reward is going up day by day.  [HOLDS UP A POSTER, "REWARD 5000 POUNDS"]
+Oh, Sir, but what about the danger? Look, the reward is going up day by day.
+
+> He reveals a poster which now reads:
+
+```
+     WANTED FOR HANGING
+        THE SHADOW
+       REWARD £5,000
+```
 
 **Blackadder**:
-Pah! I laugh in the face of danger. I drop ice cubes down the vest of fear. Things couldn't be better Baldrick. She'll get me abroad and make me rich, then I'll probably drop her and get two hundred concubines to share my bed.
+Pah! I laugh in the face of danger. I drop ice cubes down the vest of fear. Things couldn't be better, Baldrick. She'll get me abroad and make me rich, then I'll probably drop her and get two hundred concubines to share my bed.
 
 **Baldrick**:
 Won't they rather prickly?
 
 **Blackadder**:
-Concubines Baldrick, not porcupines.
+Concubines, Baldrick, not porcupines.
 
 **Baldrick**:
 Oh. I still can't believe you're leaving me behind.
 
 **Blackadder**:
-Oh, don't you worry. When we're established on our plantation in Barbados, I'll send for you. No more sad little London for you Balders, from now on you will stand out in life as an individual.
+Oh, don't you worry. When we're established on our plantation in Barbados, I'll send for you. No more sad little London for you, Balders, from now on you will stand out in life as an individual.
 
 **Baldrick**:
 Will I?
@@ -888,61 +1021,85 @@ Will I?
 **Blackadder**:
 Well of course you will, all the other slaves will be black.
 
- [BLACKADDER STARTS TO WHEEL OUT HIS BARROW; MRS. MIGGINS RUSHES IN.]
+> As Blackadder starts to leave with his chests of silver he bumps into Mrs Miggins rughing in
 
-MM: Oh! Mr Blackadder, oh, what's all this I hear about you buying a bathing costume and forty gallons of coconut oil? Are you going abroad then sir?
+**Miggins**:
+Oh! Mr Blackadder. Oh, what's all this I hear about you buying a bathing costume and forty gallons of coconut oil? Are you going abroad then, Sir?
 
 **Blackadder**:
 Yes, I'm off.
 
-MM: Oh sir, what a tragic end to all my dreams. And I'd always hoped that you'd settle down and marry me and that together we might await the slither of tiny Adders.  [SHE SOBS AGAINST BLACKADDER'S CHEST]
+**Miggins**:
+Oh, Sir! What a tragic end to all my dreams. And I'd always hoped that you'd settle down and marry me and that together we might await the slither of tiny Adders.
+
+> She catches hold of him and sobs into his waitcoat.
 
 **Blackadder**:
 Mrs M., if we were the last three humans on Earth, I'd be trying to start a family with Baldrick!
 
- [MRS. MIGGINS SCREAMS AND CRIES.]
+[MRS. MIGGINS SCREAMS AND CRIES.]
 
-On a Grassy Knoll
------------------
+> That cuel remark breaks her heart.
+
+## SCENE 14: GRASSY KNOLL IN A LEAFY COPSE
+
+> It is dawn at the same leafy location as the night before. Blackadder wheels his cart in front of him.
 
 **Blackadder**:
 Well, here I am, all packed and ready to go.
 
 **Amy**:
-Oh darling, I'm so pleased to see you, and I've got a little surprise
-for you. Close your eyes and open your mouth.
+Darling! I'm so pleased to see you, and I've got a little surprise for you. Close your eyes and open your mouth.
 
 **Blackadder**:
- [DOES SO] Mmmm.
+[EXPECTING A KISS]
+Mmmm.
+
+> Blackadder opens his mouth and she puts her pistol in it.
 
 **Amy**:
- [POINTS HER PISTOL IN BLACKADDER'S MOUTH] Ha, ha. Hand over the loot, goat brains!
+Ha ha! Hand over the loot, goat brains!
 
 **Blackadder**:
-Ha ha ha ha ha ha ha. I, I always said the bedrock of a good relationship was being able to laugh together. Good, well done. So, which way to Barbados?
+Ha ha ha ha ha!. I, I always said the bedrock of a good relationship was being able to laugh together. Good, well done. So, which way to Barbados?
 
 **Amy**:
-You're not going to Barbados. Get away from the cart, Mr Slimey, or I'll fill you so full of lead we could sharpen your head and call you a pencil.
+You're not going to Barbados. Get away from that cart, Mr Slimey, or I'll fill you so full of lead we could sharpen your head and call you a pencil.
 
 **Blackadder**:
 This is turning into a really rotten evening.
 
 **Amy**:
-Yes, well you better make the most of it, because it's your last. And it's a pity, because it's usually against my principles to shoot dumb animals.
+[SHE BEGINS TO TIE HIM UP.]
+Yes, well you better make the most of it— Because it's your last. And it's a pity, because it's usually against my principles to shoot dumb animals.
 
 **Blackadder**:
 Except squirrels?
 
 **Amy**:
-Yes! Bastards! I hate them with their long tails and their stupid twitchy noses.  [SHOOTS TWO SQUIRRELS, "EEP", "EEP"] I shall return at midnight to collect the loot, when I'll fill you so full of holes I could market you as a new English cheese!  [SHADOW VOICE] Ha ha ha ha ha!
+Yes! Bastards!
+
+> She looks wildly about her.
+
+I hate them with their long tails and their stupid twitchy noses.
+
+[SHE SHOOTS TWO SQUIRRELS: "EEP" -THUD, "EEP" -THUD.]
+
+I shall return at midnight to collect the loot, when I'll fill you so full of holes I could market you as a new English cheese!  
+
+[SHADOW VOICE] Ha ha ha ha ha!
+
+> She exits, laughing
 
 **Blackadder**:
 Oh God! What a way to die! Shot by a transvestite on an unrealistic grassy knoll!
 
+>Blackadder has hours ahead of him— he cannot escape. At which moment of total despair...
+
  [BALDRICK WANDERS UP.]
 
 **Baldrick**:
-Morning Mr B.
+Morning, Mr B.
 
 **Blackadder**:
 Bal- Baldrick? Baldrick! Thank you for introducing me to a genuinely new experience.
@@ -960,10 +1117,12 @@ I've come for the Shadow's autograph. You know I'm a great fan of the Shadow's.
 Yes, yes, just untie me Baldrick, come on.
 
 **Baldrick**:
+> Baldrick begins to untie Blackadder.
+
 What, has he gone? Oh what a pity, I wanted him to autograph my new poster. Look, his reward has gone up to ten thousand pound.
 
 **Blackadder**:
-Good lord, ten thousand pounds.
+Good lord! Ten thousand pounds.
 
 **Baldrick**:
 Yep.
@@ -971,53 +1130,61 @@ Yep.
 **Blackadder**:
 That gives me an idea. Baldrick, take this cartload of loot back to the palace and meet me back here at midnight, with ten soldiers, a restless lynch mob and a small portable gallows.
 
-The Prince's Bedroom
---------------------
+## SCENE 15: PRINCE'S CHAMBERS
 
- [BLACKADDER ENTERS WITH THE PRINCE'S BREAKFAST TRAY.]
+> Blackadder enters with a breakfast tray. Prince George is reading a paper.
 
 **Prince**:
 Aha, brekkers! I could eat fourteen trays of it this morning and still have room for a dolphin on toast!
 
 **Blackadder**:
-Any particular reason for this gluttonous levity sir?
+Any particular reason for this gluttonous levity, Sir?
 
 **Prince**:
-Well, what do you think Blackadder, I'm in love! I'm in love, I'm in love, I'm in love. Oh Amy, bless all ten of your tiny little pinkies. Oh, let's see what's in the paper.  [READS] Oh my God, she's been arrested and hanged!
+Well, what do you think Blackadder, I'm in love! I'm in love, I'm in love, I'm in love. Oh Amy, bless all ten of your tiny little pinkies. Oh, let's see what's in the paper?
+
+[READS]
+
+Oh my God!! She's been arrested and hanged!
 
 **Blackadder**:
- [CASUALLY] Oh really?
+[CASUALLY]
+Oh really?
 
 **Prince**:
 It turns out she was a highwayman!
 
 **Blackadder**:
-Teh, these modern girls.
+Tsk. These modern girls.
 
 **Prince**:
 Apparently someone tipped off the authorities and collected the ten thousand pound reward. What a greasy sneak. Oh, if only I could get my hands on him.
 
 **Blackadder**:
-Teh, you can't trust anyone these days sir.
+Tsk. You can't trust anyone these days, Sir.
 
 **Prince**:
 It says here that she had an accomplice.
 
- [ALARMED, BLACKADDER DROPS THE BREAKFAST TRAY.]
+[ALARMED, BLACKADDER DROPS THE BREAKFAST TRAY.]
 
 **Prince**:
 But they don't know who it was.
 
- [THE TRAY FLIES BACK UP UNTO BLACKADDER'S HANDS.]
+[THE TRAY FLIES BACK UP UNTO BLACKADDER'S HANDS.]
 
 **Prince**:
-Amy, Amy, Amy, I shall never forget you, never ever, ever ever!  [SOBS INTO HIS PILLOW] Right, what's for breakfast?
+Amy, Amy, Amy, I shall never forget you, never ever, ever ever!
+
+[SOBS INTO HIS PILLOW]
+
+Right, what's for breakfast?
 
 **Blackadder**:
 Kedgeree, sir.
 
 **Prince**:
-Great. Actually, come to think of it Blackadder, I didn't need to get  married anyway. I've got pots of money.
+Great. Actually, come to think of it Blackadder, I didn't need to get married anyway. I've got pots of money.
 
 **Blackadder**:
 Really?
@@ -1026,10 +1193,15 @@ Really?
 Mmm. The most extraordinary thing happened. I was a bit peckish during the night, so I nipped downstairs to the biscuit barrel.
 
 **Blackadder**:
- [WORRIED] The biscuit barrel?
+[WORRIED]
+The biscuit barrel?
 
 **Prince**:
-And do you know what I found inside?  [BLACKADDER NODS DESPAIRINGLY] Ten thousand pounds that I never knew I had! I've got so much money now I don't know what to do with it!
+And do you know what I found inside?
+
+[BLACKADDER NODS DESPAIRINGLY]
+
+Ten thousand pounds that I never knew I had! I've got so much money now I don't know what to do with it!
 
 **Blackadder**:
 How about a game of cards sir?
