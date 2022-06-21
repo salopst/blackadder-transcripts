@@ -254,7 +254,7 @@ stabs a house with his dagger.
  Two blind beggars stand to one side of the street with their begging
 bowls. }
 
-Beggar #1 [Kane]: Pity the blind kind sir.
+Beggar #1 [Kane]: Pity the blind kind, Sir.
 
 {The merchant walks past ignoring the beggars. The shadowy figure, Sean,
 the Irish Bastard scabbards his dagger and approaches the beggars

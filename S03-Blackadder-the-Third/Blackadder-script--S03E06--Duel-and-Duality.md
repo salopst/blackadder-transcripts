@@ -156,7 +156,7 @@ Ah! The walrus awakes.
 Ah Blackadder. Notice anything unusual?
 
 **Blackadder**
-Yes sir, it's 11:30 in the morning and you're moving about. Is the bed on fire?
+Yes, Sir, it's 11:30 in the morning and you're moving about. Is the bed on fire?
 
 **Prince**
 Well, I wouldn't know, I've been out *all night*. Guess what I've been doing? Wraaarrhhhh...
@@ -170,7 +170,7 @@ Better even than that. Sink me Blackadder if I, if I haven't just had the most w
 > Blackadder could not be less enthusiastic.
 
 **Blackadder**
-Tell me all sir.
+Tell me all, Sir.
 
 >He takes off the prince's cloak.
 
@@ -214,7 +214,7 @@ Sir, it may interest you to know that the Iron Duke has always let it be known t
 Well, yes, but Big-nose Wellington is in Spain fighting the French, he'll never know.
 
 **Blackadder**
-On the contrary sir. Wellington triumphed six months ago.
+On the contrary, Sir. Wellington triumphed six months ago.
 
 **Prince**
 I'm dead.
@@ -707,7 +707,7 @@ I just hit him like that.
 [ONCE MORE HITS HIM]
 
 **Blackadder**
-No sir, a soft hit would be like this.
+No, Sir, a soft hit would be like this.
 [HITS THE PRINCE]
 
  Whereas you hit him like this.
@@ -994,7 +994,7 @@ Oh God! Fortune vomits on my eiderdown once more.
 Ah, Blackadder. It has been a wild afternoon full of strange omens. I dreamt that a large eagle circled the room three times and then got into bed with me and took all the blankets. And then I saw that it wasn't an eagle at all but a large black snake. Also, Duncan's horses did turn and eat each other. As usual. Good portents for your duel, do you think?
 
 **Blackadder**
-Not very good sir. I'm afraid the duel is off.
+Not very good, Sir. I'm afraid the duel is off.
 
 **Prince**
 OFF?
@@ -1013,7 +1013,7 @@ Or what? You port-brained twerp. I've looked after all my life. Even when we wer
 Ooh! Please, please. You've got to help me. I don't want to die. I've got so much to give. I want more time.
 
 **Blackadder**
-A poignant plea sir. Enough to melt the stoniest of hearts. But the answer, I'm afraid, must remain: "You're going to die, fat pig."
+A poignant plea, Sir. Enough to melt the stoniest of hearts. But the answer, I'm afraid, must remain: "You're going to die, fat pig."
 
 **Prince**
 Oh, wait, wait, wait. I'll give you everything.

@@ -12,7 +12,7 @@ Edmund: You'd like to book a table for three by the window for 9.30 PM,
         Yes, yes, I think you might have the wrong number. Alright.
         [hangs up; enter George]
 
-George: Rather close line there, eh sir? That phone system is a shambles
+George: Rather close line there, eh, Sir? That phone system is a shambles
         no wonder we haven't had any orders!
 
 Edmund: Oh, on the contrary, George, we've had plenty of orders. We have
@@ -131,7 +131,7 @@ Melchett: Umm...I thought it's the old communications problem again. Stand easy.
 Darling: Yes.
           use it more often in conversation.
 
-Darling: I must say sir, I find this all very unlikely. Not only did I tele-
+Darling: I must say, Sir, I find this all very unlikely. Not only did I tele-
          phone Blackadder, but as you'll recall, we sent him a telegram and
          a carrier pigeon.
 
@@ -164,7 +164,7 @@ George: Not at all, sir. We didn't get any messages and Blackadder definitely
 
 Edmund: Good.
 
-Darling: And look sir, pigeon feathers. White feathers very apt, eh Blackadder?
+Darling: And look, Sir, pigeon feathers. White feathers very apt, eh Blackadder?
 
 Melchett: White feathers?
 
@@ -173,7 +173,7 @@ Baldrick: Oh no, sir, that's gobbleijuke! They're not white, they're sort of
 
 Melchett: (shocked) Speckly?! AAHHHHHHHH! YOU SHOT MY SPECKLED JIM???
 
-Darling: You're for it now, Blackadder. Quite frankly sir, I've suspected this
+Darling: You're for it now, Blackadder. Quite frankly, Sir, I've suspected this
          for some time. Quite clearly, Captain Blackadder has been disobeying
          orders with a breathtaking impertinence.
 
@@ -203,7 +203,7 @@ Perkins: (Edmund's guard) Sadder than a happy hour then, sir? Wave all our
 Edmund: Oh, no need for that, Perkins, I'll just dash off a couple of notes,
         one asking for a sponge bag, and the other sending for my lawyer.
 
-Perkins: Oh, your lawyer now, yes sir.  Don't you think that might be a bit
+Perkins: Oh, your lawyer now, yes, Sir.  Don't you think that might be a bit
          of a waste of money, sir.
 
 Edmund: Not when he's the finest mind in English legal history.  Ever heard
@@ -477,7 +477,7 @@ Baldrick: I brought you some food, sir, for your final breakfast tommorrow.
 
 Edmund: Ah, so you're not pinning much hope on a last minute reprieve then.
 
-Baldrick: No sir, you are as dead as some doo-doos.
+Baldrick: No, Sir, you are as dead as some doo-doos.
 
 Edmund: The expression, Baldrick, is 'as a do-do'. 'Dead as a do-do'.
 
@@ -533,7 +533,7 @@ Baldrick: (thinks) No.
 
 Edmund: A change of clothes?
 
-Baldrick: Yes sir, of course I wouldn't forget a change of clothes.
+Baldrick: Yes, Sir, of course I wouldn't forget a change of clothes.
 
 Edmund: Ah, now that's something, let's see.....a Robin Hood costume.
 
@@ -544,7 +544,7 @@ Baldrick: I put in a French peasant's outfit first, but then I thought
 Edmund: And what if I arrive in a French peasant village, dressed in a
         Robin Hood costume and there *isn't* a fancy dress party?
 
-Baldrick: Well, to be quite frank sir, I didn't consider that eventuality,
+Baldrick: Well, to be quite frank, Sir, I didn't consider that eventuality,
           because if you did, you'd stick out like a.....
 
 Edmund: (interrupting) Like a man standing in a lake with a small painted
@@ -599,7 +599,7 @@ Leader: Well, sir, we aim to please.  Just a little firing squad joke there,
 Edmund: Well, in that case, just above my head might be a good spot.
 
 Leader: You see, a laugh and a smile, and all of a sudden the job doesn't seem
-        quite so bad after all, does it sir?
+        quite so bad after all, does it, Sir?
 
 Squad man 2: No, and a lovely roomy forehead.
 

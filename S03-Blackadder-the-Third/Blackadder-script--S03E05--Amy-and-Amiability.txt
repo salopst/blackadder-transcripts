@@ -74,18 +74,18 @@ E:  Oop! The bank's open!
 The Prince's Lounge
 -------------------
 
-E:  Good morning sir. May I say how *immensely* rich you're looking?
+E:  Good morning, Sir. May I say how *immensely* rich you're looking?
     Now, was there anything you wanted? Anything at all? Absolutely
     anything?
 
 PR: Well yes, old fellow, I was wondering if you could possibly lend me
     a bit of cash.
 
-E:  But of course sir. I- cash?
+E:  But of course, Sir. I- cash?
 
 PR: Yes, I'm rotten stinking stoning stinking broke!
 
-E:  But sir, what about the five thousand pounds that Parliament voted
+E:  But, Sir, what about the five thousand pounds that Parliament voted
     you only last week to drink yourself to death with?
 
 PR: All gone I'm afraid. You see, I've discovered this terrifically fun
@@ -94,7 +94,7 @@ PR: All gone I'm afraid. You see, I've discovered this terrifically fun
     the object of the game is to give away all your money as quickly as
     possible. Do you know it?
 
-E:  Vaguely sir, yes.
+E:  Vaguely, Sir, yes.
 
 PR: All the chaps say I'm terrific at it.
 
@@ -105,7 +105,7 @@ PR: Yes, well, it's all down to practice. I'm a natural apparently. The
     only drawback, of course, is that it's pretty damned expensive. So,
     basically, I was wondering if you could lend me a couple of hundred.
 
-E:  I'm afraid that's impossible sir. I'm as poor as a church mouse
+E:  I'm afraid that's impossible, Sir. I'm as poor as a church mouse
     that's just had an enormous tax bill on the very day his wife ran off
     with another mouse, taking all the cheese.
 
@@ -247,7 +247,7 @@ E:  Yes, yes, yes, all right. There's no need to hammer it home.
 
 PR: Well as a matter of fact they do often have to-
 
-E:  No, no! No! Your em, your money worries are, are, are over sir.
+E:  No, no! No! Your em, your money worries are, are, are over, Sir.
 
 PR: Well hoorah for that!
 
@@ -265,7 +265,7 @@ E:  Eh, believe me, these people are the future. This man probably owns
 
 PR: How many mills?
 
-E:  Seven sir.
+E:  Seven, Sir.
 
 PR: Quite a lot of mills then.
 
@@ -273,11 +273,11 @@ E:  Yes. He has patented a machine called "The Ravelling Nancy".
 
 PR: Mmm, what does it do?
 
-E:  It ravels cotton sir.
+E:  It ravels cotton, Sir.
 
 PR: What for?
 
-E:  That I cannot say sir. I am one of these people who are quite happy
+E:  That I cannot say, Sir. I am one of these people who are quite happy
     to wear cotton, but have no idea how it works. She is also a beauty,
     sir.
 
@@ -306,7 +306,7 @@ PR: Oh yes, I'll, I'll, I'll leave the details to you Blackadder. Just
     make  sure she knows I'm all man... with a bit of animal thrown in.
     Rrrrgh!
 
-E:  Certainly sir. (Scores out the Prince's letter)
+E:  Certainly, Sir. (Scores out the Prince's letter)
 
 The Home of Amy Hardwood
 ------------------------
@@ -362,7 +362,7 @@ H:  And let me tell you, I'd no more place her in the hands of an
     unworthy man than I'd place my John Thomas in the hands of a lunatic
     with a pair of scissors.
 
-E:  An attitude that does you credit sir.
+E:  An attitude that does you credit, Sir.
 
 H:  I'd rather take off all my clothes and paint my bottom blue than
     give her to a man who didn't love her!
@@ -427,7 +427,7 @@ whispers.)
 PR: All right, so what's the plan? Shin up the drain and ask her if
     she'll take delivery of your consignment of German sausage?
 
-E:  No sir, as we rehearsed, poetry first, sausage later.
+E:  No, Sir, as we rehearsed, poetry first, sausage later.
 
 PR: Right. So what do you think? "Harold the Horny Hunter" should do
     the trick.
@@ -436,7 +436,7 @@ E:  Just remind me of it, sir?
 
 PR: (loudly) "Harold the Horny hunter, had an enormous horn..."
 
-E:  Shh yes yes. It is absolutely excellent sir, however, might I
+E:  Shh yes yes. It is absolutely excellent, Sir, however, might I
     suggest an alternative? (hands the Prince a poem)
 
 PR: "Lovely little dumpling, how in love I am. Let me be your
@@ -444,7 +444,7 @@ PR: "Lovely little dumpling, how in love I am. Let me be your
     she doesn't just come out onto the balcony and vomit over us, but
     still, let's give it a whirl.
 
-E:  Just stand right here sir. Right. Call for her romantically.
+E:  Just stand right here, Sir. Right. Call for her romantically.
 
 PR: Right. (shouts) Oy! Come on out here, you rollicking trolloping
     sauce bottle!
@@ -502,11 +502,11 @@ A:  Oh, oh, oh you're so brave! And I'm so worn out with all the
 E:  Nighty-wighty Amy-wamy. (she vanishes; to the Prince) I think it
     worked, sir. In the morning I shall go in and ask her father; you go
     out and start spending his money. I can't stand meanness when it comes
-    to wedding presents. And well done sir, you were brilliant.
+    to wedding presents. And well done, Sir, you were brilliant.
 
 PR: Was I?
 
-E:  Yes sir.
+E:  Yes, Sir.
 
 PR: But I'm in agony!
 
@@ -522,7 +522,7 @@ H:  Well his wife can't have her! Outrageous, sir, to come here with
     such a suggestion! (stands up angrily) Why, sir, or I shall take off
     my belt and by thunder me trousers will fall down!
 
-E:  No sir. Sir, you misunderstand. He wants to marry your lovely
+E:  No, Sir. Sir, you misunderstand. He wants to marry your lovely
     daughter.
 
 H:  Ah, ah. (falls back into his chair, amazed) Can it be possibly true?
@@ -586,7 +586,7 @@ E:  Crisis Baldrick, crisis! No marriage, no money, more bills! For the
     first time in my life I've decided to follow a suggestion of yours.
     Saddle Prince George's horse.
 
-B:  Oh sir, you're not going to become a highwayman, are you?
+B:  Oh, Sir, you're not going to become a highwayman, are you?
 
 E:  No, I'm auditioning for the part of Arnold the Bat in Sheridon's new
     comedy.
@@ -646,9 +646,9 @@ E:  Madam, please, no jests about me looking pretty well hung already,
 
 SC: Pity.
 
-E:  Now sir, turn out your pockets.
+E:  Now, Sir, turn out your pockets.
 
-DC: Never sir. A man's pockets are his own private kingdom. I'll
+DC: Never, Sir. A man's pockets are his own private kingdom. I'll
     protect them with my life!
 
 E:  Oh I see, you've got something embarrassing in there have you?
@@ -664,7 +664,7 @@ E:  Well in that case madam, I think I'll leave it. I'm not sure I fancy
     the idea of a jewel that's been in someone's pants. A single kiss of
     those soft lips is all I require.
 
-DC: Never sir! A man's soft lips are his own private kingdom. I shall
+DC: Never, Sir! A man's soft lips are his own private kingdom. I shall
     defend them with my life.
 
 E:  I'm not talking to you, Grandad.
@@ -779,7 +779,7 @@ The Kitchens
 
 E:  (finishing loading up a barrow of valuables) Right, I'm off.
 
-B:  Oh sir, but what about the danger? Look, the reward is going up day
+B:  Oh, Sir, but what about the danger? Look, the reward is going up day
     by day. (holds up a poster, "Reward 5000 pounds")
 
 E:  Pah! I laugh in the face of danger. I drop ice cubes down the vest
@@ -805,11 +805,11 @@ E:  Well of course you will, all the other slaves will be black.
 
 MM: Oh! Mr Blackadder, oh, what's all this I hear about you buying a
     bathing costume and forty gallons of coconut oil? Are you going abroad
-    then sir?
+    then, Sir?
 
 E:  Yes, I'm off.
 
-MM: Oh sir, what a tragic end to all my dreams. And I'd always hoped that
+MM: Oh, Sir, what a tragic end to all my dreams. And I'd always hoped that
     you'd settle down and marry me and that together we might await the
     slither of tiny Adders. (she sobs against Blackadder's chest)
 
@@ -892,7 +892,7 @@ The Prince's Bedroom
 PR: Aha, brekkers! I could eat fourteen trays of it this morning and
     still have room for a dolphin on toast!
 
-E:  Any particular reason for this gluttonous levity sir?
+E:  Any particular reason for this gluttonous levity, Sir?
 
 PR: Well, what do you think Blackadder, I'm in love! I'm in love, I'm
     in love, I'm in love. Oh Amy, bless all ten of your tiny little
@@ -909,7 +909,7 @@ PR: Apparently someone tipped off the authorities and collected the ten
     thousand pound reward. What a greasy sneak. Oh, if only I could get my
     hands on him.
 
-E:  Teh, you can't trust anyone these days sir.
+E:  Teh, you can't trust anyone these days, Sir.
 
 PR: It says here that she had an accomplice.
 
@@ -938,7 +938,7 @@ PR: And do you know what I found inside? (Blackadder nods despairingly)
     Ten thousand pounds that I never knew I had! I've got so much money
     now I don't know what to do with it!
 
-E:  How about a game of cards sir?
+E:  How about a game of cards, Sir?
 
 PR: Excellent idea!
 

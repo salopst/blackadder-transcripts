@@ -108,7 +108,7 @@ I seem to remember I was very bad at it. I always seemed to end up with more mon
 Yes, well, it's all down to practise. I'm a natural, apparently. The only drawback, of course, is that it's pretty damned expensive. So, basically, I was wondering if you could lend me a couple of hundred.
 
 **Blackadder**
-I'm afraid that's impossible sir. I'm as poor as a church mouse that's just had an enormous tax bill on the very day his wife ran off with another mouse, taking all the cheese.
+I'm afraid that's impossible, Sir. I'm as poor as a church mouse that's just had an enormous tax bill on the very day his wife ran off with another mouse, taking all the cheese.
 
 **Prince**
 Well, what am I going to do?
@@ -269,7 +269,7 @@ Yes, yes, yes, all right. There's no need to hammer it home.
 Well as a matter of fact they do often have to...
 
 **Blackadder**
-No, no! No! Your em, your money worries are, are, are over sir.
+No, no! No! Your em, your money worries are, are, are over, Sir.
 
 **Prince**
 Well hoorah for that!
@@ -287,7 +287,7 @@ Eh, believe me, these people are the future. This man probably owns half of Lanc
 How many mills?
 
 **Blackadder**
-Seven sir.
+Seven, Sir.
 
 **Prince**
 Quite a lot of mills then.
@@ -299,13 +299,13 @@ Yes. He has patented a machine called "The Ravelling Nancy".
 Mmm, what does it do?
 
 **Blackadder**
-It ravels cotton sir.
+It ravels cotton, Sir.
 
 **Prince**
 What for?
 
 **Blackadder**
-That I cannot say sir. I am one of these people who are quite happy to wear cotton, but have no idea how it works. She is also a beauty, Sir.
+That I cannot say, Sir. I am one of these people who are quite happy to wear cotton, but have no idea how it works. She is also a beauty, Sir.
 
 **Prince**
 Well if she's gonna be my bird, she'd better be! Right, so what's the plan?
@@ -329,7 +329,7 @@ The words.
 Oh yes, I'll, I'll, I'll leave the details to you Blackadder. Just make  sure she knows I'm all man... with a bit of animal thrown in. Rrrrgh!
 
 **Blackadder**
-Certainly sir.  
+Certainly, Sir.  
 
 [SCORES OUT THE PRINCE'S LETTER]
 
@@ -785,7 +785,7 @@ Madam, please, no jests about me looking pretty well hung already, we have no ti
 Pity.
 
 **Blackadder**
-Now sir, turn out your pockets.
+Now, Sir, turn out your pockets.
 
 **Cheapside**
 Never, Sir. A man's pockets are his own private kingdom. I'll protect them with my life!
@@ -805,7 +805,7 @@ Highwayman, I also have a jewel. I fear however that I have placed it here, bene
 Well in that case, Madam, I think I'll leave it. I'm not sure I fancy the idea of a jewel that's been in someone's pants. A single kiss of those soft lips is all I require.
 
 **Cheapside**
-Never sir! A man's soft lips are his own private kingdom. I shall defend them with my life.
+Never, Sir! A man's soft lips are his own private kingdom. I shall defend them with my life.
 
 **Blackadder**
 I'm not talking to you, Grandad.
@@ -1204,7 +1204,7 @@ And do you know what I found inside?
 Ten thousand pounds that I never knew I had! I've got so much money now I don't know what to do with it!
 
 **Blackadder**
-How about a game of cards sir?
+How about a game of cards, Sir?
 
 **Prince**
 Excellent idea!

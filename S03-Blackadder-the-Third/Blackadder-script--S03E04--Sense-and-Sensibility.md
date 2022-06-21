@@ -90,7 +90,7 @@ Oh, well, that's all very well, but that about the poor fellow who's *dead*? Say
 [SHOUTS] Call the militia!
 
 **Blackadder**
-But sir, he's not dead. See, he stands, awaiting your applause.
+But, Sir, he's not dead. See, he stands, awaiting your applause.
 
 **Prince**
 Oh, I say, that's very clever. He really isn't dead. (shouts and applauds) Oh Bravo! Bravo!
@@ -350,7 +350,7 @@ Oowwwwh! Egads! It's that oppressed mass again!
 > The prince drags Baldrick out of the cupboard and starts to strangle him.
 
 **Blackadder**
-No sir, that is Baldrick spring-cleaning.
+No, Sir, that is Baldrick spring-cleaning.
 
 **Prince**
 Oh yes, so it is.
@@ -359,7 +359,7 @@ Oh yes, so it is.
 Ummpf, finish the job later, Baldrick.
 
 **Baldrick**
-Very well sir. The cleaning or the being strangled?
+Very well, Sir. The cleaning or the being strangled?
 
 **Blackadder**
 Either suits me.
@@ -1170,7 +1170,7 @@ Well, you can start by not calling me "Bladder", Sir.
 Of course, Bladder. No sooner said than done. No hard feelings?
 
 **Blackadder**
-No sir. It's good to be back in the saddle— did I say "saddle"? I mean "harness".
+No, Sir. It's good to be back in the saddle— did I say "saddle"? I mean "harness".
 
 **Prince**
 Bravo! So we're the best of friends as ever we were.

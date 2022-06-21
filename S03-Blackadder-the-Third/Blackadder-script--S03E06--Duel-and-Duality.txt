@@ -115,7 +115,7 @@ The Prince's Bedroom
 
 PR: Ah Blackadder. Notice anything unusual?
 
-E:  Yes sir, it's 11:30 in the morning and you're moving about. Is the
+E:  Yes, Sir, it's 11:30 in the morning and you're moving about. Is the
     bed on fire?
 
 PR: Well, I wouldn't know, I've been out *all night*. Guess what I've
@@ -126,7 +126,7 @@ E:  Beagling, sir?
 PR: Better even than that. Sink me Blackadder if I, if I haven't just
     had the most wonderful evening of my life.
 
-E:  Tell me all sir.
+E:  Tell me all, Sir.
 
 PR: Well as you know when I set out I looked divine. At the party as I
     passed all eyes turned.
@@ -147,7 +147,7 @@ E:  And which home is this? A home for the elderly or a home for the
 
 PR: Oh no no no no no. This was Apseley House. Do you know it?
 
-E:  Yes sir. It is the seat of the Duke of Wellington. Those ladies I
+E:  Yes, Sir. It is the seat of the Duke of Wellington. Those ladies I
     fancy would be his nieces.
 
 PR: Ooh, so you fancy them too? Well, I don't blame you. Bravo. I spent
@@ -160,11 +160,11 @@ E:  Sir, it may interest you to know that the Iron Duke has always let
 PR: Yes, but Big-nose Wellington is in Spain fighting the French, he'll
     never know.
 
-E:  On the contrary sir. Wellington triumphed six months ago.
+E:  On the contrary, Sir. Wellington triumphed six months ago.
 
 PR: I'm dead.
 
-E:  It would seem so sir.
+E:  It would seem so, Sir.
 
 PR: I haven't got a prayer, have I Blackadder?
 
@@ -211,7 +211,7 @@ B:  Sounds a nice polite sort of bloke.
 
 PR: (cries) Ahh ah ahhh haaa haaawww.
 
-E:  Oh, don't worry sir, please. Just consider that life is a valley of
+E:  Oh, don't worry, Sir, please. Just consider that life is a valley of
     woe filled with pain, misery, hunger and despair.
 
 PR: Well not for me it bloody isn't! As far as I'm concerned life is a
@@ -230,7 +230,7 @@ E:  Very well Baldrick. We shall hear you out, then throw you out.
 B:  Well, Your Majesty, I have a cunning plan which could get you out of
     this problem.
 
-E:  Don't listen to him sir. It's a cruel proletarian trick to raise
+E:  Don't listen to him, Sir. It's a cruel proletarian trick to raise
     your hopes. I shall have him shot the moment he's finished clearing
     away your breakfast.
 
@@ -268,7 +268,7 @@ E:  (impressed) Your cousin Bert obviously has a larger vocabulary than
 PR: No, now, he's right damn him. Anybody could fight the duel and
     Wellers would never know.
 
-E:  All the same sir, Baldrick's plan does seem to hinge on finding
+E:  All the same, Sir, Baldrick's plan does seem to hinge on finding
     someone willing to commit suicide on your behalf.
 
 PR: Oh yes yes yes, but he would be fabulously rewarded. Money, titles,
@@ -300,14 +300,14 @@ E:  But, tiny tiny brain, the Iron Duke will kill me. To even think
 
 (Blackadder re-enters the Prince's bedroom.)
 
-E:  (calmly) My apologies sir. I was just having a word with my
+E:  (calmly) My apologies, Sir. I was just having a word with my
     insurance people. Obviously I would be delighted to die on your
     behalf.
 
 PR: God's toenails Blackadder, I'm most damnably grateful. You won't
     regret this you know.
 
-E:  Well that's excellent. There's just one point though sir, re: the
+E:  Well that's excellent. There's just one point though, Sir, re: the
     suicide policy. There's an unusual clause which states that the policy
     holder must wear a big red wig and affect a Scottish accent in the
     combat zone.
@@ -324,7 +324,7 @@ E:  Ah, Mrs. Miggins. Am I to gather from your look of pie-eyed
     exhaustion and the globules of porridge hanging off the walls that my
     cousin McAdder has presented his credentials?
 
-MM: Oh yes indeed sir. You've just missed him.
+MM: Oh yes indeed, Sir. You've just missed him.
 
 E:  I trust he has been practising with his claymore.
 
@@ -421,7 +421,7 @@ E:  (exasperated) Wellington is the man at the door.
 
 PR: Oh. And the porpoise?
 
-E:  Hasn't arrived yet sir. We'll just have to fill in as best we can
+E:  Hasn't arrived yet, Sir. We'll just have to fill in as best we can
     without it. Sir, if you would let the Duke in.
 
 PR: Certainly, Your Highness, Your Highness. (leaves)
@@ -457,7 +457,7 @@ E:  Errm.. No, he's very new. At the moment I'm sparing the rod.
 
 W:  Ah! Fatal error. Give them an inch and before you know it they've
     got a foot, much more than that and you don't have a leg to stand on.
-    Get out! (Clouts the Prince). Now sir, to business. I am informed that
+    Get out! (Clouts the Prince). Now, Sir, to business. I am informed that
     your royal father grows ever more eccentric and at present believes
     himself to be (reads) "a small village in Lincolnshire, commanding
     spectacular views of the Nene valley." I therefore pass on my full
@@ -540,7 +540,7 @@ E:  Aah, I think you hit him very hard.
 W:  Nonsense ,a hard hit would be like that! (hits the Prince, hard) I
     only hit him like that. (once more hits him)
 
-E:  No sir, a soft hit would be like this. (hits the Prince) Whereas you
+E:  No, Sir, a soft hit would be like this. (hits the Prince) Whereas you
     hit him like this. (and again, hard)
 
 PR: (gets back to his feet) Please, um, I wonder if I might be excused,
@@ -551,7 +551,7 @@ E:  Certainly. (Aside) I'm sorry about that, sir, but one has to keep up
 
 PR: No, no. I quite understand. You carry on the good work.
 
-E:  Very well sir. (once more hits him)
+E:  Very well, Sir. (once more hits him)
 
 W:  Hang on, this is bloody coffee! I ordered tea! (grabs the Prince by
     the ear and drags him back to the table) You really are a confounded
@@ -650,7 +650,7 @@ PR: I wish they wouldn't keep on doing that.
 The Prince's Lounge
 -------------------
 
-W:  Well goodbye sir. And may the best man win. I.e. me.
+W:  Well goodbye, Sir. And may the best man win. I.e. me.
 
 PR: Your tea, sir.
 
@@ -751,7 +751,7 @@ PR: Ah, Blackadder. It has been a wild afternoon full of strange omens.
     did turn and eat each other. As usual. Good portents for your duel, do
     you think?
 
-E:  Not very good sir. I'm afraid the duel is off.
+E:  Not very good, Sir. I'm afraid the duel is off.
 
 PR: OFF?
 
@@ -767,7 +767,7 @@ E:  Or what? You port-brained twerp. I've looked after all my life. Even
 PR: (kneels) Please please. You've got to help me. I don't want to die.
     I've got so much to give. I want more time.
 
-E:  A poignant plea sir. Enough to melt the stoniest of hearts. But the
+E:  A poignant plea, Sir. Enough to melt the stoniest of hearts. But the
     answer, I'm afraid, must remain: "You're going to die, fat pig."
 
 PR: Oh, wait, wait, wait. I'll give you everything.
@@ -811,18 +811,18 @@ W:  Ah, Your Highness. Let's be about our business.
 E:  Now don't forget Baldrick. You (motions the striking of a match)
     when I (raises knee).
 
-W:  Come sir. Choose your stoker.
+W:  Come, Sir. Choose your stoker.
 
 (Wellington holds out a case containing two pink, fluffy cannon stokers.)
 
 E:  What, are we going to tickle each other to death?
 
-W:  No sir. We fight with cannon.
+W:  No, Sir. We fight with cannon.
 
 E:  But I thought we were fighting with swords.
 
 W:  Swords! What do you think this is, the middle ages? Only girls fight
-    with swords these days. Stand by your gun sir. Hup two three. Hup two
+    with swords these days. Stand by your gun, Sir. Hup two three. Hup two
     three.
 
 E:  Wait a minute, what the...
@@ -850,7 +850,7 @@ E:  Leave it Baldrick. It doesn't matter.
 
 B:  Yes it does. Blood's hell to shift. I want to get it in to soak.
 
-W:  You die like a man sir. In combat.
+W:  You die like a man, Sir. In combat.
 
 E:  You think so? Dammit, we must build a better world. When will the
     killing end?
@@ -888,7 +888,7 @@ W:  I have never, in all my campaigns, encountered such insolence! Your
 
 PR: I die. I hope men will say of me that I did duty by my country.
 
-E:  I think that's pretty unlikely sir. If I was you I'd try for
+E:  I think that's pretty unlikely, Sir. If I was you I'd try for
     something a bit more realistic.
 
 PR: Like what?
