@@ -25,33 +25,33 @@ A: An Anarchist
 
 > Baldrick is polishing shoes. Blackadder enters and adjusts his best necktie. He is dressed more smartly than usual.
 
-**Baldrick**:
+**Baldrick**
 You look smart, Mr. Blackadder. Going somewhere nice?
 
-**Blackadder**:
+**Blackadder**
 No, I'm off to the theatre.
 
-**Baldrick**:
+**Baldrick**
 Don't you like it then?
 
-**Blackadder**:
+**Blackadder**
 No, I don't! A load of stupid actors strutting around, shouting, with their chests thrust out so far, you'd think their nipples were attached to a pair of charging elephants! And the *worst* thing about it is having to go with Prince *Mini-Brain*!
 
-**Baldrick**:
+**Baldrick**
 What, doesn't he like it, either?
 
-**Blackadder**:
+**Blackadder**
 No, no, he loves it. The problem is that he doesn't realize it's *made up*. Last year, when Brutus was about to kill Julius Caesar, the Prince yelled out, "Look behind you, Mr. Caesar!".
 
-**Baldrick**:
+**Baldrick**
 I can't see a point in the theatre. All that sex and violence. I get enough of that at home. Except for the sex, of course.
 
-**Blackadder**:
+**Blackadder**
 While we're out, Baldrick, I want you to give this palace a good *clean*. It's so dirty, it'd be unacceptable to a dung-beetle that had lost interest in its career and really let itself go.
 
 [THE PRINCE CALLS OUT.]
 
-**Prince**:
+**Prince**
 Come along, Blackadder, or we'll miss the first act!
 
 **Blackadder**
@@ -66,58 +66,58 @@ Stick the kettle on, Baldrick.
 
 > Two actors are on stage in Egyptian garb, fighting with sword and knife. Quite a lot of overacting is involved.
 
-**Keanrick**:
+**Keanrick**
 Now Sir, give I this advice to thee: Never, never, never trust thine enemy.
 
 > Keanrick draws his sword and stabs Mossop very unrealistically through the armpit. Prince George is horror-struck. Mossop sinks to the floor.
 
 [THE PRINCE WATCHES RAPTLY; BLACKADDER COMPLETELY DISINTERESTEDLY.]
 
-**Keanrick**:
+**Keanrick**
 Thy life is forfeit... [KICKS MOSSOP, WHO IS STILL DYING NOISILY] Thy life is forfeit, Sir, and at an end, like our poor play. We hope it pleased you, friends.
 
 [APPLAUSE, EXCEPT FROM THE PRINCE'S BOX.]
 
-**Prince**:
+**Prince**
 Certainly not, you murdering rotter! Guards-- arrest that man!
 
-**Blackadder**:
+**Blackadder**
 Your Highness-- it's only a play.
 
-**Prince**:
+**Prince**
 Oh, well, that's all very well, but that about the poor fellow who's *dead*? Saying it's only a play will not feed and clothe the little ones he leaves behind!
 
 [SHOUTS] Call the militia!
 
-**Blackadder**:
+**Blackadder**
 But sir, he's not dead. See, he stands, awaiting your applause.
 
-**Prince**:
+**Prince**
 Oh, I say, that's very clever. He really isn't dead. (shouts and applauds) Oh Bravo! Bravo!
 
 > The prince's applause sets off the whole audience clapping. On stage, Keanrick whispers to Mossop.
 
-**Keanrick**:
+**Keanrick**
 Blast, the Prince likes it!
 
-**Mossop**:
+**Mossop**
 Oh shit, we'll close tonight.
 
 > Suddenly, a wild-eyed anarchist jumps up on stage. He shouts at the royal box.
 
-**Anarchist**:
+**Anarchist**
 Work for the weavers! Smash the Spinning Jenny! Burn the rolling Rosalind! Destroy the going-up-and-down-a-bit-and-then-moving- along Gertrude! And death to the stupid Prince who grows fat on the profits!
 
 > He hurls a fizzing bomb into the prince's box and jumps offstage. Prince George catches the bomb in very high spirits.
 
 [THE AUDIENCE SCREAM AND RUN FOR COVER, EXCEPT FOR THE PRINCE.]
 
-**Prince**:
+**Prince**
 I say, how exciting! This play's getting better and better! Bravo! Bravo!
 
 > Blackadder is sensibly hiding behind the curtains.
 
-**Blackadder**:
+**Blackadder**
 It's not a play anymore, Sir. Put the bomb down and make your way quietly to the exit.
 
 **Prince**
@@ -129,73 +129,73 @@ Blackadder, you old thing, your problem is you can't tell when something's real 
 
 Prince George is on the chaise longue bandaged up and eating heartily. Blackadder is attending him.
 
-**Prince**:
+**Prince**
 I must say, Blackadder, that was a close shave! Why on earth would an anarchist possibly want to kill *you*?
 
-**Blackadder**:
+**Blackadder**
 I think it might've been *you* he was after, Sir.
 
-**Prince**:
+**Prince**
 Oh hogwash! What on earth makes you say that?
 
-**Blackadder**:
+**Blackadder**
 Well, my suspicions were first aroused by his use of the words, "Death to the stupid Prince!"
 
-**Prince**:
+**Prince**
 It was a bit rude, wasn't it?
 
-**Blackadder**:
+**Blackadder**
 These are volatile times, your Highness. The American Revolution lost your father the Colonies, the French Revolution murdered brave King Louis and there are tremendous rumblings in Prussia, although that might have something to do with the sausages. The whole world cries out, "Peace, Freedom, and a few less fat bastards eating all the pie."
 
-**Prince**:
+**Prince**
 Well, yes, quite, something must be done! Any ideas?
 
 > Prince George muses thoughtfully on the pie in his hand.
 
-**Blackadder**:
+**Blackadder**
 Yes, Sir. Next week is your royal father's birthday celebrations. I suggest that I write a brilliant speech for you to recite to show the oppressed masses how unusually sensitive you are.
 
 > Blackadder holds a vial of smelling-salts under the prince's nose to help him in his fragile state.
 
  G: PPHHHGGTTT! Well, tell me about these "oppressed masses", what are they so worked up about?
 
-**Blackadder**:
+**Blackadder**
 They're worked up, Sir, because they're so poor, they're forced to have children simply to provide a cheap alternative to turkey at Christmas. Disease and deprivation stalk our land like two giant stalking things. And the working man is poised to overthrow us.
 
 > Baldrick enters, holding a bucket and broom. Prince George jumps up and tries to hide in front of the fireplace.
 
-**Prince**:
+**Prince**
 Oh, my God— and here he is!
 
-**Blackadder**:
+**Blackadder**
 Don't be silly, Sir. That's Baldrick, my dogsbody.
 
-**Prince**:
+**Prince**
 What's silly about that? He looks like an oppressed mass to me. Get him out of here at once!
 
-**Blackadder**:
+**Blackadder**
 Shoo, Baldrick! Carry on with your cleaning elsewhere. And by the end of tonight, I want that dining table so clean I can eat my dinner off it.
 
 > Baldrick exits with resignation.
 
-**Prince**:
+**Prince**
 Crickey, Blackadder, I'm dicing with death here. The sooner I can show how unusually sensitive I am, the better.
 [He BURPS]
 Oh, I just had another brilliant thought.
 
-**Blackadder**:
+**Blackadder**
 [SKEPTICALLY] Another one, your Highness?
 
-**Prince**:
+**Prince**
 Yes, another one, actually! You remember that one I, I had about, uh, wearing underwear on the outside to save on laundry bills? Well, what I'm thinking to myself is, "Hello, why don't we ask those two actor chappies we saw tonight to teach me how to recite your speech?" Brilliant, eh?
 
-**Blackadder**:
+**Blackadder**
 No, your Highness. Feeble.
 
-**Prince**:
+**Prince**
 What?
 
-**Blackadder**:
+**Blackadder**
 I would advise against it. It's a *feeble* idea.
 
 **Prince**
@@ -205,117 +205,117 @@ Well, tish-and-pish to your advice, Blackadder! Get them here at once! Damn it, 
 
 Mrs. Miggins is behind the counter. Blackadder enters.
 
-**Blackadder**:
+**Blackadder**
 Mrs. Miggins, I'm looking for a couple of actors.
 
- **Miggins**:
+ **Miggins**
 Ooh. [SURPRISED; SHE PUTS DOWN THE BUN SHE WAS EATING]
 
 Well, you've come to the right place, Mr. B. There's more Shakespearian dialogue in here than there are buns! [LAUGHS] All my lovely actors pop in on their way to rehearsals for a little cup of coffee and a big dollop of inspiration.
 
 > She hands Blackadder a coffee.
 
-**Blackadder**:
+**Blackadder**
 You mean they actually rehearse? I thought they just got drunk, stuck on a silly hat and trusted to luck.
 
-**Miggins**:
+**Miggins**
 Ohhh no. There's ever so much hard work that goes into the wonderful magic that is theatre today. Haa-haa... still I don't expect you'd know much about that, being only a little butler.
 
 >She laughs and chucks Blackadder's cheek. He is getting annoyed.
 
-**Blackadder**:
+**Blackadder**
 They do say, Mrs. M, that verbal insults hurt *more* than physical pain. [HOLDS UP A THREE-PRONGED FORK] They are, of course, *wrong*, as you'll soon discover when I stick this toasting fork in your head.
 
 > The door flies open— there is a bellow from outside.
 [ACTORS KEANRICK AND MOSSOP ENTER.]
 
-**Mossop**:
+**Mossop**
 [FROM OUTSIDE]
 Ladies and gentlemen, will you please welcome Mr. David Keanrick.
 
-**Miggins**:
+**Miggins**
 [SQUEALS AS USUAL] Oh hurrah!
 
 [KEANRICK ENTERS, FOLLOWED BY MOSSOP.]
 
-**Mossop**:
+**Mossop**
 And the fabulous Mr. Enoch Mossop.
 
 > They enter to general cheers. Blackadder is not impressed.
 
-**Miggins**:
+**Miggins**
 [APPLAUDS, CONTINUES TO SWOON]
 Gentlemen, gentlemen!
 
-**Keanrick**:
+**Keanrick**
 Settle down, settle down, settle down.
 
-**Mossop**:
+**Mossop**
 I'm sorry, no autographs.
 
-**Keanrick**:
+**Keanrick**
 My usual, Mrs. M.
 
-**Miggins**:
+**Miggins**
 Oooh! Coming up, my lovley.
 
-**Blackadder**:
+**Blackadder**
 [NOTICING THERE'S NO ONE SURROUNDING THE ACTORSBLACKADDER MIMES WADING THROUGH A CROWD]
 Ahh, if I can just squeeze through this admiring rabble...
 Gentlemen, I've come with a proposition.
 
-**Mossop**:
+**Mossop**
 How dare you, Sir. You think, just because we're actors, we sleep with *everyone*!
 
-**Blackadder**:
+**Blackadder**
 I think, being actors, you're lucky to sleep with *anyone*. I come here on behalf of my employer, to ask for some elocution lessons.
 
-**Keanrick**:
+**Keanrick**
 Haa-ha, I fear, that is quite impossible. We are in the middle of rehearsing our new play. And we could not possibly betray our beloved audience by taking time off.
 
-**Mossop**:
+**Mossop**
 Oh no, mustn't upset the punters. Bums on seats, laddie, bums on seats.
 
-**Blackadder**:
+**Blackadder**
 And what play is this?
 
-**Mossop**:
+**Mossop**
 It is a piece we penned ourselves, called "The Bloody Murder of the Foul Prince Romero and His Enormously Bosomed Wife".
 
-**Blackadder**:
+**Blackadder**
 A philosophical work then.
 
-**Keanrick**:
+**Keanrick**
 Indeed yes, Sir. The violence of the murder and the vastness of the bosom are entirely justified artistically.
 
-**Blackadder**:
+**Blackadder**
 Right, I'll tell the Prince that you can't make it.
 
 > Blackadder stands to go, now he has their total attention.
 
-**Keanrick**:
+**Keanrick**
 Prince?
 
-**Blackadder**:
+**Blackadder**
 Sorry, yes. Didn't I mention that? It's the Prince Regent. Shame you can't make it. Still...
 
 > Mossop pushed Keanrick off his chair and propels Blackadder into it.
 
-**Mossop**:
+**Mossop**
 No, no, no, Sir, please, no. Please wait, Sir.
 [TO KEANRICK, WHO IS CLUTCHING AT HIM]
 Off, off! I think we *can* find some time, do you not, Mr. Keanrick?
 
-**Keanrick**:
+**Keanrick**
 [SOTTE VOCE] Definitely, Mr. Mossop.
 
-**Blackadder**:
+**Blackadder**
 No, no, you've got your beloved audience to think about.
 
-**Keanrick**:
+**Keanrick**
 Ah, sod the proles! We'll come.
 
-**Mossop**:
+**Mossop**
 Yes, worthless bastards to a man.
 **Blackadder**
 It's nice to see artistic integrity thriving so strongly in the theatre. Well, this afternoon at four then, at the Palace. [EXITS]
@@ -324,65 +324,65 @@ It's nice to see artistic integrity thriving so strongly in the theatre. Well, t
 
 > Blackadder knocks and enters. Prince George's face is made-up like the actors were earlier— ridiculous red cheeks and huge moustache. He is also wearing a toga.
 
-**Prince**:
+**Prince**
 Well, what do you think?
 
-**Blackadder**:
+**Blackadder**
 Are you ill or something?
 
-**Prince**:
+**Prince**
 No, I'm simply trying to look more like an actor.
 
-**Blackadder**:
+**Blackadder**
 Well, I'm sure you don't need the false moustache.
 
-**Prince**:
+**Prince**
 No?
 
-**Blackadder**:
+**Blackadder**
 No.
 
 > Blackadder grabs the moustache and yanks it visciously. The prince screams with pain, and stumbled into a cupboard. He finds Baldrick inside clutching a feather duster.
 
-**Prince**:
+**Prince**
 Oowwwwh! Egads! It's that oppressed mass again!
 
 > The prince drags Baldrick out of the cupboard and starts to strangle him.
 
-**Blackadder**:
+**Blackadder**
 No sir, that is Baldrick spring-cleaning.
 
-**Prince**:
+**Prince**
 Oh yes, so it is.
 
-**Blackadder**:
+**Blackadder**
 Ummpf, finish the job later, Baldrick.
 
-**Baldrick**:
+**Baldrick**
 Very well sir. The cleaning or the being strangled?
 
-**Blackadder**:
+**Blackadder**
 Either suits me.
 
-**Prince**:
+**Prince**
 Look Blackadder, this is all getting a bit hairy, isn't it? I mean, are you sure we can even trust these acting fellows? Last time we went to the theatre, three of them *murdered* Julius Caesar, and one of them was his best friend, Brutus.
 
-**Blackadder**:
+**Blackadder**
 As I've told you about *eight* times, the man playing Julius Caesar was *an actor* called Kemp.
 
-**Prince**:
+**Prince**
 Really?
 
-**Blackadder**:
+**Blackadder**
 [SHARPLY] Yes!
 
-**Prince**:
+**Prince**
 Thundering gherkins! Well, Brutus must have been pretty miffed when he found out.
 
-**Blackadder**:
+**Blackadder**
 [VERY SHARPLY] What?
 
-**Prince**:
+**Prince**
 That he hadn't killed Caesar after all, just some poxy actor called Kemp.
 
 > This elicits a very exasperated look from Blackadder.
@@ -399,53 +399,53 @@ Oh, God! It's pathetic!
 
 > Baldrick is cleaning silver at the table. There is a loud sound of knocking above. He vaguely looks up. Blackadder enters.
 
-**Baldrick**:
+**Baldrick**
 Is that the door?
 
-**Blackadder**:
+**Blackadder**
 Oh, don't worry, it's just the actors.
 
-**Baldrick**:
+**Baldrick**
 My uncle Baldrick was in a play once.
 
 [CONTINUED RAPPING. BLACKADDER POURS HIMSELF A CUP OF TEA.]
 
-**Blackadder**:
+**Blackadder**
 [DISINTERESTED] Really?
 
-**Baldrick**:
+**Baldrick**
 Yeah, it was called *Macbeth*.
 
-**Blackadder**:
+**Blackadder**
 And what did he play?
 
-**Baldrick**:
+**Baldrick**
 Second codpiece. Macbeth wore him in the fight scenes.
 
 > Even more knocking, and even more ignoring of it.
 
-**Blackadder**:
+**Blackadder**
 So he was a *stunt* codpiece. [SIPS HIS TEA]
 
-**Baldrick**:
+**Baldrick**
 [NODS] Yes.
 
-**Blackadder**:
+**Blackadder**
 Did he have a large part?
 
-**Baldrick**:
+**Baldrick**
 Depends who's playing Macbeth.
 
-**Blackadder**:
+**Blackadder**
 Oh, incidentally, Baldrick— actors are very superstitious. On no account mention the word "*Macbeth*" this evening, alright?
 
-**Baldrick**:
+**Baldrick**
 Why not?
 
-**Blackadder**:
+**Blackadder**
 It brings them bad luck and it makes them very unhappy.
 
-**Baldrick**:
+**Baldrick**
 Oh, so you won't be mentioning it either?
 
 **Blackadder**
@@ -455,51 +455,51 @@ No... well, not very often.
 
 > Keanrick and Mossop enter and brush past Blackadder.
 
-**Blackadder**:
+**Blackadder**
 You should have knocked.
 
-**Keanrick**:
+**Keanrick**
 Our knocks, impertinent butler, were loud enough to wake the hounds of hell!
 
 [THE ACTORS GIVE BLACKADDER THEIR HATS. HE DROPS THEM AND KICKS THEM OUTSIDE.]
 
 > The actors go into the chambers and Blackadder follows.
 
-**Keanrick**:
+**Keanrick**
 [TO MOSSOP] Lead on, Macduff.
 
-**Mossop**:
+**Mossop**
 I shall...
 
 (They enter. Blackadder dumps their hats on the floor and kicks them into
 the hall.)
 
-**Mossop**:
+**Mossop**
 ..lest you continue in your quotation and mention the name of the "Scottish Play".
 
-**Keanrick**: Oh-ho! Never fear, I shan't do that. [LAUGHS]
+**Keanrick** Oh-ho! Never fear, I shan't do that. [LAUGHS]
 
-**Blackadder**:
+**Blackadder**
 By the "Scottish Play", I assume you mean *Macbeth*.
 
 > A moment of utter horror from the two actors, followed by a violent and superstitious routine.
 
 [THE ACTORS PERFORM A RITUAL WARDING OFF OF BAD LUCK.]
 
-**Keanrick and Mossop**:
+**Keanrick and Mossop**
 Aahhhhh!
 [SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
 Hot potato, orchestra stalls, Puck will make amends.
 [PINCH EACH OTHERS NOSES]
 Aaahh!
 
-**Blackadder**:
+**Blackadder**
 What was that?
 
-**Keanrick**:
+**Keanrick**
 We were exorcising evil spirits. Being but a mere butler, you will not know the great theatre tradition that one does *never* speak the name of the "Scottish Play".
 
-**Keanrick and Mossop**:
+**Keanrick and Mossop**
 Aahhhhh!
 [SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
 
@@ -507,29 +507,29 @@ Hot potato, orchestra stalls, Puck will make amends.
 [PINCH EACH OTHERS NOSES]
 Aaahh!
 
-**Blackadder**:
+**Blackadder**
 Good lord, you mean you have to do *that* every time I say *Macbeth*?
 
-**Keanrick and Mossop**:
+**Keanrick and Mossop**
 Aahhhhh!
 [SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
 Hot potato, orchestra stalls, Puck will make amends.
 [PINCH EACH OTHERS NOSES]
 Aaahh!
 
-**Mossop**:
+**Mossop**
 Will you please stop saying *that*! Always call it the "Scottish Play".
 
-**Blackadder**:
+**Blackadder**
 So you want me to say the "Scottish Play"?
 
-**Keanrick and Mossop**:
+**Keanrick and Mossop**
 YES!!!
 
-**Blackadder**:
+**Blackadder**
 Rather than *Macbeth*?
 
-**Keanrick and Mossop**:
+**Keanrick and Mossop**
 Aahhhhh!
 [SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
 Hot potato, orchestra stalls, Puck will make amends.
@@ -538,45 +538,45 @@ Aaahh!
 
 [PRINCE GEORGE ENTERS FROM HIS BEDROOM]
 
-**Prince**:
+**Prince**
 For heaven's sake, what is all this hullabaloo? All this shouting and screaming and yelling blue murder? Why... it's like that play we saw the other day, what was it called... uhm...
 
-**Blackadder**:
+**Blackadder**
 *Macbeth*, Sir?
 
-**Keanrick and Mossop**:
+**Keanrick and Mossop**
 Aahhhhh!
 [SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
 Hot potato, orchestra stalls, Puck will make amends.
 [PINCH EACH OTHERS NOSES]
 Aaahh!
 
-**Prince**:
+**Prince**
 No, no.It was called Julius Caesar.
 
-**Blackadder**:
+**Blackadder**
 Ah yes, of course. Julius Caesar... not *Macbeth*.
 
-**Keanrick and Mossop**:
+**Keanrick and Mossop**
 Aahhhhh!
 [SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
 Hot potato, orchestra stalls, Puck will make amends.
 [PINCH EACH OTHERS NOSES]
 Aaahh!
 
-**Blackadder**:
+**Blackadder**
 Are you sure you want these people to stay?
 
-**Prince**:
+**Prince**
 Of course, I asked them, didn't I, Mr. Thicky-Butler.
 
-**Keanrick**:
+**Keanrick**
 Your Royal Highness, may I say what a great honour it is to be invited here?
 
-**Prince**:
+**Prince**
 Why certainly.
 
-**Keanrick**:
+**Keanrick**
 Thank you.
 
 [DRAMATICALLY, AND EXTENDING HIS ARMS]
@@ -585,100 +585,100 @@ What a great honour that it is to be invited here to make merry in the halls of 
 
 > Prince George screws up his face in disgust at these words.
 
-**Prince**:
+**Prince**
 Eeergh!
 
-**Keanrick**:
+**Keanrick**
 Now, your Highness, shall we begin straight away?
 
-**Prince**:
+**Prince**
 Absolutely, yes. Now, I've got this... um...
 
-**Mossop**:
+**Mossop**
 Now, before we inspect the script, let us have a look at stance.
 
-**Prince**:
+**Prince**
 Right.
 
-**Keanrick**:
+**Keanrick**
 Yes. The ordinary fellow stands like... well... as you do now.
 
 > He stands casually.
 
-**Mossop**:
+**Mossop**
 Whereas your hero... stands thus.
 
 [THE ACTORS ASSUME A HEROIC STANCE— LEGS SPREAD WIDE, HIPS THRUST FORWARDS.]
 
-**Prince**:
+**Prince**
 Right. Well, that's sort of like this...
 
 [THE PRINCE FOLLOWS SUIT, UNINTENTIONALLY COMICALLY.]
 
-**Keanrick**:
+**Keanrick**
 Excellent, your Highness. Even more so...
 
-**Prince**:
+**Prince**
 What, oh, like that?
 
 > All three stand with legs ridiculously apart. There is a creak.
 
 What was that noise?
 
-**Mossop**:
+**Mossop**
 It wasn't *me*! We are used to standing in this position.
 
 [ANOTHER CREAK.]
 
-**Prince**:
+**Prince**
 It came from over here.
 
 > He flings open a chest Baldrick is polishing. Prince George is terrified.
 
 Anarchist!
 
-**Baldrick**:
+**Baldrick**
 Cleaner!
 
-**Prince**:
+**Prince**
 Alright, so you've had a wash, that's no excuse![THE PRINCE STARTS STRANGLING BALDRICK]
 
 > Blackadder enters calmly. Prince George starts to strangle Baldrick again.
 
  Die Traitor!
 
-**Blackadder**:
+**Blackadder**
 No, Sir, that is Baldrick spring-cleaning.
 
-**Prince**:
+**Prince**
 But he's, look, he's got a bomb!
 
-**Blackadder**:
+**Blackadder**
 That's not a *bomb*, Sir, it's a sponge.
 
-**Prince**:
+**Prince**
 Oh yes, so it is. Well, get it out of here at once before it explodes.
 
 [EXIT BALDRICK, CARRYING THE SPONGE VERY GINGERLY AT ARM'S LENGTH.]
 
-**Prince**:
+**Prince**
 [CONTINUING] Uhm, now, stance. I'm sorry about that. I think we really had something there.
 
 > All three spread their legs even further.
 
-**Keanrick**:
+**Keanrick**
 Oh yes, your Highness. Why, your very posture tells me, "Here is a man of true greatness."
 
-**Blackadder**:
+**Blackadder**
 Either that or "Here are my genitals, please kick them."
 
-**Mossop**:
+**Mossop**
 Sir, I really must ask that this ill-educated oaf be removed from the room.
 
-**Keanrick**:
+**Keanrick**
 Yes! Get out, Sir. Your presence here is as useful as fine bone china at a tea-party for drunken elephants.
 
-**Prince**:
+**Prince**
 Is that right? Well, yes, hang it all, get out Blackadder, and stop corking our juices.
 
 **Blackadder**
@@ -688,25 +688,25 @@ Certainly, your Highness. I'll leave you to dribble in private.
 
 > Blackadder enters with an annoyed grunt, kicking over a bucket as he comes down the stairs. Baldrick is cleaning the floor
 
-**Baldrick**:
+**Baldrick**
 Is something wrong, Mr. B.?
 
-**Blackadder**:
+**Blackadder**
 [ANGRILY] I just about had it up to here with at that Prince. One more insult, and I'll be handing in my notice.
 
-**Baldrick**:
+**Baldrick**
 Oh, does that mean I'll be butler?
 
-**Blackadder**:
+**Blackadder**
 Not unless some kindly passing surgeon cut your head open with a spade and sticks a new brain in it.
 
-**Baldrick**:
+**Baldrick**
 Oh, right.
 
-**Blackadder**:
+**Blackadder**
 I don't know *why* I put up with it. I really don't. Every year at the Guild of Butlers' Christmas Party, I'm the one who has to wear the red nose and the pointy hat for winning the "Who's-Got-The-Stupidest-Master" Competition. Well, all I can say is, he'd better watch out! One more foot wrong and the contract between us will be as broken as this milk-jug.
 
-**Baldrick**:
+**Baldrick**
 But that milk-jug isn't broken.
 
 **Blackadder**
@@ -718,70 +718,70 @@ You really do walk into these things, don't you, Baldrick?
 
 > Prince George is standing as before, legs spectacularly apart, and wearing the most contorted of grins. The actors are lounging.
 
-**Mossop**:
+**Mossop**
 Excellent. And now, Sir, at last— the speech.
 
-**Prince**:
+**Prince**
 Right. [UNFOLDS HIS SPEECH AND PREPARES TO READ; COUGHS] Ahem...
 
-**Keanrick**:
+**Keanrick**
 No, no, no, no. Your Royal Highness. What have you forgotten?
 
-**Prince**:
+**Prince**
 Oh now look, if I stand any more heroically than *this*, I'm in danger of seriously disappointing my future Queen.
 
-**Keanrick**:
+**Keanrick**
 No, no, your Highness, not the stance... the *roar*.
 
-**Prince**:
+**Prince**
 You want me to roar?
 
-**Mossop**:
+**Mossop**
 Well, of course we wish you to roar. All the great orators roar before commencing with their speeches. It is the way of things. Ah, Mr. Keanrick, from your *Hamlet*, please.
 
 > Keanrick takes a stance, then...
 
-**Keanrick**:
+**Keanrick**
 Hh-hmm. "OOOOoooohhhhh, To be or not to be..."
 
 > Defintely a roar.
 
-**Mossop**:
+**Mossop**
 From your *Julius Caesar*...
 
-**Keanrick**:
+**Keanrick**
 "OOOOoooohhhhh, Friends, Romans, countrymen..."
 
 [BLACKADDER ENTERS CASUALLY, CARRYING A TRAY.]
 
-**Mossop**:
+**Mossop**
 From your leading character, in a play connected with Scotland.
 
-**Blackadder**:
+**Blackadder**
 That's *Macbeth*, isn't it?
 
-**Keanrick and Mossop**:
+**Keanrick and Mossop**
 Aahhhhh!
 [SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
 Hot potato, orchestra stalls, Puck will make amends.
 [PINCH EACH OTHERS NOSES]
 Aaahh!
 
-**Mossop**:
+**Mossop**
 [VERY NASALLY] Let's all roar together, shall we? One, two, three...
 
 > They all roar, Prince George loudest and longest of all.
 
-**Keanrick**:
+**Keanrick**
 Excellent, our Highness. Now shall we try putting it all together?
 
 > Prince George does the stance, the facial expression, gives the loudest roar of all.
 
-**Prince**:
+**Prince**
 RRROOOAAAAHHHHHHhhh...
 [GLANCES AT HIS SPEECH] "Unaccustomed as I am to public speaking..."
 
-**Keanrick**:
+**Keanrick**
 No, no, no, sirem no. Alas, I fear you mew it like a frightened tree. And may I see the speech?
 
 [THE ACTORS READ, MUTTER TOGETHER WIT RIDICULING LAUGH.]
@@ -790,12 +790,12 @@ Who wrote this dribble?
 
 [ALL LOOK AT EDMUND.]
 
-**Blackadder**:
+**Blackadder**
 Is there a problem with the speech?
 
 [THE ACTORS LAUGH.]
 
-**Prince**:
+**Prince**
 Well, yes, there is a problem, actually. The problem is that you wrote it, Mr. Hopelessly-Drivelly-Can't-Write-For-Toffee-Crappy-Butler-Weed!
 
 [THE ACTORS LAUGH AGAIN. THERE IS A LONG PAUSE, THEN BLACKADDER DROPS HIS TRAY, OBVIOUSLY INSULTED.]
@@ -809,13 +809,13 @@ Whoops!
 
 > Blackadder enters. Baldrick is scrubbing the steps.
 
-**Baldrick**:
+**Baldrick**
 Shall I get their supper, Sir?
 
-**Blackadder**:
+**Blackadder**
 Yes, preferably something that has first passed through the digestive system of the cat. And you'll have to take it up yourself.
 
-**Baldrick**:
+**Baldrick**
 Why?
 
 **Blackadder**
@@ -830,38 +830,38 @@ Right! We're on our way!
 
 > Prince George and the actors are at supper.
 
-**Mossop**:
+**Mossop**
 Oh, ah, Sir, about costume. Any thoughts?
 
-**Prince**:
+**Prince**
 Well, enormous trousers, certainly. Uhm. And I thought perhaps an admiral's uniform, because we know what all the nice girls love, don't we?
 
 [THEY ALL LAUGH.]
 
-**Prince**:
+**Prince**
 I'll tell you what, why don't I go and try them on for you?
 
-**Mossop**:
+**Mossop**
 Oh, what a super idea.
 
-**Prince**:
+**Prince**
 Help yourselves to wine. You'll need a stiff drink when you see the size of these damn trousers!
 
 [THE ACTORS LAUGH AGAIN. THE PRINCE LEAVES; THE LAUGHTER DIES ABRUPTLY.]
 
-**Keanrick**:
+**Keanrick**
 Oh, my dear, what a ghastly evening!
 
-**Mossop**:
+**Mossop**
 You're so right, love.
 
-**Keanrick**:
+**Keanrick**
 Look, while he's gone, why don't we have a quick read-through of "The Murder of Prince Romero and His Enormously Bosomed Wife"?
 
-**Mossop**:
+**Mossop**
 Act one, Scene one?
 
-**Keanrick**:
+**Keanrick**
 Hmmm.
 
 **Mossop**
@@ -871,33 +871,33 @@ Hmmm.
 
 > Blackadder is all packed and ready to go, with hat and cape on.
 
-**Blackadder**:
+**Blackadder**
 Baldrick, I would like to say how much I will miss your honest and friendly companionship.
 
-**Baldrick**:
+**Baldrick**
 Aaahh, thank you Mr. B.
 
-**Blackadder**:
+**Blackadder**
 But as we both know, it'll be an utter lie. I will therefore confine myself to saying simply, "Sod off and if I ever meet you again, it'll be twenty billion years too soon."
 
 > And he leaves forever...
 
 [BLACKADDER WALKS OUT OF THE ROOM...]
 
-**Baldrick**:
+**Baldrick**
 Goodbye, you lazy big-nosed, rubber-faced bastard.
 
 > Or not. Blackadder reappears in the doorway.
 
 [...BUT NOT OUT OF EARSHOT; HE COMES BACK IN. BALDRICK LOOKS WORRIED.]
 
-**Blackadder**:
+**Blackadder**
 I fear, Baldrick, that you will soon be eating those badly chosen words. I wouldn't bet you a single groat that you can survive five minutes here without me.
 
-**Baldrick**:
+**Baldrick**
 Oh come on, Mr. B., it's not as though we're going to get murdered or anything the minute you leave, is it?
 
-**Blackadder**:
+**Blackadder**
 Hope springs eternal, Baldrick.
 
 > And he leaves again. The bell rings.
@@ -913,18 +913,18 @@ Coming!
 
 [THE ACTORS ARE STILL REHEARSING THEIR PLAY. BALDRICK OPENS THE DOOR AND LISTENS.]
 
-**Keanrick**:
+**Keanrick**
 Oooooaaahhh. Let's kill the Prince. Who will strike first?
 
-**Mossop**:
+**Mossop**
 Let me, and let this dagger's point prick out his soft eyeball and sup with glee upon its exquisite jelly.
 
 > Baldrick is terrified at what he has just heard.
 
-**Keanrick**:
+**Keanrick**
 Have you the stomach?
 
-**Mossop**:
+**Mossop**
 I have not killed him yet, Sir,  
 But when I do,  
 I shall have the stomach  
@@ -932,10 +932,10 @@ And the liver, too,
 And the floppily-doppolies
 In their horrid glue.
 
-**Keanrick**:
+**Keanrick**
 What if a servant shall hear us in our plotting?
 
-**Mossop**:
+**Mossop**
 Ah ha! Then shall we have servant sausages for tea,  
 And servant rissoles shall our supper be!
 
@@ -945,53 +945,53 @@ And servant rissoles shall our supper be!
 
 > Prince George is trying on his big trousers. Baldrick charges in, terrified and yelling.
 
-**Baldrick**:
+**Baldrick**
 Murder! Murder! The Revolution's started!!
 
-**Prince**:
+**Prince**
 What?!
 
 > He draws his sword and gets Baldrick by the throat.
 
-**Baldrick**:
+**Baldrick**
 A plot, a plot to kill you!
 
-**Prince**:
+**Prince**
 Ah, so you've come clean at last, have you, you bloody little poor person!
 
-**Baldrick**:
+**Baldrick**
 No, not me— the actors downstairs— they're anarchists!
 
-**Prince**:
+**Prince**
 Anarchists!?
 
-**Baldrick**:
+**Baldrick**
 Yeah, I heard them plotting. They're going to poke out your liver, turn me into rissole, and suck on your exquisite floppily-doppolies!
 
-**Prince**:
+**Prince**
 Oh, what are we going to do?
 
-**Baldrick**:
+**Baldrick**
 Well, Mr. Blackadder says, "when the going gets tough, the tough hide under the table".
 
-**Prince**:
+**Prince**
 Blackadder, of course! Where is he?
 
-**Baldrick**:
+**Baldrick**
 Oh, he's in Sardinia.
 
-**Prince**:
+**Prince**
 What? Why?
 
-**Baldrick**:
+**Baldrick**
 You were rude to him, so he left.
 
-**Prince**:
+**Prince**
 Oh no! What a mad, blundering, incredibly handsome young nincompoop I've been! What are we to do? If we go downstairs, they'll chop us up and eat us alive! We're doomed, doomed! Doomed!
 
 [BALDRICK WHINES. SUSPENSE MUSIC STRIKES UP...]
 
-**Baldrick**:
+**Baldrick**
 SHhh! Shhh! Oh...
 
 > They hear footsteps in the distance, getting closer. They both cower. Blackadder enters.
@@ -1000,97 +1000,97 @@ SHhh! Shhh! Oh...
 George clutch each other. There is a creak, just before... Blackadder
 enters.)
 
-**Blackadder**:
+**Blackadder**
 [HE CONSUTS HIS WATCH] Good evening, your Highness.
 
-**Prince**:
+**Prince**
 Oh, Blackadder!
 
-**Blackadder**:
+**Blackadder**
 Four minutes  twenty-two seconds. Baldrick, you owe me a groat.
 
-**Prince**:
+**Prince**
 Thank God you're here! We desperately need you!
 
-**Blackadder**:
+**Blackadder**
 Who? Me, Sir? Mr. Thicky-Black-Thicky-Adder-Thicky?
 
-**Prince**:
+**Prince**
 Oh! Tish! Nonsense!
 
-**Blackadder**:
+**Blackadder**
 Mr. Hopelessly-Drivelly-Can't-Write-For-Toffee-Crappy-Butler-Weed?
 
-**Prince**:
+**Prince**
 Yes, I'm...
 
-**Blackadder**:
+**Blackadder**
 Mr. Brilliantly-Undervalued-Butler who hasn't had a raise in a fortnight?
 
-**Prince**:
+**Prince**
 Take an extra thousand...
 
 > Blackadder inspects his nails casually.
 
  ...Guineas?... Per month?
 
-**Blackadder**:
+**Blackadder**
 All right. What's your problem?
 
-**Prince**:
+**Prince**
 Well, the actors have turned out to be vicious anarchists!
 
 > Blackadder is a touch skeptical.
 
 They intend to kill us all!
 
-**Blackadder**:
+**Blackadder**
 What, are they going to do— *bore* us to death?
 
-**Prince**:
+**Prince**
 No, no, no! Stab us! Baldrick overheard them.
 
-**Baldrick**:
+**Baldrick**
 I did.
 
-**Blackadder**:
+**Blackadder**
 Are you sure they meant it, Sir?
 
-**Prince**:
+**Prince**
 Quite sure. Baldrick, how far apart were their legs?
 
-**Baldrick**:
+**Baldrick**
 Oh, this far.
 [SPREADS HIS LEGS]
 
 **Prince**
 And their nipples?
 
-**Baldrick**:
+**Baldrick**
 That far.
 [INDICATES ON HIS CHEST]
 
-**Blackadder**:
+**Blackadder**
 Alright, Sir, I'll see what I can do.
 
 ## SCENE 15: CORRIDOR AND DINING ROOM
 
 > Blackadder reaches the door to the dining room and listens.
 
-**Mossop**:
+**Mossop**
 To torture him, I lust  
 Let's singe his hair,
 And up his nostrils
 Hot bananas thrust.
 
-**Blackadder**:
+**Blackadder**
 Rehearsal's going well, gentlemen?
 
-**Mossop**:
+**Mossop**
 Begone!
 A mere butler with the intellectual capacity of a squashed apricot can be of no use to us.
 
-**Keanrick**:
+**Keanrick**
 Yes indeed. Yes, Sir. Your participation is as irritating as a potted cactus in a monkey's pajamas.
 
 **Blackadder**
@@ -1100,52 +1100,52 @@ Well, in that case, I won't interrupt you any longer. Sorry to disturb, Gentleme
 
 > Prince George and Baldrick are hiding under the table. Blackadder enters.
 
-**Prince**:
+**Prince**
 Oh, Blackadder! Thank God you're safe! Well, what happened?
 
-**Blackadder**:
+**Blackadder**
 Sir, there was no need to panic. It was all perfectly straightforward.
 
-**Prince**:
+**Prince**
 Well?
 
-**Blackadder**:
+**Blackadder**
 They're traitors, Sir. They must be arrested, brutally tortured and executed forthwith.
 
 [THE PRINCE AND BALDRICK CHEER IN UNISON; PRINCE BANGS HIS HEAD ON THE TABLE]
 
-**Prince**:
+**Prince**
 Bravo!
 
-**Baldrick**:
+**Baldrick**
 Hooray!
 
 SCENE 17: THE DINING ROOM
 > Two soldiers have Mossop and Keanrick bound. Blackadder, Baldrick, and Prince George look on.
 
-**Mossop**:
+**Mossop**
 But, your Highness, there's been a terrible mistake.
 
-**Blackadder**:
+**Blackadder**
 That's what they were *bound* to say, Sir.
 
-**Keanrick**:
+**Keanrick**
 It was a play, Sir. A play! Look, all the words you heard written down on that paper.
 
-**Blackadder**:
+**Blackadder**
 Textbook, stuff again, you see. The criminals' vanity always makes them make one tiny, but fatal, mistake. Theirs was to have their entire conspiracy printed and published in plain manuscript.
 [TO GUARDS]
 Take them away!
 
 > The actors are led out, bound— and bound for certain death.
 
-**Mossop and Keanrick**:
+**Mossop and Keanrick**
 Mercy! We beg for mercy... please, Sir.
 
-**Blackadder**:
+**Blackadder**
 I have got only one thing to say to you... *Macbeth*!
 
-**Keanrick and Mossop**:
+**Keanrick and Mossop**
 Aahhhhh!
 [SLAPPING EACH OTHERS HANDS, PAT-A-CAKE FASHION]
 Hot potato, orchestra stalls, Puck will make amends.
@@ -1154,10 +1154,10 @@ Aaahh!
 
 [THE ACTORS ARE DRAGGED AWAY.]
 
-**Prince**:
+**Prince**
 Well done, Bladder! How can I ever thank you?
 
-**Blackadder**:
+**Blackadder**
 Well, you can start by not calling me "Bladder", Sir.
 
 > He shoult out into the hall.
@@ -1166,37 +1166,37 @@ Well, you can start by not calling me "Bladder", Sir.
 
 [DISTANT SOUNDS OF THE ACTORS' SUPERSTITIOUS RITUAL DRIFT IN FROM OUTSIDE...]
 
-**Prince**:
+**Prince**
 Of course, Bladder. No sooner said than done. No hard feelings?
 
-**Blackadder**:
+**Blackadder**
 No sir. It's good to be back in the saddle— did I say "saddle"? I mean "harness".
 
-**Prince**:
+**Prince**
 Bravo! So we're the best of friends as ever we were.
 
-**Blackadder**:
+**Blackadder**
 Absolutely, Sir.
 
-**Prince**:
+**Prince**
 Hurrah!
 
-**Blackadder**:
+**Blackadder**
 In fact now with the evil Mossop and Keanrick have got their comeuppance, the Drury Lane Theatre is free. I thought we might celebrate by staging a little play that I've written.
 
-**Prince**:
+**Prince**
 Oh, what an excellent idea! And with my new found acting skills, um, might there be a part in it for me, do you think?
 
-**Blackadder**:
+**Blackadder**
 I was hoping you might play the title role, Sir.
 
-**Prince**:
+**Prince**
 What a roaringly good idea! What's the play called?
 
-**Blackadder**:
+**Blackadder**
 "Thick Jack Clot Sits in the Stocks and Gets Pelted with Rancid Tomatoes".
 
-**Prince**:
+**Prince**
 Excellent!
 
 [END CREDITS BEGIN]
