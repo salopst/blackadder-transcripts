@@ -16,7 +16,8 @@ Summary:   Blackadder's militant cousin McAdder arrives in London as the Prince 
 B:  Baldrick
 E:  Edmund Blackadder
 PR: Prince Regent George
-MM: Mrs. Miggins
+**Miggins**:
+Mrs. Miggins
 W:  The Duke of Wellington
 MA: McAdder
 S:  King's Servant
@@ -35,8 +36,14 @@ Leave me alone, Baldrick. If I'd wanted to talk to a vegetable I'd have bought o
 **Baldrick**:
 Well, don't you want this message?
 
+> He holds up a piece of paper.
+
 **Blackadder**:
-No thank you... God, I'm wasted here. It's no life for a man of noble blood being servant to a master with the intellect of a jugged walrus and all the social graces of a potty.
+No, thank you. God, I'm wasted here.
+
+> He flops into his chair. Life is just not worth the living.
+
+It's no life for a man of noble blood being servant to a master with the intellect of a jugged walrus and all the social graces of a potty.
 
 **Baldrick**:
 I'm wasted too. I've been thinking of bettering myself.
@@ -78,24 +85,27 @@ Well I may do. It depends what it is.
 So you do want it?
 
 **Blackadder**:
-Well I don't know, do I? It depends what it is.
+Well I don't know, do I? It depends on what it is.
 
 **Baldrick**:
+[GETTING PANNICKY]
 Well, I can't tell you unless you want to know, and you said you didn't want to know, and now I'm so confused I don't know where I live or what my name is.
 
 **Blackadder**:
 Your name is of no importance and you live in the pipe in the upstairs water-closet.
-[LOOKS AT NOTE]
+
+> He gets up and snatches the note from the kitchen table.
+
  Oh God! Was the man who gave you this, by any chance, a red-headed lunatic with a kilt and a claymore?
 
 **Baldrick**:
-Yeah, and the funny thing was, he looked exactly like you.
+Yeah, and the funny thing is, he looked exactly like you.
 
 **Blackadder**:
-My mad cousin McAdder. The most dangerous man ever to wear a skirt in Europe.
+My mad cousin, McAdder. The most dangerous man ever to wear a skirt in Europe.
 
 **Baldrick**:
-Yeah, he come in here playing the bag-pipes, then he made a haggis, sang Auld Lang Sayne and punched me in the face.
+Yeah, he come in here playing the bag-pipes, then he made a haggis, sang "Auld Lang Syne" and punched me in the face.
 
 **Blackadder**:
 Why?
@@ -124,17 +134,21 @@ And I love chops and sauce but I don't seek their advice. I hate it when McAdder
  He's the spitting image of you.
 
 **Blackadder**:
+[RATTLED]
 No he's not. We're about as similar as two completely... dissimilar things in a pod. What's the old tartan throw-back banging on about this time?
-[READS]
- "Have come South for the rebellion." Oh God! Surprise, surprise... "Staying with Miggins. The time has come. Best sword and Scotland. Insurrection... Blood... Large bowl of porridge... Rightful claim to throne..." He's mad. He's mad. He's madder than Mad Jack McMad the winner of last year's Mr Madman competition.
+
+[READS, SKIMMING THE LETTER]
+
+ "Have come South for the rebellion." Oh God! Surprise, surprise... "Staying with Miggins. The time has come. Best sword and Scotland. Insurrection... Blood... Large bowl of porridge... Rightful claim to throne..." He's mad! He's mad. He's madder than Mad Jack McMad the winner of last year's Mr Madman competition.
 
 [THE PRINCE'S BELL RINGS.]
 
 **Blackadder**:
 Ah! The walrus awakes.
 
-The Prince's Bedroom
---------------------
+## SCENE 2: PRINCE GEORGE'S CHAMBERS
+
+> Blackadder enters carrying the breakfast tray, which he sets down on the table in the living room.
 
 **Prince**:
 Ah Blackadder. Notice anything unusual?
@@ -146,49 +160,56 @@ Yes sir, it's 11:30 in the morning and you're moving about. Is the bed on fire?
 Well, I wouldn't know, I've been out *all night*. Guess what I've been doing? Wraaarrhhhh...
 
 **Blackadder**:
-Beagling, sir?
+Beagling, Sir?
 
 **Prince**:
 Better even than that. Sink me Blackadder if I, if I haven't just had the most wonderful evening of my life.
 
+> Blackadder could not be less enthusiastic.
+
 **Blackadder**:
 Tell me all sir.
+
+>He takes off the prince's cloak.
 
 **Prince**:
 Well as you know when I set out I looked divine. At the party as I passed all eyes turned.
 
 **Blackadder**:
+[Flatteringly]
 And I daresay quite a few stomachs.
 
 **Prince**:
-Well that's right. And then these two ravishing beauties came up to me and whispered in my ear.. that they loved me.
+Well that's right. And then these two ravishing beauties came up to me and whispered in my ear... that they loved me.
+
 [LICKS HIS LIPS]
+> He leans provocatively against the door, and then wanders into the bedroom.
 
 **Blackadder**:
 And what happened after you woke up?
 
+> The prince throws himself luxuriously onto the bed.
+
 **Prince**:
-Oh,
-[FALLS ONTO BED]
- this was no dream Blackadder. Five minutes later I was in a coach flying through the London night bound for the ladies' home.
+Oh, this was no dream Blackadder. Five minutes later I was in a coach flying through the London night bound for the ladies' home.
 
 **Blackadder**:
 And which home is this? A home for the elderly or a home for the mentally disadvantaged?
 
 **Prince**:
-Oh no no no no no. This was Apseley House. Do you know it?
+Oh no no no no no. This was Apsley House. Do you know it?
 
 **Blackadder**:
-Yes sir. It is the seat of the Duke of Wellington. Those ladies I fancy would be his nieces.
+Yes, Sir. It is the seat of the Duke of Wellington. Those ladies, I fancy, would be his nieces.
 
 **Prince**:
-Ooh, so you fancy them too? Well, I don't blame you. Bravo. I spent a night of ecstasy with a pair of Wellingtons and I loved it.
+Ooh, so you fancy them too? Well, I don't blame you. Bravo! I spent a night of ecstasy with a pair of Wellingtons and I loved it.
 
 **Blackadder**:
 Sir, it may interest you to know that the Iron Duke has always let it be known that he will kill in cold blood anyone who takes sexual advantage of any of his relatives.
 
 **Prince**:
-Yes, but Big-nose Wellington is in Spain fighting the French, he'll never know.
+Well, yes, but Big-nose Wellington is in Spain fighting the French, he'll never know.
 
 **Blackadder**:
 On the contrary sir. Wellington triumphed six months ago.
@@ -197,90 +218,97 @@ On the contrary sir. Wellington triumphed six months ago.
 I'm dead.
 
 **Blackadder**:
-It would seem so sir.
+It would seem so, Sir.
 
 **Prince**:
 I haven't got a prayer, have I Blackadder?
 
 **Blackadder**:
-Against Throat-slasher Wellington? The finest blade His Majesty commands? Not really no.
+Against throat-slasher Wellington? The finest blade His Majesty commands? Not really no.
+
+> He gets up— his life now in danger.
 
 **Prince**:
 Then I shall flee. How's your French Blackadder?
 
 **Blackadder**:
-Parfait monsieur. But I fear France will be not far enough.
+*Parfait, monsieur*. But I fear France would not be far enough.
 
 **Prince**:
-Well how's your Mongolian?
+Well, how's your Mongolian?
 
 **Blackadder**:
-Mmm, chang hatang motzo motzo. But I fear Wellington is a close personal friend of the chief Mongol. They were at Eton together.
+Mmm, *chang hatang motzo moto*. But I fear Wellington is a close personal friend of the chief Mongol. They were at Eton together.
 
 **Prince**:
-I'm doomed. Doomed as the dodo.
+I'm doomed. Doomed as a dodo.
 
-[THERE IS A KNOCK ON THE DOOR.]
+> There is a knock on the door
 
 **Prince**:
 Oh my God, he's here, Wellington's here already!
 
-[BALDRICK ENTERS WITH A LETTER.]
+> Baldrick enters with a note. Prince George throws himself at Baldrick's feet.
 
 **Prince**:
-Oh, Your Grace, forgive me. I didn't know what I was doing. I was a mad, mad, sexually over-active fool.
+Oh, your Grace, your Grace, forgive me. Forgive me. I didn't know what I was doing. I was a mad, mad, sexually over-active fool.
 
 **Blackadder**:
 Sir, it's Baldrick. You're perfectly safe.
+
+> Blackadder has taken Baldrick's message
 
 **Prince**:
 Well, hurrah!
 
 **Blackadder**:
-
-[READS LETTER]
  Ah, until 6 o'clock tonight.
 
 **Prince**:
+[SUBDUED]
 Hurrooh.
 
 **Blackadder**:
-"From the Supreme Commander, Allied Forces Europe. Sir, Prince or pauper, when a man soils a Wellington he puts his foot in it. P.S: This is not a joke. I do not find my name remotely funny, and people who do end up dead. Close bracket. I challenge you to a duel tonight at 18 hundred hours in which you will die. Yours with sincere apologies for your impending violent slaughter, Arthur Wellesey, Duke of Wellington."
+[READS LETTER]
+"From the Supreme Commander, Allied Forces Europe. Sir, Prince or pauper, when a man soils a Wellington he puts his foot in it. Open paranthesis This is not a joke. I do not find my name remotely funny, and people who do end up dead. Close bracket. I challenge you to a duel tonight at eighteen hundred hours in which you will die. Yours with sincere apologies for your impending violent slaughter, Arthur Wellesley, Duke of Wellington."
 
 **Baldrick**:
-Sounds a nice polite sort of bloke.
+Sounds a nice, polite sort of bloke.
+
+> Prince George starts to cry.
 
 **Prince**:
-
 [CRIES]
  Ahh ah ahhh haaa haaawww.
 
 **Blackadder**:
-Oh, don't worry sir, please. Just consider that life is a valley of woe filled with pain, misery, hunger and despair.
+Oh, don't worry, Sir, please. Just consider that life is a valley of woe filled with pain, misery, hunger and despair.
 
 **Prince**:
 Well not for me it bloody isn't! As far as I'm concerned life is a big palace full of food, drink, and comfy sofas.
 
-**Baldrick**:
-May I speak, sir?
-
-**Blackadder**:
-Certainly not Baldrick! The Prince is about to die. The last thing he wants to do in his final moments is exchange pleasantries with a certified plum-duff.
-
-**Prince**:
-Easy Blackadder, let's hear him out.
-
-**Blackadder**:
-Very well Baldrick. We shall hear you out, then throw you out.
+> Baldrick has been lurking by the door. He has an idea.
 
 **Baldrick**:
-Well, Your Majesty, I have a cunning plan which could get you out of this problem.
+May I speak, Sir?
 
 **Blackadder**:
-Don't listen to him sir. It's a cruel proletarian trick to raise your hopes. I shall have him shot the moment he's finished clearing away your breakfast.
+Certainly not, Baldrick! The Prince is about to die. The last thing he wants to do in his final moments is exchange pleasantries with a certified plum-duff.
 
 **Prince**:
-No wait Blackadder. Perhaps this disgusting degraded creature is some sort of blessing in disguise.
+Easy, Blackadder, let's hear him out.
+
+**Blackadder**:
+Very well, Baldrick. We shall hear you out, then throw you out.
+
+**Baldrick**:
+Well, your Majesty. I have a cunning plan which could get you out of this problem.
+
+**Blackadder**:
+Don't listen to him, Sir. It's a cruel proletarian trick to raise your hopes. I shall have him shot the moment he's finished clearing away your breakfast.
+
+**Prince**:
+No wait, Blackadder. Perhaps this disgusting degraded creature is some sort of blessing in disguise.
 
 **Blackadder**:
 Well if he is, it's a very good disguise.
@@ -289,7 +317,6 @@ Well if he is, it's a very good disguise.
 After all, did not our Lord send a lowly earthworm to comfort Moses in his torment?
 
 **Blackadder**:
-
 [FIRMLY]
  No.
 
@@ -297,7 +324,7 @@ After all, did not our Lord send a lowly earthworm to comfort Moses in his torme
 Well, it's the sort of thing he might have done. Well, come on Mr. Spotty, speak.
 
 **Baldrick**:
-Well, Your Majesty, I just thought - this Welliton bloke's been in Europe for years. You don't know what he looks like. He don't know what you looks like. So why don't you get someone else to fight the duel instead of you?
+Well, your Majesty, I just thought— this Welliton bloke's been in Europe for years. You don't know what he looks like. He don't know what you looks like. So why don't you get someone else to fight the duel instead of you?
 
 **Prince**:
 But I'm the Prince Regent! My portrait hangs on every wall!
@@ -306,110 +333,128 @@ But I'm the Prince Regent! My portrait hangs on every wall!
 Answer that, Baldrick.
 
 **Baldrick**:
-Well my cousin Bert Baldrick, Mr Gainsborough's butler's dogsbody, says that he's heard that all portraits look the same these days, 'cause they're painted to a romantic ideal rather than as a true depiction of the idiosycratic facial qualities of the person in question.
+Well, my cousin Bert Baldrick, Mr Gainsborough's butler's dogsbody, says that he's heard that all portraits look the same these days, 'cause they're painted to a romantic ideal rather than as a true depiction of the idiosycratic facial qualities of the person in question.
 
 **Blackadder**:
-
 [IMPRESSED]
- Your cousin Bert obviously has a larger vocabulary than you do, Baldrick.
+Your cousin, Bert, obviously has a larger vocabulary than you do, Baldrick.
 
 **Prince**:
-No, now, he's right damn him. Anybody could fight the duel and Wellers would never know.
+No, now, he's right, damn him. Anybody could fight the duel and Wellers would never know.
 
 **Blackadder**:
-All the same sir, Baldrick's plan does seem to hinge on finding someone willing to commit suicide on your behalf.
+All the same, Sir, Baldrick's plan does seem to hinge on finding someone willing to commit suicide on your behalf.
 
 **Prince**:
-Oh yes yes yes, but he would be fabulously rewarded. Money, titles, castles..
+Oh, yes, yes, yes, but he would be fabulously rewarded. Money, titles, castles...
 
 **Blackadder**:
 A coffin, erm...
 
 **Baldrick**:
-That's right, I thought maybe Mr. Blackadder himself would fancy the job.
+That's right. I thought maybe Mr. Blackadder himself would fancy the job.
 
 **Prince**:
 What a splendid idea!
 
 **Blackadder**:
-Excuse me Your Highness. Trouble with the staff.
+Excuse me, your Highness. Trouble with the staff.
 
-(Baldrick and Blackadder leave the room. Blackadder grabs Baldrick by the
-lapels.)
+[BALDRICK AND BLACKADDER LEAVE THE ROOM. BLACKADDER GRABS BALDRICK BY THE
+LAPELS.]
+
+## SCENE 3: THE VESTIBULE
+
+> Blackadder enters with Baldrick held firmly by the scruff of the neck.
 
 **Blackadder**:
 Baldrick, does it have to be this way? Our valued friendship ending with me cutting you into long strips and telling the Prince that you walked over a very sharp cattlegrid in an extremely heavy hat?
 
 **Baldrick**:
-Mr. Blackadder, you was only just saying in the kitchen how you wanted to rise again - now here the Prince is offering you the lot.
+Mr. Blackadder, you was only just saying in the kitchen how you wanted to rise again— now here the Prince is offering you the lot.
 
 **Blackadder**:
-But, tiny tiny brain, the Iron Duke will kill me. To even think about taking him on you'd have to be some kind of homicidal maniac who was fantastically good at fighting, like McAdder, like McAdder...
+But, tiny, tiny brain, the Iron Duke will kill me. To even think about taking him on you'd have to be some kind of homicidal maniac who was fantastically good at fighting, like McAdder, like McAdder...
+
+> And into his head pops a cunning plan.
+
 [EXCITED]
- Like McAdder could fight the duel for me!
+Like McAdder could fight the duel for me!
 
 [BLACKADDER RE-ENTERS THE PRINCE'S BEDROOM.]
 
-**Blackadder**:
+## SCENE 4: PRINCE GEORGE'S CHAMBERS
 
+**Blackadder**:
 [CALMLY]
- My apologies sir. I was just having a word with my insurance people. Obviously I would be delighted to die on your behalf.
+My apologies, Sir. I was just having a word with my insurance people. And obviously I would be delighted to die on your behalf.
 
 **Prince**:
-God's toenails Blackadder, I'm most damnably grateful. You won't regret this you know.
+God's toenails, Blackadder, I'm most damnably grateful. You won't regret this you know.
 
 **Blackadder**:
-Well that's excellent. There's just one point though sir, re: the suicide policy. There's an unusual clause which states that the policy holder must wear a big red wig and affect a Scottish accent in the combat zone.
+Well that's excellent. There's just one point though, Sir, re: the suicide policy. There's an unusual clause which states that the policy holder must wear a big red wig and affect a Scottish accent in the combat zone.
 
 **Prince**:
 Small print eh? Huh.
 
-Mrs Miggins' Coffee Shop
-------------------------
+## SCENE 5: MRS MIGGINS'S COFFEE SHOPPE
 
-(Disarray. Flecks of porridge everywhere. Mrs. Miggins is sitting on a
-table leaning back on the counter.)
+> It is in chaos— full or tartans and swords, and Mrs Miggins is lying disheveled against the bar as Blackadder enters.
 
 **Blackadder**:
 Ah, Mrs. Miggins. Am I to gather from your look of pie-eyed exhaustion and the globules of porridge hanging off the walls that my cousin McAdder has presented his credentials?
 
-MM: Oh yes indeed sir. You've just missed him.
+**Miggins**:
+Oh yes indeed, Sir. You've just missed him.
 
 **Blackadder**:
 I trust he has been practising with his claymore.
 
-MM: Oooooh, I should say so! I'm as weary as a dog with no legs that's just climbed Ben Nevis.
+**Miggins**:
+Oooooh, I should say so! I'm as weary as a dog with no legs that's just climbed Ben Nevis.
 
 **Blackadder**:
 A claymore is a sword, Mrs. Miggins.
 
-MM: See this intricate wood carving of the infant Samuel at prayer? He whittled that with the tip of his mighty weapon with his eyes closed.
+> Mrs Miggins points to a wood carving which is just behind her up on the bar.
+
+**Miggins**:
+See this intricate wood carving of the infant Samuel at prayer? He whittled that with the tip of his mighty weapon with his eyes closed.
 
 **Blackadder**:
+[UNIMPRESSED]
 Yes, exquisite.
 
-MM: He bid me bite on a plank, there was a whirlwind of steel, and within a minute three men lay dead and I had a lovely new set of gnashers.
+**Miggins**:
+He bid me bite on a plank, there was a whirlwind of steel, and within a minute three men lay dead and I had a lovely new set of gnashers.
+
 [GRINS WOODENLY]
 
 **Blackadder**:
-Really. Just tell him to meet me here at 5 o'clock, will you? To discuss an extremely cunning plan. If all goes well by tomorrow the clan of McAdder will be marching back the high road back to glory.
+Really. Just tell him to meet me here at 5 o'clock, will you? To discuss an extremely cunning plan. If all goes well by tomorrow the clan of McAdder will be marching the high road back to glory.
 
-MM: Ooh lovely. I'll do you a nice packed lunch.
+**Miggins**:
+Ooh, lovely. I'll do you a nice packed lunch.
 
-The Prince's Quarters
----------------------
+## SCENE 6: PRINCE GEORGE'S CHAMBERS
 
-(Blackadder enters, looks for the Prince in the lounge and walks through
-into the bedroom.)
+> Blackadder enters, looks for the Prince in the sitting room and walks through
+into the bedroom.
 
 **Blackadder**:
-Good news, Your Majesty. This evening I will carve the Duke into an attractive piece of furniture with some excellent dental work. Your Highness? Your Highness!
+Good news, your Majesty. This evening I will carve the Duke into an attractive piece of furniture with some excellent dental work.
 
-(The bedroom door swings closed revealing the Prince hiding behind it,
-his fingers in his ears.)
+> He then realizes Prince George isn't about.
+
+Your Highness?
+
+> He suddenly notices Prince George behind the bedroom door with his fingers in his ears.
+
+Your Highness!
 
 **Prince**:
-Ooohh! Oh, thank God it's you Blackadder. I've had just word from Wellington, he's on his way here now.
+Ooohh! Oh, thank God it's you, Blackadder. I've just had word from Wellington. He's on his way here now.
 
 **Blackadder**:
 Ah, that's awkward. The Duke must believe from the very start that I am you.
@@ -418,22 +463,26 @@ Ah, that's awkward. The Duke must believe from the very start that I am you.
 Hmm, well, hmm, any ideas?
 
 **Blackadder**:
-There's no alternative, we must swap clothes.
+There's no alternative, Sir— we must swap clothes.
 [STARTS TO TAKE OFF HIS JACKET]
 
 **Prince**:
-Oh fantastic, yes, dressing up. I love it. It's just like that story, ah, "The Prince And The Porpoise".
+Oh, fantastic, yes— dressing up. I love it. It's just like that story, ah, "The Prince and the Porpoise".
 
 **Blackadder**:
-"..and the Pauper" sir.
+"...and the Pauper", Sir.
 
 **Prince**:
-Oh yes! Yes yes yes, "The Prince and the Porpoise and the Pauper".
+Oh yes! Yes yes yes, "The Prince and the Porpoise and the Pauper". Jolly good stuff.
 
 [THEY EXCHANGE CLOTHES AND WIGS.]
 
+## SCENE 7: PRINCE GEORGE'S CHAMBERS
+
+> Blackadder is now wearing the prince's coat.
+
 **Prince**:
-Excellent, excellent. Why, my own father wouldn't recognise me.
+Excellent, excellent. Why, my own father wouldn't recognize me.
 
 **Blackadder**:
 Your own father never can. He's mad.
@@ -444,39 +493,42 @@ Oh yes, yes.
 [THEY WALK THROUGH INTO THE LOUNGE.]
 
 **Blackadder**:
-Unfortunately, sir, you do realise that I shall have to treat you like a servant?
+Unfortunately, Sir, you do realize that I shall have to treat you like a servant?
 
 **Prince**:
 Oh, I think I can cope with that, thank you, Blackadder.
 
 **Blackadder**:
-And you will have to get used to calling me "Your Highness", Your Highness.
+And you will have to get used to calling me "your Highness", your Highness.
 
 **Prince**:
-"Your Highness, Your Highness."
+"Your Highness, your Highness."
 
 **Blackadder**:
-No, just "Your Highness", Your Highness.
+No, just "your Highness", your Highness.
 
 **Prince**:
-That's what I said, "Your Highness, Your Highness", Your Highness, Your Highness.
+That's what I said, "your Highness, your Highness", your Highness, your Highness.
 
 **Blackadder**:
-Yes, let's just leave that for now, shall we? Complicated stuff obviously.
+Yes, let's just leave that for now, shall we? Complicated stuf,f obviously.
 
-[BALDRICK ENTERS.]
+> Baldrick rushes in.
 
 **Baldrick**:
-Big Nose is here... But what?.. Who?.. Where?.. How?..
+Big Nose is here...
+
+> He is totally flummoxed by the cunning switch of identities.
+
+But what?.. Who?.. Where?.. How?
 
 **Blackadder**:
-Don't even try to work it out Baldrick. Two people you know well have exchanged coats and now you don't know which is which.
+Don't even try to work it out, Baldrick. Two people you know well have exchanged coats and now you don't know which is which.
 
 **Prince**:
 I must say I'm pretty confused myself! Which one of us is Wellington?
 
 **Blackadder**:
-
 [EXASPERATED]
  Wellington is the man at the door.
 
@@ -484,10 +536,10 @@ I must say I'm pretty confused myself! Which one of us is Wellington?
 Oh. And the porpoise?
 
 **Blackadder**:
-Hasn't arrived yet sir. We'll just have to fill in as best we can without it. Sir, if you would let the Duke in.
+Hasn't arrived yet, Sir. We'll just have to fill in as best we can without it. Sir, if you would let the Duke in.
 
 **Prince**:
-Certainly, Your Highness, Your Highness.
+Certainly, your Highness, your Highness.
 [LEAVES]
 
 **Blackadder**:
@@ -500,29 +552,36 @@ Yes, Your Highness, Your Highness.
 **Blackadder**:
 Oh God! If only they had a brain cell between them.
 
-[THE PRINCE USHERS IN WELLINGTON.]
+> Enter the Duke of Wellington, a tall, red-faced, arrogant-looking soldier. Prince George announces him.
 
 **Prince**:
 The Duke of Wellington!
 
 **Wellington**:
-Have I the honour of addressing the Prince Regent, sir?
+[BOWING TO BLACKADDER]
+Have I the honour of addressing the Prince Regent, Sir?
 
 **Blackadder**:
 You do.
 
 **Wellington**:
-Hmm, congratulations, Highness, your bearing is far nobler than I'd been informed...
+Hmm. Congratulations, Highness, your bearing is far nobler than I'd been informed...
+
 [TO THE PRINCE]
- Take my hat at once, sir, unless you want to feel my boot in your throat! And be quicker about it than you were with the door.
+
+Take my hat at once, Sir, unless you want to feel my boot in your throat! And be quicker about it than you were with the door.
 
 **Prince**:
-Yes, my lord.
+Yes, my ord.
 
 **Wellington**:
- I'm a Duke not a Lord!
+ I'm a Duke, not a Lord!
+
 [CLOUTS THE PRINCE]
- Where were you trained, the Dago dancing class? Shall I have my people thrash him for you, Highness?
+
+ Where were you trained? A Dago dancing class? Shall I have my people thrash him for you, Highness?
+
+> Blackadder pauses. Prince George is getting very worried.
 
 [THE PRINCE SIGNALS "NO" FROM BEHIND WELLINGTON.]
 
@@ -530,20 +589,27 @@ Yes, my lord.
 Errm.. No, he's very new. At the moment I'm sparing the rod.
 
 **Wellington**:
- Ah! Fatal error. Give them an inch and before you know it they've got a foot, much more than that and you don't have a leg to stand on. Get out!
-[CLOUTS THE PRINCE]
-. Now sir, to business. I am informed that your royal father grows ever more eccentric and at present believes himself to be
-[READS]
- "a small village in Lincolnshire, commanding spectacular views of the Nene valley." I therefore pass on my full account of the war on to you, the Prince of Wales.
-[HANDS BLACKADDER A SADDLE-BAG]
+Ah! Fatal error. Give them an inch and before you know it they've got a foot, much more than that and you don't have a leg to stand on.
+
+> He whacks Prince George again.
+
+Get out!
+
+Now, Sir, to business. I am informed that your royal father grows ever more eccentric and at present believes himself to be...
+
+> Reads from a paper he is holding.
+
+"a small village in Lincolnshire, commanding spectacular views of the Nene valley." I therefore pass on my full account of the war on to you, the Prince of Wales.
+
+> He hands over a heavy saddle bag. Blackadder takes out a very small piece of paper and reads...
 
 **Blackadder**:
 Ah that's excellent. Thank you.
 [FEELS IN BAG, TAKES OUT A NOTE]
- "We won, signed Wellington." Well, that seems to sum it up very well. Was there anything else?
+"We won, signed Wellington." Well, that seems to sum it up very well. Was there anything else?
 
 **Wellington**:
- Two other trifling things Highness.. The men had a whip-round and got you this. Well, what I mean is I had the men roundly whipped until they got you this. It's a cigarillo case engraved with the regimental crest of two crossed dead Frenchmen, emblazoned on a mound of dead Frenchmen motif.
+Two other trifling things, Highness. The men had a whip-round and got you this. Well, what I mean is I had the men roundly whipped until they got you this. It's a cigarillo case engraved with the regimental crest of two crossed dead Frenchmen, emblazoned on a mound of dead Frenchmen motif.
 
 **Blackadder**:
 Thank you very much. And the other trifling thing?
@@ -552,19 +618,23 @@ Thank you very much. And the other trifling thing?
  Your impending death, Highness.
 
 **Blackadder**:
-Oh yes, of course, mind like a sieve.
+Oh, yes, of course. Mind like a sieve.
 
 **Wellington**:
- Mmm, I can not deny I'm looking forward to it. Britain has the finest trade, the finest armies, the finest navies in the world. And what do we have for royalty? A mad Kraut sausage sucker and a son who can't keep his own sausage to himself. The sooner you're dead the better.
+Mmm, I can not deny I'm looking forward to it. Britain has the finest trade, the finest armies, the finest navies in the world. And what do we have for royalty? A mad Kraut sausage-sucker and a son who can't keep his own sausage to himself. The sooner you're dead the better.
 
 **Blackadder**:
 You're very kind.
 
 **Wellington**:
- Now, you're no doubt anxious to catch up with the news of the war. I have here the most recent briefs from my general in the field...
+ Now, you're no doubt anxious to catch up with the news of the war. I have here the most recent briefs from my general in the field.
 
 **Blackadder**:
-Yes, well if you would just like to pop them in the laundry basket on the way out. Tea?
+Yes, well if you would just like to pop them in the laundry basket on the way out.
+
+> He gets up, rings the bell, and they both sit down at the table where Wellington is spreading out a map.
+
+Tea?
 
 **Wellington**:
  Yes, immediately.
@@ -573,43 +643,50 @@ Yes, well if you would just like to pop them in the laundry basket on the way ou
 
 **Wellington**:
  Now, let's turn to the second front, my lord.
+
 [UNFOLDS A MAP ON THE TABLE]
 
 **Blackadder**:
 Ah yes.
+
 [INSPECTS MAP]
- Now, as I understand it Napoleon is in North Africa. And Nelson is stationed in...
+Now, as I understand it Napoleon is in North Africa. And Nelson is stationed in...
 
 **Wellington**:
- Alaska. In case Bony should try to trick us by coming via the North Pole.
+Alaska, your Highness. In case Boney should try to trick us by coming via the North Pole.
 
 **Blackadder**:
-Yes... Perhaps a preferable stratagem, Your Grace, might be to harry him amid-ships as he leaves the Mediterranean. Trafalgar might be quite a good spot...
+Yes... Perhaps a preferable stratagem, your Grace, might be to harry him amid-ships as he leaves the Mediterranean. Uhm, *Trafalgar* might be quite a good spot...
 
 **Wellington**:
- Trafalgar? Well, I'll mention it to Nelson. I must say I'm beginning to regret the necessity of killing you, Your Highness. I'd been told by everybody that the Prince was a confounded moron.
+[RATHER TAKEN ABACK]
+Trafalgar? Well, I'll mention it to Nelson. I must say I'm beginning to regret the necessity of killing you, your Highness. I'd been told by everybody that thepPrince was a confounded moron.
 
 **Blackadder**:
 Oh, no no no no no.
 
-[THE PRINCE ENTERS WITH THE TEA-TRAY.]
+[PRINCE ENTERS, WHISTLING. HE PUTS THE TEA-TRAY HE IS CARRYING ON THE MAP.]
 
 **Wellington**:
- Oh hell and buckshot! It's that tiresome servant of yours again.
+Oh, Hell and buckshot! It's that tiresome servant of yours again!
 
 **Prince**:
 Ooh, budge up, budge up.
+
 [SITS DOWN NEXT TO BLACKADDER]
 
 **Wellington**:
- How dare you, sir, sit in the presence of your betters! Get up!
+ How dare you, Sir, sit in the presence of your betters! Get up!
 
 **Prince**:
 Oh yes, cripes. I forgot.
 
+> Wellington really smacks him.
+
 **Wellington**:
- You speak when you're spoken to. Unless you want to be flayed across a gun carriage. Well?
-[HITS THE PRINCE]
+You speak when you're spoken to. Unless you want to be flayed across a gun carriage. Well?
+
+> He hits him again. Prince George can scarcely believe it. He comes and stands next to Blackadder, hoping for protection
 
 **Blackadder**:
 Sir, sir, I fear you have been too long a soldier. We no longer treat servants that way in London society.
@@ -621,132 +698,154 @@ Sir, sir, I fear you have been too long a soldier. We no longer treat servants t
 Aah, I think you hit him very hard.
 
 **Wellington**:
- Nonsense ,a hard hit would be like that!
+Nonsense! *That* would have been a hard hit!
 [HITS THE PRINCE, HARD]
- I only hit him like that.
+
+I just hit him like that.
 [ONCE MORE HITS HIM]
 
 **Blackadder**:
 No sir, a soft hit would be like this.
 [HITS THE PRINCE]
+
  Whereas you hit him like this.
 [AND AGAIN, HARD]
 
 **Prince**:
-
 [GETS BACK TO HIS FEET]
- Please, um, I wonder if I might be excused, Your Highness, Your Highness.
+Please, um, I wonder if I might be excused,your Highness, your Highness.
 
 **Blackadder**:
 Certainly.
+
 [ASIDE]
- I'm sorry about that, sir, but one has to keep up the pretence.
+I'm sorry about that, Sir, but one has to keep up the pretence.
 
 **Prince**:
 No, no. I quite understand. You carry on the good work.
 
 **Blackadder**:
-Very well sir.
+Very well, Sir.
 [ONCE MORE HITS HIM]
 
 **Wellington**:
- Hang on, this is bloody coffee! I ordered tea!
-[GRABS THE PRINCE BY THE EAR AND DRAGS HIM BACK TO THE TABLE]
- You really are a confounded fool. Aren't you? I'd heard everywhere that the Prince was an imbecile whereas his servant Blackadder was respected about town. Now that I discover the truth I'm inclined to beat you to death. TEA!!
-[KICKS THE PRINCE OUT OF THE DOOR]
+Hang on, this is bloody coffee! I ordered tea!
+
+[HE GRABS THE PRINCE BY THE EAR AND HAULS HIM BACK TO THE TABLE.]
+
+You really are a confounded fool. Aren't you? I'd heard everywhere that the Prince was an imbecile whereas his servant Blackadder was respected about town. Now that I discover the truth I'm inclined to beat you to death. TEA!!
+
+> Prince George picks up the tray and scuttles out, almost crying. Wellington kicks his retreating behind.
 
 **Blackadder**:
 Tell me, do you ever stop bullying and shouting at the lower orders?
 
 **Wellington**:
- NEVER! There's only one way to win a campaign: shout, shout and shout again.
+[BELLOWING]
+NEVER! There's only one way to win a campaign: shout, shout and shout again.
 
 **Blackadder**:
-You don't think then that inspired leadership and tactical ability have anything to do with it?
+You don't think, then, that inspired leadership and tactical ability have anything to do with it?
 
 **Wellington**:
- NO! It's all down to shouting. WAAGGHH!
+NO! It's all down to shouting. BAAGGHH!
+
+> A might roar!
 
 **Blackadder**:
 I hear that conditions in your army are appalling.
 
 **Wellington**:
- Well I'm sorry, but those are my conditions and you'll just have to accept them. That is until this evening when I shall kill you.
+Well, I'm sorry, but those are my conditions and you'll just have to accept them. That is until this evening when I shall kill you.
 
 **Blackadder**:
 Hmm, who knows, maybe I shall kill you.
 
 **Wellington**:
- Dyaa. Nonsense. I've never been so much as scratched, my skin is as smooth as a baby's bottom. Which is more than you can say for my bottom.
+Dyaa. Nonsense. I've never been so much as scratched, my skin is as smooth as a baby's bottom. Which is more than you can say for my bottom.
 
 **Blackadder**:
-Yes. One point, sir. I should, perhaps, warn you that while duelling I tend to put on my lucky wig and regimental accent.
+Yes. One point, Sir. I should, perhaps, warn you that while duelling I tend to put on my lucky wig and regimental accent.
 
 **Wellington**:
- That won't help you. It would take a homicidal maniac in a claymore and a kilt to get the better of me!
+That won't help you. It would take a homicidal maniac in a claymore and a kilt to get the better of me!
 
 **Blackadder**:
-Well that's handy.
+Well, that's handy.
 
-The Kitchens
-------------
+## SCENE 8: THE KITCHEN
+
+> Prince George is behaving like a tempermental diva.
 
 **Prince**:
-I tell you Baldrick, I'm not leaving the kitchen until that man is out of the house.
+I tell you, Baldrick, I'm not leaving the kitchen until that man is out of the house.
 
 [THERE IS A KNOCK ON THE DOOR AND THE BELL RINGS.]
 
 **Baldrick**:
-It's all right, Your Majesty, don't worry, I'll deal with this.
+It's all right, your Majesty, don't worry, I'll deal with this.
 
 [THE PRINCE HIDES BEHIND THE SCULLERY DOOR.]
 
-MM: Ah hello Baldrick. I've brought your buns. Where's Mr. Blackadder? Oh, not upstairs still, running around after that port-swilling, tadpole-brained smelly-boots?
+> Enter Mrs Miggins.
+
+**Miggins**:
+Ah hello, Baldrick. I've brought your buns. Where's Mr. Blackadder? Oh, not upstairs still, running around after that port-swilling, tadpole-brained smelly-boots?
 
 **Baldrick**:
-
 [CAREFULLY]
  I don't know who you mean.
 
-MM: Prince George, Baldrick. His boots smell so bad a man would need to have his nose amputated before taking them off. Well, that's what Mr. Blackadder says.
+**Miggins**:
+Prince George, Baldrick. His boots smell so bad a man would need to have his nose amputated before taking them off. Well, that's what Mr. Blackadder says.
 
 **Baldrick**:
 As a joke.
 
-MM: Didn't you write a little poem about him last week?
+**Miggins**:
+Didn't you write a little poem about him last week?
 
 **Baldrick**:
 No I didn't.
 
-MM: Ooh you did:     In the Winter it's cool,     In the Summer it's hot,     But all the year round,     Prince George is a clot.
+**Miggins**:
+Ooh, you did:
+In the Winter it's cool,
+In the Summer it's hot,
+But all the year round,
+Prince George is a clot.
 [LAUGHS]
 
 **Baldrick**:
 A lovely. I said Prince George is a lovely.
 
-MM: Oh well. I'd better be off anyway. Tell Mr. Blackadder to expect Mr. McAdder at five o'clock. Just as soon as that fat Prussian truffle pig has got his snout wedged into a bucket of tea-cakes.
-[MAKES GRUNTING NOISES]
+**Miggins**:
+Oh, well. I'd better be off anyway. Tell Mr. Blackadder to expect Mr. McAdder at five o'clock.
+
+> She gets ready to leave.
+
+Just as soon as that fat Prussian truffle pig has got his snout wedged into a bucket of tea-cakes.
+
+> She makes porcine snorting noises and leaves.
 
 **Baldrick**:
-
 [CALLS AFTER HER]
- I think it must be next door you're wanting, strange woman who I've never seen before Mrs. Miggins.
+I think it must be next door you're wanting, strange woman who I've never seen before Mrs. Miggins.
 
 **Prince**:
-
 [SHARPLY]
- Baldrick!
+Baldrick!
 
 **Baldrick**:
-Yes, Your Highness?
+Yes, your Highness?
 
 **Prince**:
 Is it true? Did you really write a poem about how lovely I am?
 
 **Baldrick**:
-
 [FONDLY]
- Yes, and Mr. Blackadder loves you too.
+Yes, and Mr. Blackadder loves you too.
+
 [SMILES SWEETLY]
 
 **Prince**:
@@ -757,8 +856,7 @@ Well I must say. I find that very touching. I do.
 **Prince**:
 I wish they wouldn't keep on doing that.
 
-The Prince's Lounge
--------------------
+## SCENE 9: PRINCE GEORGE'S CHAMBERS
 
 **Wellington**:
  Well goodbye sir. And may the best man win. I.e. me.
@@ -787,14 +885,16 @@ Mrs. Miggins' Coffee Shop
 **Blackadder**:
 Ah! Miggins. So where's McAdder? I thought he was going to be here at five o'clock.
 
-MM: Yes, I'm sorry. He's just popped out. You look ever so similar to each other you know, it's quite eerie.
+**Miggins**:
+Yes, I'm sorry. He's just popped out. You look ever so similar to each other you know, it's quite eerie.
 
 **Blackadder**:
 
 [ANNOYED]
  Look, did you tell him to be here or not?
 
-MM: I did, you just keep missing each other. I can't imagine why.
+**Miggins**:
+I did, you just keep missing each other. I can't imagine why.
 
 MA:
 [ENTERS]
@@ -830,7 +930,8 @@ Enough cash to buy the Outer Hebrides. What do you think?
 
 MA: Fourteen shillings and six-pence? Well, it's tempting. But I've got an even better plan. Why don't I pretend to be the Duke of Wellington and kill the Prince of Wales in a duel? Then I could kill the King and be crowned with the ancient stone bonnet of McAdder.
 
-MM: And I shall wear the granite gown and limestone bodice of MacMiggins, Queen of all the herds.
+**Miggins**:
+And I shall wear the granite gown and limestone bodice of MacMiggins, Queen of all the herds.
 
 **Blackadder**:
 Look, for God's sake, McAdder, you're not Rob Roy. You're a top kipper salesman with a reputable firm of Aberdeen fishmongers. Don't throw it all away. If you kill the Prince they'll just send the bailiffs round and arrest you.
@@ -842,11 +943,13 @@ So we can return to the original plan then?
 
 MA: No, I'm not interested. I'd rather go to bed with the Loch Lomond monster. And besides I have to be back in the office on Friday. I promised Mr. McNaulty I'd shift a particularly difficult bloater for him. Forget the whole thing. I'm off home with Miggsy.
 
-MM: Yes, yes. Show me the glen where the kipper roams free. And forget Morag forever.
+**Miggins**:
+Yes, yes. Show me the glen where the kipper roams free. And forget Morag forever.
 
 MA: No, never. Oh, I must do right by Morag. We must return to Scotland and you must fight in the old Highland way - bare breasted and each carrying an eight pound baby.
 
-MM: Oh, yes, yes. I love babies.
+**Miggins**:
+Oh, yes, yes. I love babies.
 [KISSES MCADDER]
 
 MA: You're a woman of spirit! I look forward to burying you in the old Highland manner. Farewell Blackadder, you spineless goon!
