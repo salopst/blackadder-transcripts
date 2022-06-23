@@ -971,7 +971,7 @@ Oh, excellent, excellent. Glad I checked.
 > Blackadder, George and Baldrick are crawling through very dangerous-looking territory.
 
 **Blackadder**
-All right, total and utter quiet, do you understand? So for instance if any of us crawl over any barbed wire they must on no account goaaAAAAAAAAAAHH!
+All right, total and utter quiet, do you understand? So for instance if any of us crawl over any barbed wire they must onno account go—AAAAAAAAAAAHH!
 
 **Baldrick**
 Have you just crawled over some barbed wire, Sir?
@@ -985,10 +985,14 @@ Oh, that's all right then.
 **Blackadder**
 Now, where the hell are we?
 
+> George consults the map.
+
 **George**
 Well, it's difficult to say, we appear to have crawled into an area marked with mushrooms.
 
-**Blackadder**[PATIENTLY] What do those symbols denote?
+**Blackadder**
+[PATIENTLY]
+What do those symbols denote?
 
 **George**
 Pfff. That we're in a field of mushrooms?
@@ -997,10 +1001,10 @@ Pfff. That we're in a field of mushrooms?
 Lieutenant, that is a military map, it is unlikely to list interesting flora and fungi. Look at the key and you'll discover that those mushrooms aren't for picking.
 
 **George**
-Good Lord, you're quite right, Sir, it says "mine". So, these mushrooms must belong to the man who made the map.
+Good Lord, you're quite right, Sir— it says "mine". So, these mushrooms must belong to the man who made the map.
 
 **Blackadder**
-Either that, or we're in the middle of a mine-field.
+Either that, or we're in the middle of a mine *field*.
 
 **Baldrick**
 Oh dear.
@@ -1009,18 +1013,26 @@ Oh dear.
 So, he owns the field as well?
  [MACHINE-GUNS FIRE.]
 
+> A star shell bursts and bathes them in light. Immediately the sound of machinegun fire is heard.
+
 **George**
-[YELLING] THEY'RE FIRING SIR, THEY'RE FIRING.
- [THE GUNS STOP.]
+[YELLING]
+THEY'RE FIRING SIR, THEY'RE FIRING.
+
+[THE GUNS STOP.]
 
 **Blackadder**
-Ah yes, thank you Lieutenant. If they hit me you'll be sure to point it out, won't you. Now come on, get on with your drawing and let's get out of here.
+Ah yes, thank you, Lieutenant. If they hit me you'll be sure to point it out, won't you. Now come on, get on with your drawing and let's get out of here.
 
 **George**
 Well, surely we ought to wait for the flare, Sir? You see, my medium is light.
 
 **Blackadder**
-Just use your imagination for heavens sake. [THINKS] Wait a minute, that's the answer. I can't believe I've been so stupid.
+Just use your imagination for heavens sake.
+
+> Blackadder has a sudden revelation.
+
+Wait a minute, that's the answer--- I can't believe I've been so stupid
 
 **Baldrick**
 Yeah, that is unusual, 'cos usually I'm the stupid one.
@@ -1032,21 +1044,27 @@ Well, I'm not over-furnished in the brain department.
 Well, on this occasion I've been stupidest of all.
 
 **George**
-Oh, now, Sir! I will not have that! Baldrick and I will always be more stupid than you. Isn't that right Baldrick? [STANDING UP] Stupid, stupid, stupid.
+Oh, now, Sir! I will not have that! Baldrick and I will always be more stupid than you. Isn't that right, Baldrick?
+
+[STANDING UP] 
+
+Stupid, stupid, stupid.
 
 **Baldrick**
 Yeah, [STANDING UP ALSO] stupidy, stupidy, stupidy.
+
  [FLARES ARE FIRED, LIGHTING UP GEORGE AND BALDRICK. BLACKADDER COWERS ON THE GROUND.]
 
 **George**
 Stupidest stupids in the whole history of stupidityness.
+
  [MACHINE-GUN FIRE; BALDRICK AND GEORGE JUMP DOWN; THE GUNS STOP.]
 
 **Blackadder**
 Finished? I think the obvious point is this: we'll go straight out to the dugout and do the painting from there. You do the most imaginative, most exciting possible drawing of German defences from your imagination.
 
 **George**
-Oh I see, now that is a challenge.
+Oh, I see. Now that is a challenge.
 
 **Blackadder**
 Quite. Come on, let's get out of here.
@@ -1056,15 +1074,19 @@ Oh, Sir, just one thing. If we should happen to tread on a mine, what do we do?
 
 **Blackadder**
 Well, normal procedure, Lieutenant, is to jump 200 feet into the air and scatter yourself over a wide area.
-               ---------------
 
-[BACK AT HEADQUARTERS.]
+## SCENE 7: STAFF HQ
+> George and Blackadder stand at attention. Melchett and Darling are inspecting the map. Now the entire German army is massed opposite Blackadder's trench.
 
 **Darling**
-Are you sure this is what you saw Blackadder?
+Are you sure this is what you saw, Blackadder?
 
 **Blackadder**
-Absolutely. I mean there may have been a few more armament factories, and [LOOKS SIDEWAYS AT GEORGE] not quite as many elephants, but...
+Absolutely. I mean there may have been a few more armament factories, and
+
+[LOOKS SIDEWAYS AT GEORGE]
+
+not quite as many elephants, but...
 
 **Melchett**
 Well, you know what this means...
@@ -1103,7 +1125,8 @@ Permission to shout "Bravo" at an annoyingly loud volume, Sir?
 Permission granted.
 
 **George**
-[ANNOYINGLY LOUD VOLUME] BRAVO!!!!!!!!!!
+[ANNOYINGLY LOUD VOLUME]
+BRAVO!!!!!!!!!!
 
 **Melchett**
 That's the spirit. Just your kind of caper eheh, Blackadder?
@@ -1113,13 +1136,14 @@ Oh yes.
 
 **Darling**
 Good luck against those elephants...
- [BLACKADDER AND GEORGE SALUTE AND LEAVE.]
-               ---------------
 
-[IN THE DUGOUT.]
+[BLACKADDER AND GEORGE SALUTE AND LEAVE.]
+
+## SCENE 8: THE DUG-OUT
+> Blackadder and George enter. Baldrick has been cooking.
 
 **Blackadder**
-Get me a chisel and some marble Baldrick.
+Get me a chisel and some marble,ssssssssssssssssssssssssssssssssd Baldrick.
 
 **George**
 Oh, you're taking up sculpture now, Sir?
@@ -1140,29 +1164,39 @@ Are we goin' over, are we, Sir?
 Yes, we are. Unless I can think of some brilliant plan.
 
 **Baldrick**
-Would you like some "rat-au-van" to help you think? [SHOWS BLACKADDER A TIN PLATE WITH A VERY FLAT RAT ON IT]
+Would you like some "rat-au-van" to help you think?
 
-**Blackadder**"Rat-au-vin"?
+[SHOWS BLACKADDER A TIN PLATE WITH A VERY FLAT RAT ON IT]
+
+**Blackadder**
+"Rat-au-vin"?
 
 **Baldrick**
 Yeah, it's rat that's been...
 
-**Blackadder**[JOINS IN] ..run over by a van. No thank you Baldrick. Although it gives me an idea. Telephone please.
-               ---------------
+**Blackadder**
+...run over by a van. No thank you, Baldrick. Although it gives me an idea. Telephone please.
 
-[HEADQUARTERS, LATER THAT NIGHT. MELCHETT AND DARLING ARE DINING.]
+## SCENE 9: STAFF HQ
+> A candle-lit table is set up with crystal goblets and salt and pepper, with china dishes and silver serving dishes.
+
+> Darling and Melchett are finishing their main course and the pudding waits on a giant silver platter.
 
 **Darling**
 I suppose Blackadder and his boys will have gone over the top by now.
 
 **Melchett**
-Yes. God, I wish I were out there with them, dodging the bullets, instead of having to sit here drinking this chateau Lafite, eating these Filets Mignon in sauce Bernaise.
+Yes. God, I wish I were out there with them, dodging the bullets, instead of having to sit here drinking this Château Lafite, eating these filets mignon in sauce béarnaise.
 
 **Darling**
-My thoughts exactly, Sir. Damn this Chateau Lafite.
+My thoughts exactly, Sir. Damn this Château Lafite.
 
 **Melchett**
-He's a very brave man, Blackadder. And of course that Lieutenant of his, George, Cambridge man you know. His uncle Bertie and I used to break wind for our college. Slightly unusual taste, this sauce Bernaise...
+He's a very brave man, Blackadder. And of course that Lieutenant of his, George. Cambridge man, you know. His uncle Bertie and I used to break wind for our college. 
+
+> He takes a bite.
+
+Slightly unusual taste, this sauce béarnaise...
 
 **Darling**
 Yes, Sir, and to be quite frank, these mignon are a little... well...
@@ -1171,7 +1205,7 @@ Yes, Sir, and to be quite frank, these mignon are a little... well...
 What?
 
 **Darling**
-Well, dungy.
+Well, dungy...
 
 **Melchett**
 What on earth's wrong with our cook?
@@ -1191,25 +1225,77 @@ Really?
 **Darling**
 Then a moment later, the phone rang again. It was a trio of wandering Italian chefs, who happened to be in the area, offering their services. So I had the quartermaster take them on at once.
 
+> Melchett seems satisfied at this, and takes a bite of his pudding.
+
 **Melchett**
 Ah, hm, Hm, HM , Ah, Oh, OH!! Jumping giblets! Are  you sure these are real raisins in this plum-duff?
 
 **Darling**
 Oh yes, I'm sure they are, Sir. Everything will be alright, once the cream custard arrives.
-               ---------------
 
-[Back in the dugout. Blackadder, George and Baldrick enter, wearing cooks'
-aprons and huge black false moustaches. Baldrick is carrying a jug and a
-small kitten.]
+## SCENE 10: THE DUG-OUT
+> Enter Blackadder, George and Baldrick with false moustaches and chefs' coats on after their night of catering at HQ. Baldrick is carrying a jug and a small kitten.
+
 
 **George**
-Well all jolly good fun, Sir. But dash it all, we appear to have missed the big push.
+Well, that was all jolly good fun, Sir. But dash it all, we appear to have missed the big push.
 
 **Blackadder**
-Oh damn, so we have. One thing puzzles me Baldrick; how did you manage to get so much custard out of such a small cat?
+Oh damn, so we have. One thing puzzles me, Baldrick; how did you manage to get so much custard out of such a small cat?
 
 [CLOSING CREDITS]
-          Dgr.  404371  Hull, C
-          Dir.  232418  Boden, R
-          Prod.  597602  Lloyd, J
-          (c) BBC TV MCMLXXXIX
+                                      ----------
+
+                            B L A C K A D D E R
+                             G O E S  F O R T H
+
+                         Captain Edmund Blackadder
+                              ROWAN ATKINSON
+
+                            Private S. Baldrick
+                               TONY ROBINSON
+
+                         General Sir Anthony Cecil
+                             Hogmanay Melchett
+                                STEPHEN FRY
+
+                         Lieutenant The Honourable
+                       George Colhurst St. Barleigh
+                                HUGH LAURIE
+
+                           Captain Kevin Darling
+                               TIM McINNERY
+
+                                Title Music
+                         Composed and Arranged by
+                              HOWARD GOODALL
+
+                                 Played by
+                       The Band of the 3rd Battalion
+                        The Royal Anglian Regiment
+                             (The Pompadours)
+
+                                Bandmaster
+                             WOI TIM PARKINSON
+
+                         P/BR.  647989  Libotte, J
+                         Vis/E.  110143  Turner, R
+                        Tech/Co. 364007  Massen, D
+                          V/M  420372  Abbott, C
+                        VTE.  614981  Wadsworth, C
+                         Cm/S.  841842  Hoare, J
+                         S/Svr.  733731  Deane, M
+                         Dep/Svr.  713429  Way, N
+                        L/Dr.  988212  Bristow, R
+                        P/Mgr.  323476  Cooper, D
+                       P/Att.  114209  Sharples, V
+                         AFM  529614  Kennedy, J
+                       C/Dgr.  368807  Hardinge, A
+                        M/V Dgr.  82641  Noble, C
+                          Dgr.  404371  Hull, C
+
+                         Dir.  232418  Boden, R
+
+                         Prod.  597602  Lloyd, J
+
+                          (c) BBC TV MCMLXXXIX
