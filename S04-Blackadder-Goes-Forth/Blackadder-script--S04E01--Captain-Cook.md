@@ -19,7 +19,7 @@ G: Lieutenant The Honourable George Colthurst St. Barleigh
 D: Captain Kevin Darling
 M: General Sir Anthony Cecil Hogmanay Melchett
 
-### SCENE 1: THE DUG-OUT
+## SCENE 1: THE DUG-OUT
 
 > A dug-out in a trench in the middle of the Great War. There is a general atmosphere of mud. It contains table, chair, bed, Captain Blackadder and Private Baldrick. "Pomp and Circumstance" playe on the gramophone
 
@@ -317,7 +317,8 @@ No, not really. I'm ordered to HQ. No doubt that idiot General Melchett is about
 
 > He puts on his greatcoat.
 
-SCENE 2: STAFF HQ
+## SCENE 2: STAFF HQ
+
 > It is a grand room, clearly purloined from a French mayor. There is a grand marble fireplace and a granddesk, at which Darling is sitting and writing. Maps cover the wall, filing cabinets and charts are off to one side. Blackadder enters.
 
 **Blackadder**
@@ -367,7 +368,8 @@ Very well, Sir.
 
 [READING]
 
-"List of personnel cleared for Mission Gainsborough, as dictated by General C. H. Melchett: You and me, Darling, obviously. Field Marshal Haig, Field Marshal Haig's wife, all Field Marshal Haig's wife's friends, their families, their families' servants, their families' servants' tennis partners, and some chap I bumped into the mess the other day called Bernard."
+"List of personnel cleared for Mission Gainsborough, as dictated by General C. H. **Melechett**
+You and me, Darling, obviously. Field Marshal Haig, Field Marshal Haig's wife, all Field Marshal Haig's wife's friends, their families, their families' servants, their families' servants' tennis partners, and some chap I bumped into the mess the other day called Bernard."
 
 **Melchett**
 So, it's maximum security, is that clear?
@@ -464,11 +466,11 @@ Now I know I can, Sir. Before you say "Sunflowers" I'll have Vincent van Gogh st
 > The trench has been turned into an informal artists commune. Blackadder has an easel and Baldrick a drawing board. George is looking over Blackadder's shoulder, um-ing and ah-ing over the painting. Finally Blackadder stops, turns round and looks at him in annoyance.
 
 **George**
-No, don't stop, Sir. It's coming, it's definitely coming. I, hm, yeah, ah, er, hm. I just wonder if two socks and a hand-grenade is really the sort of thing that covers of "King & Country" are made of.
+No, don't stop, Sir. It's coming, it's definitely coming. I, hm, yeah, ah, er, hm. I just wonder if two socks and a hand-grenade is really the sort of thing that covers of *King and Country* are made of.
 
 **Blackadder**
 They will be when I painted them being shoved up the Kaiser's backside.
- [GEORGE WALKS OVER TO BALDRICK.]
+[GEORGE WALKS OVER TO BALDRICK.]
 
 **George**
 Ah, now, now this is interesting.
@@ -477,19 +479,19 @@ Ah, now, now this is interesting.
 What is?
 
 **George**
-Well, Private Baldrick is obviously some kind of an impressionist.
+Well, Private Baldrick is obviously a bit of an impressionist.
 
 **Blackadder**
-The only impression he can do is of a man with no talent. What's it called Baldrick? "The Vomiting Cavalier"?
+The only impression he can do is of a man with no talent. What's it called, Baldrick? "The Vomiting Cavalier"?
 
 **George**
-That's not supposed to be vomit; it's dabs of light.
+That's not supposed to be vomit. It's dabs of light.
 
 **Baldrick**
 No, it's vomit.
 
 **George**
-Yes, now er, why did you choose that?
+Yes, now, err, why did you choose that?
 
 **Baldrick**
 You told me to, Sir.
@@ -498,19 +500,25 @@ You told me to, Sir.
 Did I?
 
 **Baldrick**
-Yeah, you told me to paint whatever comes from within, so I did my breakfast. Look, there's a little tomato.
+Yeah, you told me to paint whatever comes from within... so I did my breakfast. Look, there's a little tomato.
 
 **Blackadder**
-Hopeless. If only I'd paid attention in nursery art-class instead of spending my entire time manufacturing papier-mache willies to frighten Sarah Wallis.
+Hopeless. If only I'd paid attention in nursery art-class instead of spending my entire time manufacturing papier-mâché willies to frighten Sarah Wallis.
 
 **George**
 You know it's funny, but painting was the only thing I was ever any good at.
 
 **Blackadder**
-Well, it's a pity you didn't keep it up.
+Well, it's a little pity you didn't keep it up.
+
+> George goes into the dug-out, waffling aplogetically.
 
 **George**
-Well, as a matter of fact I did, actually. I mean [TAKES OUT PICTURES] I mean normally I hadn't thought I would show them to anyone, because they're just embarrassing daubs really, but you know, ah, they give me pleasure. I'm embarrassed to show them to you now as it happens, but there you go, for what they're worth. To be honest, I should have my hands cut off, I mean...
+Well, as a matter of fact I did, actually. I mean...
+
+[TAKES OUT PICTURES]
+
+I mean normally I hadn't thought I would show them to anyone, because they're just embarrassing daubs really, but you know, ah, they give me pleasure. I'm embarrassed to show them to you now as it happens, but there you go, for what they're worth. To be honest, I should have my hands cut off, I mean...
 
 **Blackadder**
 George! These are brilliant! Why didn't you tell us about these before?
@@ -525,28 +533,30 @@ You might at least have told us you had a trumpet. These paintings could spell m
 Yours?
 
 **Blackadder**
-That's right, ours. All you have to do is paint something heroic to appeal to the simple-minded Tommy. Over to you Baldrick.
+That's right, *ours*. All you have to do is paint something heroic to appeal to the simple-minded Tommy. Over to you, Baldrick.
 
 **Baldrick**
-How about a noble Tommy, standing with a look of horror and disgust over the body of a murdered nun, what's been done over by a nasty old German.
+How about a noble Tommy, standing with a look of horror and disgust over the body of a murdered nun, what's been brutally done over by a nasty old German.
 
 **George**
-Excellent. I, I can see it now; "The Nun and the Hun".
+Excellent. I, I can see it now— "The Nun and the Hun".
 
 **Blackadder**
-Brilliant! No time to lose. George, set up your easel, Baldrick and I will pose. This is going to be art's greatest moment since Mona Lisa sat down and told Leonardo da Vinci she was in a slightly odd mood. Baldrick, you lie down in the mud and be the nun.
+Brilliant! No time to lose. George, set up your easel. Baldrick and I will pose. This is going to be art's greatest moment since Mona Lisa sat down and told Leonardo da Vinci she was in a slightly odd mood. Baldrick, you lie down in the mud and be the nun.
 
 **Baldrick**
 I'm not lying down there, it's all wet.
 
 **Blackadder**
-Well, let's put it this way; either you lie down and get wet, or you're knocked down and get a broken nose.
+Well, let's put it this way: either you lie down and get wet, or you're knocked down and get a broken nose.
 
 **Baldrick**
 Actually it's not that wet, is it?
 
 **Blackadder**
-No. [PUSHES BALDRICK DOWN, SPLAT]
+No.
+
+> He pushes Baldrick to the ground. There is a squelch of huge wetness. Baldrick looks up, his face covered in mud.
 
 **Baldrick**
 Who are you going to be then, Sir? The noble Tommy?
@@ -563,14 +573,17 @@ You should have gone before we started the picture.
 **Baldrick**
 You know, the funny thing is, my father was a nun.
 
-**Blackadder**[FIRMLY] No he wasn't.
+**Blackadder**
+[FIRMLY]
+No he wasn't.
 
 **Baldrick**
-He was so, Sir. I know, 'cos whenever he was up in court, and the judge used to say "occupation", he'd say "nun".
- [GEORGE ENTERS, DRESSED IN PAINTER'S SMOCK AND HAT, CARRYING A PALETTE AND EASEL.]
+He was so, Sir. I know, 'cos whenever he was up in court, and the judge used to say "occupation?", he'd say "nun".
+
+> George has been in the dug-out, changing. He returns in a big shirt and an berret, carrying a palette and easel. He is transformed as best he can into an artist.
 
 **Blackadder**
-Right. [TO GEORGE] You're ready?
+Right. You're ready?
 
 **George**
 Just about, Sir, yes. Erm, if you just like to pop your clothes on the stool.
@@ -588,42 +601,70 @@ You mean, you want me... tackle out?
 Well, I would prefer so, Sir, yes.
 
 **Blackadder**
-If I can remind you of the realities of battle George, one of the first things that everyone notices is that all the protagonists have got their clothes on. Neither we, nor the Hun, favour fighting our battles "au naturel".
+If I can remind you of the realities of battle George, one of the first things that everyone notices is that all the protagonists have got their clothes on. Neither we, nor the Hun, favour fighting our battles *au naturel*".
 
 **George**
 Sir, it's artistic licence. It's willing suspension of disbelief.
 
 **Blackadder**
-Well, I'm not having anyone staring in disbelief at my willie suspension. Now, get on and paint the bloody thing, sharpish!
+Well, I'm not having anyone staring in disbelief at *my willy suspension*. Now, get on and paint the bloody thing, sharpish!
+
+> Blackadder strikes a pose for the picture.
                ---------------
 
-[LATER. THE PAINTING IS READY.]
+SCENE 4: THE DUG-OUT
+> An hour later. Blackadder, George, and Baldrick are inspecing the painting.
 
 **Blackadder**
-Brilliant George, it's a masterpiece. The wimple suits you Baldrick.
+Brilliant George— it's a masterpiece. The wimple suits you Baldrick.
 
 **Baldrick**
 But it completely covers my face.
 
 **Blackadder**
-Exactly. Now then, General Melchett will be here at any moment. When he arrives, leave the talking to me, all right? I like to keep an informal trench, as you know, but today you must only speak with my express permission, is that clear? [SHARPLY] Is that clear? [WITH A NOTE OF REGRET] Permission to speak.
+Exactly. Now then, General Melchett will be here at any moment. When he arrives, leave the talking to me, all right? I like to keep an informal trench, as you know, but today you must only speak with my express permission, is that clear?
+
+> They don't reply.
+
+[SHARPLY]
+Is that clear?
+
+> Still no reply. Their eyes are bulging. Then at last Blackadder twigs.
+
+[WITH A NOTE OF REGRET]
+Permission to speak.
 
 **George**
-\ Yes, Sir, absolutely.
-**Baldrick**/ Yes, Sir.
+Yes, Sir. Absolutely.
+
+**Baldrick**
+Yes, Sir.
+
+> From the trench a loud cry is heard:  "Ten Shun!"
 
 **Darling**
-[OUTSIDE] Attention! [ENTERING] Dugout, attention!
- [MELCHETT ENTERS.]
+[ENTERING]
+Dugout— 'Ten-shun!!
+
+[MELCHETT ENTERS.]
 
 **Melchett**
-Excellent, at ease. Now then Blackadder, where would you like me to sit? I thought just a simple trim of the moustache today, nothing drastic.
+Excellent, at ease. Now then, Blackadder, where would you like me to sit? I thought just a simple trim of the moustache today, nothing drastic.
 
 **Darling**
 We're here about the painting, Sir.
 
 **Melchett**
-Oh, yes, of course. [SEEING GEORGE] Good Lord, George, hahahaaa, how are you my boy? [NOTHING] I said how are you?
+Oh, yes, of course.
+
+[SEEING GEORGE]
+Good Lord! George! Hahahaaa, how are you my boy?
+
+> George remains silent.
+
+I said how are you?
+
+> Blackadder not having been concentrating, suddenly realizes that George isn't speaking.
 
 **Blackadder**
 Permission to speak.
@@ -633,6 +674,8 @@ Absolutely top-hole, Sir, with a ying and a yang and a yippetty-doo.
 
 **Melchett**
 Splendid! And your uncle Bertie sends his regards. I told him you could have a week off in April; we don't want you missing the Boat Race, do we?
+
+> George looks questioningly ay Blackadder— Blackadder suddenly clicks, and nods.
 
 **Blackadder**
 Permission to speak.
@@ -647,13 +690,27 @@ If you must.
 Row, row, row your boat,
 
 **Melchett**
-[JOINS IN] gently down the stream. Belts off, trousers down, isn't life a scream. HAI!
+[JOINS IN]
+... Gently down the stream.
+Belts off, trousers down!
+Isn't life a scream.
+Oi!
+
+> All this is done with a little accompanying dance ending on a pelvic thrusting movement. Darling applauds enthusiastically and Blackadder claps drily.
 
 **Blackadder**
-Fabulous, university education, you can't beat it.
+Fabulous. University education— you can't beat it, can you?
 
 **Melchett**
-Bravo, now [MOVING ON TO BALDRICK] what have we here? Name?
+Bravo!
+
+Now.
+
+[MOVING ON TO BALDRICK]
+
+What have we here? Name?
+
+> Baldrick looks at Blackadder.
 
 **Blackadder**
 Permission to speak.
@@ -664,27 +721,38 @@ Baldrick, Sir.
 **Melchett**
 Ah, tally-ho, yippety-dip, and zing zang spillip. Looking forward to bullying off for the final chukka?
 
-**Blackadder**
-Permission to speak.
- [SILENCE.]
+> Baldrick says nothing. Blackadder wishes he'd never started this.
 
 **Blackadder**
-Answer the General Baldrick.
+Permission to speak.
+
+> Baldrick still says nothing.
+
+**Blackadder**
+Answer the General, Baldrick.
 
 **Baldrick**
 I can't answer him, Sir, I don't know what he's talking about.
 
+> Melechtt decides to speak to him like an intelligent foreigner.
+
 **Melchett**
-Aah, are you looking forward to the big push? [PINCHES BALDRICK'S CHEEK]
+Aah. Are. You. Looking. Forward. To. The. Big. Push?
+
+> He chucks his cheek indulgently.
 
 **Baldrick**
-No, Sir, I'm absolutely terrified. [PINCES MELCETT'S]
+> Answers the same way, and pinches the general's cheek in return.
+
+No, Sir. I'm. Absolutely. Terrified.
 
 **Melchett**
-The healthy humour of the honest Tommy. Hahaaa, don't worry my boy, if you should falter, remember that Captain Darling and I are behind you.
+Mwaah! The healthy humour of the honest Tommy! Hahaaa, don't worry my boy, if you should falter, remember that Captain Darling and I are behind you.
 
 **Blackadder**
 About thirty-five miles behind you.
+
+> Darling, rather annoyed by this twitches a little.
 
 **Melchett**
 Right, well stand by your beds. Let's have a look at this artist of yours, Blackadder. Next to me, Darling.
@@ -827,7 +895,7 @@ Are you.
 [SMUGLY] Oh yes.
 
 **Melchett**
-Now that you are our official war-artist, we can give you the full briefing. The fact is, Blackadder, that the "King & Country" cover story was just a... cover story. We want you, as our top painting bod, to leave the trenches...
+Now that you are our official war-artist, we can give you the full briefing. The fact is, Blackadder, that the *King and Country* cover story was just a... cover story. We want you, as our top painting bod, to leave the trenches...
 
 **Blackadder**
 Good.
@@ -850,7 +918,8 @@ Yeeeeeees.
 **Blackadder**
 Not Paris.
 
-Melchett and Darling: Noooooooo.
+**Melchett and Darling**
+: Noooooooo.
 
 **Melchett**
 We want you to come back with accurate drawings of the enemy positions.
