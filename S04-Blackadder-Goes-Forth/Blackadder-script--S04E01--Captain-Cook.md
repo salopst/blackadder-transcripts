@@ -9,7 +9,7 @@ Original air date: 28 september 1989
 Copyright:   (c) 1989, British Broadcasting Corporation
 Summary:   Captain Blackadder spots an opportunity to get away from the trenches when General Melchett announces a painting competition for the cover of "King and Country" magazine.
 
-# Blackadder goes Forth: Episode1: Captain Cook
+# Blackadder goes Forth: Episode 1: Captain Cook
 
 ## DRAMATIS PERSONAE
 
@@ -610,9 +610,8 @@ Sir, it's artistic licence. It's willing suspension of disbelief.
 Well, I'm not having anyone staring in disbelief at *my willy suspension*. Now, get on and paint the bloody thing, sharpish!
 
 > Blackadder strikes a pose for the picture.
-               ---------------
 
-SCENE 4: THE DUG-OUT
+## SCENE 4: THE DUG-OUT
 > An hour later. Blackadder, George, and Baldrick are inspecing the painting.
 
 **Blackadder**
@@ -691,7 +690,7 @@ Row, row, row your boat,
 
 **Melchett**
 [JOINS IN]
-... Gently down the stream.
+... Gently down the stream,
 Belts off, trousers down!
 Isn't life a scream.
 Oi!
@@ -758,19 +757,28 @@ About thirty-five miles behind you.
 Right, well stand by your beds. Let's have a look at this artist of yours, Blackadder. Next to me, Darling.
 
 **Darling**
-Thank you, Sir. [SITS DOWN NEXT TO MELCHETT]
+Thank you, Sir. 
+[SITS DOWN NEXT TO MELCHETT]
 
 **Melchett**
 So, ah, have you found someone?
 
 **Blackadder**
-Yes, Sir, I think I have; none other than young George here.
+Yes, Sir, I think I have. None other than young George here.
+
+> George looks suitably modest.
 
 **Melchett**
 Oh, bravo. Well, let's have a shufti then.
 
+> Blackadder takes out the picture he himself painted earlier.
+
 **Blackadder**
-This is called "War". [SHOWS HIS OWN PAINTING]
+This is called "War".
+
+[SHOWS HIS OWN PAINTING]
+> The painting is not good.
+
 
 **Melchett**
 Damn silly title George. Looks more like a couple of his socks and a stick of pineapple to me.
@@ -779,7 +787,7 @@ Damn silly title George. Looks more like a couple of his socks and a stick of pi
 Ah, permission to speak, Sir?!
 
 **Blackadder**
-Er, I think not actually.
+Er, I think not, actually.
 
 **Melchett**
 Quite right, if what happens when you open your mouth is anything like what happens when you open your paintbox, we'd all be drenched in phlegm. Oh no, this isn't what we're looking for at all, is it Darling?
@@ -1179,17 +1187,9 @@ Well all jolly good fun, Sir. But dash it all, we appear to have missed the big 
 
 **Blackadder**
 Oh damn, so we have. One thing puzzles me Baldrick; how did you manage to get so much custard out of such a small cat?
-               ---------------
-             B L A C K A D D E R              G O E S  F O R T H
-          Captain Edmund Blackadder               ROWAN ATKINSON
-             Private S. Baldrick                TONY ROBINSON
-          General Sir Anthony Cecil              Hogmanay Melchett                 STEPHEN FRY
-          Lieutenant The Honourable        George Colhurst St. Barleigh                 HUGH LAURIE
-            Captain Kevin Darling                TIM McINNERY
-                 Title Music          Composed and Arranged by               HOWARD GOODALL
-                  Played by        The Band of the 3rd Battalion         The Royal Anglian Regiment              (The Pompadours)
-                 Bandmaster              WOI TIM PARKINSON
-          P/BR.  647989  Libotte, J          Vis/E.  110143  Turner, R         Tech/Co. 364007  Massen, D           V/M  420372  Abbott, C         VTE.  614981  Wadsworth, C          Cm/S.  841842  Hoare, J          S/Svr.  733731  Deane, M          Dep/Svr.  713429  Way, N         L/Dr.  988212  Bristow, R         P/Mgr.  323476  Cooper, D        P/Att.  114209  Sharples, V          AFM  529614  Kennedy, J        C/Dgr.  368807  Hardinge, A         M/V Dgr.  82641  Noble, C           Dgr.  404371  Hull, C
+
+[CLOSING CREDITS]
+          Dgr.  404371  Hull, C
           Dir.  232418  Boden, R
           Prod.  597602  Lloyd, J
-           (c) BBC TV MCMLXXXIX
+          (c) BBC TV MCMLXXXIX
