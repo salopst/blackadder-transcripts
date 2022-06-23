@@ -789,8 +789,7 @@ Ah, permission to speak, Sir?!
 **Blackadder**
 Er, I think not, actually.
 
-**Melchett**
-Quite right, if what happens when you open your mouth is anything like what happens when you open your paintbox, we'd all be drenched in phlegm. Oh no, this isn't what we're looking for at all, is it Darling?
+**Melchett** Quite right, if what happens when you open your mouth is anything like what happens when you open your paintbox, we'd all be drenched in phlegm. Oh no, this isn't what we're looking for at all, is it Darling?
 
 **Darling**
 No, Sir.
@@ -799,28 +798,38 @@ No, Sir.
 No, Sir!
 
 **Blackadder**
-There is this, Sir, it's Private Baldrick's, [SHOWS PAINTING] he's called it "My family and other animals".
+There is this, Sir, it's Private Baldrick's
+
+[SHOWS BALDRICK'S PAINTING]
+
+He's called it My *Family and other Animals*.
 
 **Melchett**
 Oh, good Lord no.
 
 **Blackadder**
-Well, I'm afraid that's about it, Sir. Apart from ... this little thing. [SHOW GEORGE'S PAINTING]
+Well, I'm afraid that's about it, Sir. Apart from... this little thing. 
+
+[SHOW GEORGE'S PAINTING]
 
 **Melchett**
 Ah, now, that's more like it!
 
 **Darling**
-Who painted this Blackadder?
+Who painted this, Blackadder?
 
 **Blackadder**
-Well actually it was me.
+Well, actually, it was me.
 
 **George**
 Permission to speak, really quite urgently, Sir!
 
 **Melchett**
-Damn and blast your goggly eyes! Will you stop interrupting, George! Now, this is excellent! [SHAKES BLACKADDER'S HAND] Congratulations man! It's totally inspiring, makes you want to jump over the top and yell "Yah-boo sucks to you, Fritsie".
+Damn and blast your goggly eyes! Will you stop interrupting, George! Now, this is excellent!
+
+[SHAKES BLACKADDER'S HAND]
+
+Congratulations man! It's totally inspiring, makes you want to jump over the top and yell "Yah-boo sucks to you, Fritzy".
 
 **Blackadder**
 Thank you, Sir.
@@ -835,7 +844,11 @@ Of course I'm sure.
 I'm afraid I don't believe you.
 
 **Blackadder**
-How dare you Darling!? [TO MELCHETT] You know I can't let that slur pass, Sir... What possible low, suspicious, slanderous reasons could this "office-boy" have to think that I didn't paint the picture?
+How dare you, Darling!?
+
+[TO MELCHETT]
+
+You know I can't let that slur pass, Sir... What possible low, suspicious, slanderous reasons could this "office-boy" have to think that I didn't paint the picture?
 
 **Darling**
 Well, three reasons as a matter of fact. Firstly: you're in it.
@@ -858,9 +871,15 @@ Denied.
 **Darling**
 And thirdly: it's signed "George".
 
-**Blackadder**[WALKS OVER TO PAINTING, LOOKS CLOSELY AT CORNER] Well spotted. But not signed "George", dedicated "to George", King George. Gentlemen; The King!
+> Blackadder moves casually over to the picture and looks closely at it.
 
-All:            [SNAPPING TO ATTENTION] The King!
+**Blackadder**
+Well spotted. But not signed "George", dedicated "to George", King George. Gentlemen! The King!
+
+**All**
+[SNAPPING TO ATTENTION]
+
+The King!
 
 **Baldrick**
 Where?
@@ -883,9 +902,8 @@ Permission to jolly well speak right now, Sir, otherwise I might just burst like
 
 **Blackadder**
 Later George. Much later.
-               ---------------
 
-[AT HEADQUARTERS.]
+## SCENE 5: STAFF HQ
 
 **Melchett**
 Congratulations on your new appointment, Blackadder.
@@ -894,13 +912,15 @@ Congratulations on your new appointment, Blackadder.
 Thank you, Sir.
 
 **Darling**
-And may I say Blackadder, I'm particularly pleased about it.
+And may I say, Blackadder, I'm particularly pleased about it.
 
 **Blackadder**
 Are you.
 
 **Darling**
-[SMUGLY] Oh yes.
+[SMUGLY]
+
+Oh yes.
 
 **Melchett**
 Now that you are our official war-artist, we can give you the full briefing. The fact is, Blackadder, that the *King and Country* cover story was just a... cover story. We want you, as our top painting bod, to leave the trenches...
@@ -915,25 +935,25 @@ Tonight...
 Suits me.
 
 **Melchett**
-And go out into no-man's-land.
+And go out into No-Man's Land.
 
 **Blackadder**
-No-man's-land.
+No-Man's Land?
 
 **Melchett**
-Yeeeeeees.
+Yeeeeeees...
 
 **Blackadder**
-Not Paris.
+Not Paris?
 
 **Melchett and Darling**
-: Noooooooo.
+Noooooooo.
 
 **Melchett**
 We want you to come back with accurate drawings of the enemy positions.
 
 **Blackadder**
-You want me to sit in no-man's-land, painting pictures of the Germans.
+You want me to sit in No-Man's Land, painting pictures of the Germans.
 
 **Melchett**
 Precisely! Good man!
@@ -942,13 +962,13 @@ Precisely! Good man!
 Well, it's a very attractive proposition, gentlemen, but unfortunately not practical. You see, my medium is light. It'll be pitch dark; I won't be able to see a thing.
 
 **Melchett**
-Ah, hm, that is a point. I tell you what: we'll send up a couple of flares. You'll be lit up like a Christmas tree.
+Ah, hm. That is a point. I tell you what: we'll send up a couple of flares. You'll be lit up like a Christmas tree.
 
 **Blackadder**
-Oh, excellent, excellent, glad I checked.
+Oh, excellent, excellent. Glad I checked.
                ---------------
-
-[BLACKADDER, BALDRICK AND GEORGE CRAWLING ACROSS NO-MAN'S-LAND.]
+## SCENE 6: No-Man's Land
+> Blackadder, George and Baldrick are crawling through very dangerous-looking territory.
 
 **Blackadder**
 All right, total and utter quiet, do you understand? So for instance if any of us crawl over any barbed wire they must on no account goaaAAAAAAAAAAHH!
