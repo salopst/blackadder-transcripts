@@ -17,8 +17,7 @@ I've since found out that— and it should have been bloody obvious that that ww
 @BOOK{Curtis1999,
   title     = "Blackadder",
   subtitle  = "The Whole Damn Dynasty",
-  author    = "Curtis, Richard and Elton, Ben and Atkinson, Rowan and Lloyd,
-               John",
+  author    = "Curtis, Richard and Elton, Ben and Atkinson, Rowan and Lloyd, John"
   publisher = "Penguin Books",
   month     =  nov,
   year      =  1999,
