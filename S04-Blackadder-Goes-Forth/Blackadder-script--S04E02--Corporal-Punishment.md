@@ -18,7 +18,7 @@ You'd like to book a table for three by the window for 9.30 PM, not too near the
 Rather close line there, eh, Sir? That phone system is a shambles no wonder we haven't had any orders!
 
 **Blackadder**
-Oh, on the contrary, George, we've had plenty of orders. We have orders for six meters of Hungarian crushed velvet curtain material, four rock salmon and a ha'pence of chips and a cab for a Mr. Redgrave picking up from 14 Amos Grove, ring top bell.
+Oh, on the contrary, George, we've had plenty of orders. We have orders for six meters of Hungarian crushed velvet curtain material, four rock salmon and a ha'porh of chips and a cab for a Mr. Redgrave picking up from 14 Amos Grove, ring top bell.
 
 **George**
 Rather we don't want those sort of orders; we want orders to death or glory. When are we going to give Fritz a taste of our British spunk?
@@ -41,13 +41,13 @@ Hullo? Hullo, Captain Blackadder, hullo?
 *Schenll! Achenll, Kartoffelkopf*! ...
 
 **Darling**
-I said, there's a terrible line at my end. You are to advance on the enemy at once!
+I said, there's a terrible line at my end. You're to advance on the enemy at once!
 
 > Now Blackadder starts blowing raspberries into the phone, and then begins to sing...
 
 **Blackadder**
 
-Pffft pppfffft ppp pffff... "A wandering minstral, I..." beeelooop ... gale force eight imminent.
+Pffft pppfffft ppp pffff... "A wandering minstrel, I..." beeelooop ... gale force eight imminent.
 
 > And hangs up.
 
@@ -84,7 +84,7 @@ Oh well.
 > Baldrick rushes in, shouting.
 
 **Blackadder**
-Go away George, I'm sure if they want to contact us, they'll find a way.
+Go away George; I'm sure if they want to contact us, they'll find a way.
 
 **Baldrick**
 Pigeon, Sir! Pigeon. There's a pigeon in our trench!
@@ -96,181 +96,234 @@ Ah, now, this'll be it!
 
 > They leave the dug-out and see a large pigeon at the top of the trench.
 
-Yes. It's one of the King's carrier pigeons.
+Yes. It's one of the King's Carrier Pigeons.
 
 **Baldrick**
-No, it isn't, that pigeon couldn't carry the King! Hasn't got a   tray or anything.
+No, it isn't. That pigeon couldn't carry the King! Hasn't got a tray or anything.
 
 **Blackadder**
-Hands, revolver please.
+Lieutenant, revolver please.
+
+> Blackadder takes George's gun.
 
 **George**
 Oh now, Sir, you really shouldn't do this you know!
 
 **Blackadder**
-Come on George, with 50,000 men getting killed a week who's going to miss a pigeon?  [Shoots the pigeon dead]
+Come on, George. With 50,000 men getting killed a week who's going to miss a pigeon?
+
+> Blackadder shoots the pigeon. Feathers fly.
 
 **George**
 Well, not you, obviously, Sir.
 
 **Blackadder**
-In any case, its's scarcely a court martial offence. Get plucking, Baldrick.
+In any case, it's scarcely a court-martial offence. Get plucking, Baldrick.
 
 **Baldrick**
-Alright, Sir. Look, it's got a little ring 'round it's leg, there's   a novelity!
+Alright, Sir. Look, it's got a little ring 'round it's leg, there's  a novelty!
 
 **George**
-Oh really, is there a paper hat as well?
+Oh, really? Is there a paper hat as well?
 
 **Baldrick**
 No, but there's a joke. Read it out, Sir.
 
 **George**
-It's a bit charred. Something something at once..PS, due to communi- cation crisis, the shooting of carrier pigeons is now a court-martial offence. I don't see what's so funny about that, Sir.
+It's a bit charred. "Something something at once... PS, due to communication crisis, the shooting of carrier pigeons is now a court-martial offence". I don't see what's so funny about that, Sir.
 
 **Blackadder**
-That's not funny, it's deadly serious, we're in trouble. So, I shall eat the evidence for lunch and if anyone asks you any questions at all, we didn't receive any messages and we definitely did not shoot this plump breasted pigeon.
+That's not funny, it's deadly serious. We're in trouble— so, I shall eat the evidence for lunch. And if anyone asks you any questions at all, we didn't receive any messages and we definitely did *not* shoot this delicious plump-breasted pigeon.
 
-[At BA's quarters...Edmund just had the pigeon for lunch.]
+## SCENE 2: THE DUG-OUT
+
+> Blackadder has just finished eating the pigeon.
 
 **Blackadder**
-Umm..delicious.
+Mmmm. Delicious.
 
-[Enter Melchett and Darling]
+> Suddenly from outside...
 
 **Melechett**
 Eahy, Blackadder!
 
 **Darling**
-Attention!
+'Ten Shun!
+
+> Blackadder and Baldrick stand to attention. Melchett and Darling sweep in.
 
 **Melechett**
 And why, Captain, are you not advancing across No Man's Land?
 
 **Blackadder**
-Well, Sir, call me a bluffo traditionalist, but I was always taught to wait for the order to attack before attacking.
+Well, Sir, call me a bluff old traditionalist, but I was always taught to wait for the order to attack before attacking.
 
 **Melechett**
-Are you trying to tell me you haven't received any orders? What the   hell are you playing at, Darling?
+Are you trying to tell me you haven't received any orders? What the hell are you playing at, Darling?
+
 **Darling**
-That's a flagrant lie, Sir. I spoke to Blackadder less than an hour  ago.
+That's a blatant lie, Sir. I spoke to Blackadder less than an hour  ago.
 
 **Blackadder**
-Yes you did. To tell me some gobbledygook about having a lion up your bottom.
+Yes, you did. To tell me some gobbledygook about having a lion up your bottom.
 
 **Melechett**
-Umm...I thought it's the old communications problem again. Stand easy.   Action on this is imperative, take that down, Darling.
+Umm...I thought it's the old communications problem again. Stand easy!
+
+Action on this is imperative, take that down, Darling.
+
+> Darling unwillingly takes it down in his notebook.
 
 **Darling**
-Yes.   use it more often in conversation.
+Yes, Sir.
+
+**Melchett**
+And make a note of the word 'gobbledegook'— I like it— I want to use it more often in conversation.
 
 **Darling**
 I must say, Sir, I find this all very unlikely. Not only did I tele-  phone Blackadder, but as you'll recall, we sent him a telegram and  a carrier pigeon.
 
 **Blackadder**
+[IN MOCK ASTONISHMENT]
+
 Did you?
 
 **Darling**
 Are you telling us you haven't had a pigeon, Blackadder?
 
+> Blackadder eyes his plate nervously.
+
 **Blackadder**
-Ohaaahhh!   Jim", my only true love who's been with me since I was a nipper!   And to business, I'm giving you your order to advance now. Syncronise   watches gentlemen. Private, what is the time?
+Err...
+
+> He deftly pulls a napkin over the carcass.
+
+**Melchett**
+Come on, you must have done . I sent our top bird, Speckled Jim. My only true love, who's been with me since I was a nipper!
+
+> He swiftly returns to business matters...
+
+And to business. I'm giving you your order to advance now. Syncronize watches, gentlemen. Private, what is the time?
 
 **Baldrick**
-We didn't receive any messages and Captain Blackadder definitely did   not shoot the delicious plump breasted pigeon, Sir.
+We didn't receive any messages, and Captain Blackadder definitely did not shoot this delicious plump-breasted pigeon, Sir.
+
+> Melchett roars back at him.
 
 **Melechett**
-WHAT???????
+WHAT???
 
 **Blackadder**
-You want to be cremated, Baldrick or buried at sea?
+You want to be cremated, Baldrick, or buried at sea?
 
 **Baldrick**
-[Thinking it over] Umm....
+[Thinking it over]
+Ummmmmm....
+
+> At which moment George enters, humming.
 
 **Darling**
 Lieutenant?
 
 **George**
-Sir.
+Sir!
 
 **Darling**
 Do you mind answering a couple of questions?
 
 **George**
-Not at all, Sir. We didn't get any messages and Blackadder definitely did not shoot this delicious plump breasted pigeon.
+Not at all, Sir. We didn't get any messages and Captain Blackadder definitely did not shoot this delicious plump breasted pigeon.
 
 **Blackadder**
-Good.
+Thanks, George.
 
 **Darling**
-And look, Sir, pigeon feathers. White feathers very apt, eh Blackadder?
+And look, Sir. Pigeon feathers! White feathers! Very apt, eh, Blackadder?
+
+> Melchett takes the feathers Darling has found and examines them.
 
 **Melechett**
 White feathers?
 
 **Baldrick**
-Oh no, Sir, that's gobbleijuke! They're not white, they're sort of   speckly!
+Oh no, Sir, that's gobble a duke! They're not white, they're sort of speckly!
 
 **Melechett**
-[Shocked] Speckly?! AAHHHHHHHH! YOU SHOT MY SPECKLED JIM???
+[Shocked]
+Speckly?! AAHHHHHHHH! YOU SHOT MY SPECKLED JIM???
 
 **Darling**
-You're for it now, Blackadder. Quite frankly, Sir, I've suspected this  for some time. Quite clearly, Captain Blackadder has been disobeying  orders with a breathtaking impertinence.
+You're for it now, Blackadder. Quite frankly, Sir, I've suspected this for some time. Quite clearly, Captain Blackadder has been disobeying orders with a breathtaking impertinence.
 
 **Melechett**
-I don't care if he's been rogering the Duke of York with a prize-   winning leak!  He shot my pigeon! [Screams] AAAHH  AHHHH OOOHHHH!
+I don't care if he's been rogering the Duke of York with a prize-winning leak! He shot my pigeon!
+
+[Screams]
+
+AAAHH! AHHHH! OOOHHHH!
+
+> Darling holds back Melchett, who has gone mad and is trying to whip Captain Blackadder.
 
 **Darling**
-Take it easy. I think we should do this by the book, Sir.
+Easy, Sir. Easy. Take it easy. I think we should do this by the book, Sir.
 
 **Melechett**
-Yes, yes, you're right, of course. I'm sorry. Attention!
+Yes, yes, you're right, of course. I'm sorry.
 
 **Darling**
-[Drums are heard in the background] Captain Blackadder, as of this  moment you may consider yourself under arrest. You know what the  penalty is for disobeying orders, Blackadder?
+Dug-out, Ten Shun!
+
+**Darling**
+[DRUMS ARE HEARD IN THE BACKGROUND]
+
+Captain Blackadder, as of this moment you may consider yourself under arrest. You know what the penalty is for disobeying orders, Blackadder?
 
 **Blackadder**
-Umm..court-martial, followed by immediate cessation of chocolate rations?
+Umm.. court-martial, followed by immediate cessation of chocolate rations?
 
 **Darling**
-No, court-martial followed by immediate death by firing squad.
+No. Court-martial followed by immediate death by firing squad.
 
 **Blackadder**
 Oh, so I got it half right.
 
-[At the cell]
+## SCENE 3: A CELL IN THE MILITARY PRISON
+
+> A small cell, bars on the window. Blackadder sits reading. Perkins the jailor enters. He is a really friendly love.
 
 **Perkins**
-[Edmund's guard]
-Sadder than a happy hour then, Sir? Wave all our  last goodbyes.
+All settled in and happy then, are we, Sir? Written all our last goodbyes?
 
 **Blackadder**
 Oh, no need for that, Perkins, I'll just dash off a couple of notes, one asking for a sponge bag, and the other sending for my lawyer.
 
 **Perkins**
-Oh, your lawyer now, yes, Sir.  Don't you think that might be a bit  of a waste of money, Sir.
+Oh, your lawyer, yes, Sir. Now, don't you think that might be a bit of a waste of money, Sir.
 
 **Blackadder**
-Not when he's the finest mind in English legal history.  Ever heard of Bob Mattingburg?
+Not when he's the finest mind in English legal history. Ever heard of Bob Massingbird?
 
 **Perkins**
-Oh, yes indeed, Sir!  A most gifted gentleman!
+Oh, yes indeed, Sir! A most gifted gentleman!
 
 **Blackadder**
-I remember Mattingburg's most famous case, the case of the bloody knife. A man was found next to a murdured body, he had the knife in his hand, thirteen witnesses that seen him stab the victim, when the police arrived he said, "I'm glad I killed the bastard."  Mattingburg not only got him off, but he got him knighted in the New Year's Honors list, and the relatives of the victim had to pay to have the blood washed out of his jacket.
+Quite. I remember Massingbird's most famous case— the Case of the Bloody Knife. A man was found next to a murdured body. He had the knife in his hand, thirteen witnesses had seen him stab the victim, and when the police arrived he said, "I'm glad I killed the bastard."  Massingbird not only got him off, but he got him knighted in the New Year's Honors list, and the relatives of the victim had to pay to have the blood washed out of his jacket.
 
 **Perkins**
-There is a job under the prosecution involved, Sir.
+I hear he's a dab hand at the prosecution as well, Sir.
 
 **Blackadder**
 Yes, well, look at Oscar Wilde.
 
 **Perkins**
-Oh, butch, Oscar.
+Old "Butch" Oscar.
 
 **Blackadder**
-A big, bearded, bonking, butch Oscar.  The terror of the ladies.  114 illegitamate children, world heavyweight boxing champion, and author of the best-selling phamplet, "Why I Like To Do It With Girls". Mattingburg had him sent down for being a whoopsie. [Enter Baldrick] Ah, Baldrick. Anything from Mattingburg yet?
+Exactly. Big, bearded, bonking, butch Oscar. The terror of the ladies. 114 illegitamate children, world heavyweight boxing champion, and author of the best-selling phamplet, "Why I Like to Do It With Girls". And Massingbird had him sent down for being a whoopsy.
+
+> There is a knock at the door— Perkins goes to answer. Baldrick enters and Perkins leaves.
+
+Ah, Baldrick. Anything from Massingbird yet?
 
 **Baldrick**
 Yes, Sir.  It just arrived, Sir.
@@ -279,19 +332,19 @@ Yes, Sir.  It just arrived, Sir.
 What is it?
 
 **Baldrick**
-Sponge bag, Sir.
+A sponge bag, Sir.
 
 **Blackadder**
 A sponge bag.
 
 **Blackadder**
-Baldrick, I gave you two notes.  You sent the note asking for a sponge bag to the finest mind in English legal history.
+Baldrick, I gave you two notes. You sent the note asking for a sponge bag to the finest mind in English legal history.
 
 **Baldrick**
 Certianly did, Sir!
 
 **Blackadder**
-And you sent the note requesting legal representation to...
+And you sent the note requesting legal representation to...?
 
 [Enter George]
 
@@ -301,46 +354,70 @@ Well, tally-ho, with a bing and a bong and a buzz-buzz-buzz! [THUMP!]
 **Blackadder**
 [Digustingly, as we've all heard before] Oh God!
 
+> George enters in high spirits.
+
 **George**
-I'll tell you, apart from all, Sir, that I am deeply, deeply honored.
+Well, tally-ho! With a bing and a bong and a buzz, buzz, buzz!
 
 **Blackadder**
-Baldrick, I'll deal you later.  Am I to understand that you are going to represnt me at the court-martial?
+Oh, God!
+
+**George**
+May I say first of all, Sir, that I am deeply, deeply honored.
+
+**Blackadder**
+Baldrick, I'll deal you later. Am I to understand that you are going to represent me at the court-martial?
+
+> Baldrick leaves before this important briefing.
 
 **George**
 Absolutly, Sir.  Well, it's a sort of family tradition, really.  My uncle's a lawyer, you know.
 
 **Blackadder**
-Your uncle's a lawyer, but you're not.
+Your uncle's a lawyer... but you're not?
 
 **George**
-Oh, good lord, no.  I'm absolute duffer at this sort of thing.  In school the basing society, I was voted the boy least likley to complete a coherent...um...an oops...yes, anyway, my dear old friend, its an honor to serve.
+Oh, good Lord, no! I'm absolute duffer at this sort of thing. In school the debating society, I was voted the boy least likley to complete a coherent...umm...
 
 **Blackadder**
-George, I'm in trouble here. I need to construct thats as watertight as a mermaid's brassiere.  I'm not sure your particular brand of mindless optimism is going to contribute much to the proceedings.
+Sentence?
 
 **George**
-Well, that's a shame, Sir, becarse I was planning on playing the mindless optimisim card very strongly.
+That's it, yes! But anyway, my dear old friend, it's an honour to serve.
+
+**Blackadder**
+George, I'm in trouble here. I need to construct a case that's as watertight as a mermaid's brassiere.  I'm not sure your particular brand of mindless optimism is going to contribute much to the proceedings.
+
+**George**
+Well, that's a shame, Sir, because I was planning on playing the mindless optimisim card really strongly during this trial.
 
 **Blackadder**
 I beg your pardon?
 
 **George**
-Yes, I've already planned my closing address based on that very thing. Oh, go on, let him off, your honor, please!  It's a lovely day.  Pretty clouds, trees, birds, etc.  I rest my case.
+Yes, I've already planned my closing address based on that very thing.
+
+> He takes out paper and grandly prepares to read.
+
+"Oh, go on, let him off, your honour, please! It's a lovely day. Pretty clouds, trees, birds, etc.  I rest my case."
 
 **Blackadder**
-So, council, with that summing up in mind, what do you think my chances are?
+So, Counsel, with that summing up in mind, what do you think my chances are?
 
 **George**
-Well, not all that good I'm afraid, as far as I can tell you're as guilty as a puppy sitting next to a pile of poo.
+Well, not all that good I'm afraid. As far as I can tell you're as guilty as a puppy sitting next to a pile of poo.
 
 **Blackadder**
-Ah.
+Charming.
 
-[In the court room; Edmund's trial is taking place]
+### SCENE 4: MELCHETT's HQ
+
+> Melchett's chamber has been transformed into a court of law. A clerk of the court is getting the judge's papers ready.
+>
+> Blackadder is standing between two guards. George charges in afer him, in a wig and gown. He rushes forward to speak.
 
 **George**
-[Walking in] Crikey! So sorry I'm late, my luv.
+Crikey! So sorry I'm late, m'lord.
 
 A voice: 'allo.
 
