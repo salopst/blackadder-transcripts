@@ -782,7 +782,7 @@ RRROOOAAAAHHHHHHhhh...
 [GLANCES AT HIS SPEECH] "Unaccustomed as I am to public speaking..."
 
 **Keanrick**
-No, no, no, sirem no. Alas, I fear you mew it like a frightened tree. And may I see the speech?
+No, no, no, Sirem no. Alas, I fear you mew it like a frightened tree. And may I see the speech?
 
 [THE ACTORS READ, MUTTER TOGETHER WIT RIDICULING LAUGH.]
 

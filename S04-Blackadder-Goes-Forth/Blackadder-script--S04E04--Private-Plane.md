@@ -1273,20 +1273,7 @@ Certainly not!
 Thank you, Sir.
 
 **Melchett**
-Baaaaaa!
-           Captain Edmund Blackadder                ROWAN ATKINSON
-             Private S. Baldrick                TONY ROBINSON
-           General Sir Anthony Cecil               Hogmanay **Melchett**
-         STEPHEN FRY
-           Lieutenant the Honourable         George Colthurst St. Barleigh                  HUGH LAURIE
-             Captain Kevin Darling                 TIM McINNERNY
-               Squadron Commander                 Lord Flasheart                   RIK MAYALL
-              Baron von Richthoven                ADRIAN EDMONDSON
-             Lieutenant von Gerhardt                 HUGO E. BLACK
-               Driver Parkhurst              GABRIELLE GLAISTER
-                 Title Music           Composed and Arranged by                HOWARD GOODALL
-                  Played by        The Band of the 3rd Battalion         The Royal Anglian Regiment              (The Pompadours)
-                 Bandmaster             WOI TIM PARKINSON
+Baaaaaa!    Captain Edmund Blackadder                ROWAN ATKINSON      Private S. Baldrick                TONY ROBINSON    General Sir Anthony Cecil               Hogmanay **Melchett**  STEPHEN FRY    Lieutenant the Honourable         George Colthurst St. Barleigh                  HUGH LAURIE      Captain Kevin Darling                 TIM McINNERNY        Squadron Commander                 Lord Flasheart                   RIK MAYALL       Baron von Richthoven                ADRIAN EDMONDSON      Lieutenant von Gerhardt                 HUGO E. BLACK        Driver Parkhurst              GABRIELLE GLAISTER          Title Music           Composed and Arranged by                HOWARD GOODALL           Played by        The Band of the 3rd Battalion         The Royal Anglian Regiment              (The Pompadours)          Bandmaster             WOI TIM PARKINSON
        P/Br. 647989 Libotte, J
        Vis/E. 110143 Turner, R
        Tech/Co. 364007 Chislett, M

@@ -187,7 +187,7 @@ Dem that swine!
 I'm sorry, Sir.  I was merely pointing out that sneaking aristocrats out from under the noses of French revolutionaries is about as difficult as putting on a hat.
 
 **Topper**:
-Sink me, sir!  This is treason!  The Scarlet Pimpernel's a hero, and the revolution is orchestrated by a ruthless band of highly organised killers, dem them!
+Sink me, Sir!  This is treason!  The Scarlet Pimpernel's a hero, and the revolution is orchestrated by a ruthless band of highly organised killers, dem them!
 
 **Smedley**:
 Dem those organised killers!
@@ -330,7 +330,8 @@ Thank you.  [TO PRINCE] You see, the ancient Greeks, Sir, wrote in legend of a t
 **Edmund**:
 We are told that, when the box was opened, the whole world turned to darkness because of Pandora's fatal curiosity.
 
-[TO BALDRICK] I charge you now, Baldrick: for the good of all mankind, never allow curiosity to lead you to open your trousers.  Nothing of interest lies therein.
+[TO BALDRICK] I charge you now, **Baldrick**
+for the good of all mankind, never allow curiosity to lead you to open your trousers.  Nothing of interest lies therein.
 
 [TO PRINCE] However, Your Highness, it is trousers exactly like these that *you* will have to wear if we are to pass safely into France.
 
@@ -400,13 +401,15 @@ Of course we're not going to France -- it's incredibly dangerous there!
 Well, how are you going to win your bet?
 
 **Edmund**:
-As usual, Baldrick: by the use of the large thing between my ears.
+As usual, **Baldrick**
+by the use of the large thing between my ears.
 
 **Baldrick**:
 Oh, your nose...
 
 **Edmund**:
-No, Baldrick: my brain.  All we do is lie low here for a week, then go to Mrs Miggins's, pick up any old French aristocrat, drag him through a puddle, take him to the ball, and claim our thousand guineas.
+No, **Baldrick**
+my brain.  All we do is lie low here for a week, then go to Mrs Miggins's, pick up any old French aristocrat, drag him through a puddle, take him to the ball, and claim our thousand guineas.
 
 **Baldrick**:
 Well, what if the prince finds us here?
@@ -800,7 +803,8 @@ You still are little, Baldrick.
 Yeah, well, when I was even littler, see, we used to live in this haunted hovel.  Every night, my family were troubled by a visitation from this disgusting ghoul.  It was terrible. First there was this unholy smell, then this tiny, clammy, hairy creature would materialise in the bed between them. Fortunately, I could never see it, myself.
 
 **Edmund**:
-Yes. Tell me, Baldrick: when you left home, did this repulsive entity mysteriously disappear?
+Yes. Tell me, **Baldrick**
+when you left home, did this repulsive entity mysteriously disappear?
 
 **Baldrick**:
 That very day.

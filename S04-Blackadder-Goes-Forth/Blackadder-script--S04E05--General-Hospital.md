@@ -9,94 +9,93 @@ General Hospital
 (George, Edmund and Baldrick are in their room in the trenches)
 
 **George**
-I spy with my little eye (he looks behind his shoulder and sees a
-        mug) something beginning with `M'.
+I spy with my little eye (he looks behind his shoulder and sees a mug) something beginning with `M'.
 
-Baldrick: Erm...
+**Baldrick**
+Erm...
 
 **George**
 (encouraging) MMM...
 
-Baldrick: Erm...
+**Baldrick**
+Erm...
 
 **George**
-(encouraging) MMM... (he bobs his head down to within inches of the
-        mug a few times)
+(encouraging) MMM... (he bobs his head down to within inches of the mug a few times)
 
-Baldrick: Mmm...
-
-        (this carries on for a while)
+**Baldrick**
+Mmm...
+ (this carries on for a while)
 
 **George**
 MMMuh... (he picks up the mug and holds it in front of him)
 
-Baldrick: Mmm...
+**Baldrick**
+Mmm...
 
 **Blackadder**
-(wishing he could read his book in peace; can't stand this carrying
-        on any longer; shouts) MUG!!!
+(wishing he could read his book in peace; can't stand this carrying on any longer; shouts) MUG!!!
 
 **George**
-Oh, I say, well done, sir. Your turn.
+Oh, I say, well done, Sir. Your turn.
 
 **Blackadder**
 I spy with my bored little eye something beginning with `T'.
 
-Baldrick: Breakfast!
+**Baldrick**
+Breakfast!
 
 **Blackadder**
 What?
 
-Baldrick: My breakfast always begins with tea, and I have a little sausage,
-          and a egg with some little soldiers.
+**Baldrick**
+My breakfast always begins with tea, and I have a little sausage,   and a egg with some little soldiers.
 
 **Blackadder**
 Baldrick, when I said it begins with `T', I was talking about a letter.
 
-Baldrick: Nah, it never begins with a letter; the postman don't come 'til
-          10.30.
+**Baldrick**
+Nah, it never begins with a letter; the postman don't come 'til   10.30.
 
 **Blackadder**
 I can't go on with this. (stands) George, take over.
 
 **George**
-All right, sir. Erm, I spy with my litle eye something beginning
-        with `R'.
+All right, Sir. Erm, I spy with my litle eye something beginning with `R'.
 
-Baldrick: (raises his arm, even though he's the only one playing now) Army!
+**Baldrick**
+(raises his arm, even though he's the only one playing now) Army!
 
 **Blackadder**
-For God's sake, Baldrick! `Army' starts with an `A'. He's looking for
-        something that starts with an `R'. RRRrrrrr!
+For God's sake, Baldrick! `Army' starts with an `A'. He's looking for something that starts with an `R'. RRRrrrrr!
 
-Baldrick: Motorbike!
+**Baldrick**
+Motorbike!
 
 **Blackadder**
 What?
 
-Baldrick: A motorbike starts with a `RRRRRrrrrrrrrrm! RRRRRRrrrrrrrrrr--'
+**Baldrick**
+A motorbike starts with a `RRRRRrrrrrrrrrm! RRRRRRrrrrrrrrrr--'
 
 **Blackadder**
-All right, right, right, right. My turn again. What begins with `Come
-        here' and ends with `Ow'?
+All right, right, right, right. My turn again. What begins with `Come here' and ends with `Ow'?
 
-Baldrick: I don't know.
+**Baldrick**
+I don't know.
 
 **Blackadder**
 Come here.
+ (Baldrick moves closer to Edmund; Edmund punches Baldrick in the face)
 
-        (Baldrick moves closer to Edmund; Edmund punches Baldrick in the face)
-
-Baldrick: Ow! (falls to the ground)
+**Baldrick**
+Ow! (falls to the ground)
 
 **Blackadder**
 Well done.
 
 **George**
-No (laughs), I don't think you've quite got the hang of this
-        game, to be honest, sir. I tell you what, let's try another one.
-        Erm, I hear with my little ear, er, something beginning with
-        `B'.
+No (laughs), I don't think you've quite got the hang of this game, to be honest, Sir. I tell you what, let's try another one. Erm, I hear with my little ear, er, something beginning with `B'.
 
 **Blackadder**
 What?
@@ -109,13 +108,11 @@ I can't hear a bomb.
 
 **George**
 Listen very carefully.
-
-        (a bomb approaching whistle is heard)
+ (a bomb approaching whistle is heard)
 
 **Blackadder**
 Ah yes.
-
-        (The bomb explodes)
+ (The bomb explodes)
 
 
 (in hospital; George is wounded from that bomb and is talking to Nurse
@@ -127,16 +124,12 @@ Finished.
 Mary: Come on, then.
 
 **George**
-All right, and then you can tell me what you think, but be honest,
-        now.
+All right, and then you can tell me what you think, but be honest, now.
 
 Mary: (giggly) I will!
 
 **George**
-All right, then. (reads) "Dear Uncle H., how are you?" (Nurse laughs)
-        Yeah, it's good isn't it? Erm, "It's beastly rotten luck being laid
-        up here, but everyone's very nice, and at least now I can write to
-        you every day." Oh, ahem, then I put in that silly bit about, er...
+All right, then. (reads) "Dear Uncle H., how are you?" (Nurse laughs) Yeah, it's good isn't it? Erm, "It's beastly rotten luck being laid up here, but everyone's very nice, and at least now I can write to you every day." Oh, ahem, then I put in that silly bit about, er...
 
 Mary: What? What?
 
@@ -146,24 +139,16 @@ No, it's, er...
 Mary: Oh, come on, you can tell me.
 
 **George**
-"And the nurse is an absolute peach." (buries his face in the letter,
-        embarrassed) Anyway, "After the explosion, Captain Blackadder was
-        marvellous. He joked and joked. `You lucky lucky lucky bastard!' he
-        cried. Then he lay on his back, stuck his foot over the top of the
-        trench, and shouted, `Over here, Fritz! What about me? What about
-        me?' "
+"And the nurse is an absolute peach." (buries his face in the letter, embarrassed) Anyway, "After the explosion, Captain Blackadder was marvellous. He joked and joked. `You lucky lucky lucky bastard!' he cried. Then he lay on his back, stuck his foot over the top of the trench, and shouted, `Over here, Fritz! What about me? What about me?' "
 
 Mary: Well, Captain Blacky does indeed sound a most witty and courageous chap.
 
 **George**
-Yes, and he's very amusing and brave, as well. Not to mention he's as
-        clever as a chap with three heads!
-
+Yes, and he's very amusing and brave, as well. Not to mention he's as clever as a chap with three heads! 
         (Mary stands, ruffles George's hair and fluffs his pillows)
 
 **George**
-Thanks ever so much. You really are terribly kind, as well as being
-        dash pretty to boot.
+Thanks ever so much. You really are terribly kind, as well as being dash pretty to boot.
 
 Mary: (having retrieved a teddy bear from behind the pillows) Oh dear.
       A fluffy pillow and a big cheery smile is the least my lovely boyses
@@ -173,9 +158,7 @@ Mary: (having retrieved a teddy bear from behind the pillows) Oh dear.
       do we?
 
 **George**
-Absolutely not, no. It'll be so jolly to see Baldrick and the cap
-        again. They'll have been worried sick about me, you know.
-
+Absolutely not, no. It'll be so jolly to see Baldrick and the cap again. They'll have been worried sick about me, you know. 
         (Edmund and Baldrick enter)
 
 **Blackadder**
@@ -184,24 +167,20 @@ All right, where is the malingering git?
 **George**
 Hello, Cap! Pip pip, Balders! Here I lie.
 
-Baldrick: Nice to see the lieutenant looking so well, sir.
+**Baldrick**
+Nice to see the lieutenant looking so well, Sir.
 
 **Blackadder**
 Of course he's looking well -- there's nothing wrong with him.
 
 **George**
-Pff! (to Mary) Didn't I tell you the captain was a super (cope? [as
-        a made-up noun form of `copesetic'?])!
+Pff! (to Mary) Didn't I tell you the captain was a super (cope? [as a made-up noun form of `copesetic'?])!
 
 Mary: (bubbly) You did! (stands) Well, Captain, you are indeed fortunate to
       have a loyal friend like darling Georgy.
 
 **Blackadder**
-Mm, I think you might be under a slight misapprehension here, Nurse.
-        I lost closer friends than `Darling Georgy' the last time I was
-        deloused. Now, if you will excuse me, I've got better things to do
-        than exchange pleasantries with a wet blanket. Would you get out?
-
+Mm, I think you might be under a slight misapprehension here, Nurse. I lost closer friends than `Darling Georgy' the last time I was deloused. Now, if you will excuse me, I've got better things to do than exchange pleasantries with a wet blanket. Would you get out? 
         (Mary is agape)
 
 **Blackadder**
@@ -216,29 +195,22 @@ Right, porkface, where's the grub? (sits in bedside chair)
 Pardon?
 
 **Blackadder**
-Come on, the moment that collection of inbred mutants you call your
-        relatives heard you were sick, they'll have sent you a hamper the
-        size of Westminster Abbey.
+Come on, the moment that collection of inbred mutants you call your relatives heard you were sick, they'll have sent you a hamper the size of Westminster Abbey.
 
 **George**
 My family is not inbred!
 
 **Blackadder**
-Come on, somewhere outside (Saffon-Waldon?) there's an uncle who's
-        seven feet tall with no chin and an Adam's apple that makes him
-        look as though he's constantly trying to swallow a ballcock.
+Come on, somewhere outside (Saffon-Waldon?) there's an uncle who's seven feet tall with no chin and an Adam's apple that makes him look as though he's constantly trying to swallow a ballcock.
 
 **George**
-I have not got any uncles like that! Anyway, he lives in
-        (Walton-on-the-Naise?).
+I have not got any uncles like that! Anyway, he lives in (Walton-on-the-Naise?).
 
 **Blackadder**
 Well, exactly. Now, where's the tuck?
 
 **George**
-Well, there were one or two things, yes. There was, er, a potted
-        turkey, a (??) jelly, three tinned sheep, and, er, twelve hundred
-        chocolates. But, in my weakened state...
+Well, there were one or two things, yes. There was, er, a potted turkey, a (??) jelly, three tinned sheep, and, er, twelve hundred chocolates. But, in my weakened state...
 
 **Blackadder**
 Yes?
@@ -250,28 +222,23 @@ Yes?
 What?
 
 **George**
-Well, Nurse Mary nibbled a trotter or two, but... Oh, Cap, she's such
-        a wonderful girl. She helps me with all my letters, she can do all the
-        German spelling and she's terribly good at punctuation.
+Well, Nurse Mary nibbled a trotter or two, but... Oh, Cap, she's such a wonderful girl. She helps me with all my letters, she can do all the German spelling and she's terribly good at punctuation.
 
 **Blackadder**
-I don't care if she can sing `I May Be a Tiny Chimney Sweep, But I've
-        Got an Enormous Brush'. Come on, Baldrick -- the only thing we're
-        going to get for free around here is dysentery.
+I don't care if she can sing `I May Be a Tiny Chimney Sweep, But I've Got an Enormous Brush'. Come on, Baldrick -- the only thing we're going to get for free around here is dysentery.
 
-Baldrick: (softly) But, sir, I haven't given Lieutenant George my bunch of
-          flowers yet.
+**Baldrick**
+(softly) But, Sir, I haven't given Lieutenant George my bunch of   flowers yet.
 
 **Blackadder**
 Alright, hurry up, hurry up.
 
-Baldrick: Here you are, sir, I got you these. (holds up some flower stems, sans
-          the actual flowers) Unfortunately, they've had their heads shot off.
+**Baldrick**
+Here you are, Sir, I got you these. (holds up some flower stems, sans   the actual flowers) Unfortunately, they've had their heads shot off.
 
 **Blackadder**
 Whereas (??) say it with flowers, Baldrick says it with stalks.
-
-        (Mary enters during that line)
+ (Mary enters during that line)
 
 Mary: Well, Captain, I'm afraid you'll have to leave us now.
 
@@ -284,27 +251,23 @@ Mary: Yes. You must report to General Melchett immediately.
 Oh great. Yet another tempting opportunity for suicide beckons.
 
 **George**
-Gosh, I wish I could come with you, you know, sir.
+Gosh, I wish I could come with you, you know, Sir.
 
 Mary: Oh no, you must take care, my brave hero. (puts hand on his forehead)
 
 **Blackadder**
-`Brave hero', Nurse? I was more wounded the last time I clipped my
-        toenails.
+`Brave hero', Nurse? I was more wounded the last time I clipped my toenails.
 
 Mary: (to George) Take no notice of him.
 
 **Blackadder**
-(in a sarcastically sympathetic voice) Yes, pay no attention to the
-        nasty man.
+(in a sarcastically sympathetic voice) Yes, pay no attention to the nasty man.
 
 Mary: Look, If I can't give my brave boys a kind word and a big smile, what
       can I give them?
 
 **Blackadder**
-Well, one or two ideas do suggest themselves, but you'd probably
-        think they were unhygenic.
-
+Well, one or two ideas do suggest themselves, but you'd probably think they were unhygenic. 
         (Mary leaves in huff, while another patient, Smith, limps in)
 
 **Blackadder**
@@ -313,9 +276,7 @@ Come on, Baldrick. (turns to Smith) Hello, what's your name?
 Smith: (with German accent) My name is Mr Smith.
 
 **Blackadder**
-I'm sorry that you've been landed opposite to such a total git, Smith.
-        It's bad enough to be wounded without having to share a ward with
-        Bananabrain.
+I'm sorry that you've been landed opposite to such a total git, Smith. It's bad enough to be wounded without having to share a ward with Bananabrain.
 
 Smith: Danke shoen, danke shoen; ich bin (gans?) comfortable. (??)
 
@@ -324,33 +285,18 @@ Smith: Danke shoen, danke shoen; ich bin (gans?) comfortable. (??)
 
 
 (in Melchett's office)
-
-        (knock at door)
+ (knock at door)
 
 **Melechett**
 Enter.
-
-        (Edmund comes in, but finds the room apparently empty)
+ (Edmund comes in, but finds the room apparently empty)
 
 **Blackadder**
 (puts his hat down on the desk corner) Hello?
-
-        (The camera view changes to just behind the other side of the desk.
-         It's the view of a person. Edmund turns round and the view ducks
-         completely behind the desk for a moment before peeking up again.
-         Across the room, the legs behind a large map include human legs in
-         uniform. Edmund approaches the map. The person through whose eyes
-         we're witnessing this comes out from behind the desk and follows
-         Edmund across the room, and starts to breathe heavily. Edmund sees a
-         panel in the map and slides it open, revealing General Melchett's
-         face. Just then, our eyes' owner, Captain Darling, jumps Edmund
-         from behind. The camera view changes. Darling is holding his
-         revolver as he forces Edmund to the fireplace, where a fire is
-         burning.)
+ (The camera view changes to just behind the other side of the desk.  It's the view of a person. Edmund turns round and the view ducks  completely behind the desk for a moment before peeking up again.  Across the room, the legs behind a large map include human legs in  uniform. Edmund approaches the map. The person through whose eyes  we're witnessing this comes out from behind the desk and follows  Edmund across the room, and starts to breathe heavily. Edmund sees a  panel in the map and slides it open, revealing General Melchett's  face. Just then, our eyes' owner, Captain Darling, jumps Edmund  from behind. The camera view changes. Darling is holding his  revolver as he forces Edmund to the fireplace, where a fire is  burning.)
 
 **Darling**
-Right! Spread 'em! (he frisks Edmund, taking away his gun; he speaks
-         to Melchett) Right, he's clear, sir.
+Right! Spread 'em! (he frisks Edmund, taking away his gun; he speaks  to Melchett) Right, he's clear, Sir.
 
 **Melechett**
 Beah!
@@ -365,12 +311,10 @@ Security, Blackadder.
 Security?
 
 **Melechett**
-(coming out from behind the map) `Security' isn't a dirty word,
-          Blackadder. `Crevice' is a dirty word, but `security' isn't.
+(coming out from behind the map) `Security' isn't a dirty word,   Blackadder. `Crevice' is a dirty word, but `security' isn't.
 
 **Blackadder**
-So, in the name of security, sir, everyone who enters the room has
-        to have his bottom fondled by this drooling pervert.
+So, in the name of security, Sir, everyone who enters the room has to have his bottom fondled by this drooling pervert.
 
 **Darling**
 Only doing my job, Blackadder.
@@ -385,9 +329,7 @@ Now there's another dirty word: `job'!
 Sir, is there something the matter?
 
 **Melechett**
-You're damn right there is something the matter. (heads for desk)
-          Something sinister and something grotesque. And what's worse is that
-          it's going on right here under my very nose. (sits behind desk)
+You're damn right there is something the matter. (heads for desk)   Something sinister and something grotesque. And what's worse is that   it's going on right here under my very nose. (sits behind desk)
 
 **Blackadder**
 (protesting) Sir, your moustache is lovely...
@@ -399,42 +341,31 @@ What the general means, Blackadder, is: There's a leak.
 Now `leak' is a positively disgusting word.
 
 **Darling**
-The Germans seem to be able to anticipate our every move. We send up
-         an aeroplane, there's a Jerry squadron parked behind the nearest
-         cloud; we move troops to (??), the Germans have bought the
-         whole town's supply of lavatory paper. In short: A German spy is
-         giving away every one of our battle plans.
+The Germans seem to be able to anticipate our every move. We send up  an aeroplane, there's a Jerry squadron parked behind the nearest  cloud; we move troops to (??), the Germans have bought the  whole town's supply of lavatory paper. In short: A German spy is  giving away every one of our battle plans.
 
 **Melechett**
 You look surprised, Blackadder.
 
 **Blackadder**
-I certainly am, sir. I didn't realise we had any battle plans.
+I certainly am, Sir. I didn't realise we had any battle plans.
 
 **Melechett**
-Well, of course we have! How else do you think the battles are
-          directed?
+Well, of course we have! How else do you think the battles are   directed?
 
 **Blackadder**
-Our battles are directed, sir?
+Our battles are directed, Sir?
 
 **Melechett**
-Well, of course they are, Blackadder -- directed according to the
-          Grand Plan.
+Well, of course they are, Blackadder -- directed according to the   Grand Plan.
 
 **Blackadder**
-Would that be the plan to continue with total slaughter until every-
-        one's dead except Field Marshal Haig, Lady Haig and their tortoise,
-        Alan?
+Would that be the plan to continue with total slaughter until every- one's dead except Field Marshal Haig, Lady Haig and their tortoise, Alan?
 
 **Melechett**
-Great Scott! (stands) Even you know it! Guard! Guard! Bolt all the
-          doors; hammer large pieces of crooked wood against all the windows!
-          This security leak is far worse than we'd imagined!
+Great Scott! (stands) Even you know it! Guard! Guard! Bolt all the   doors; hammer large pieces of crooked wood against all the windows!   This security leak is far worse than we'd imagined!
 
 **Darling**
-So you see, Blackadder, Field Marshal Haig is most anxious to
-         eliminate all these German spies.
+So you see, Blackadder, Field Marshal Haig is most anxious to  eliminate all these German spies.
 
 **Melechett**
 Filthy Hun weasels fighting their dirty underhand war!
@@ -449,12 +380,10 @@ Splendid fellows, brave heroes, risking life and limb for Blighty!
 ...has discovered that the leak is coming from the Field Hospital.
 
 **Blackadder**
-You think there's a German spy in the Field Hospital? I think you
-        might be right, there.
+You think there's a German spy in the Field Hospital? I think you might be right, there.
 
 **Melechett**
-Your job, Blackadder, is to root this spy out. How long do you think
-          you'll need?
+Your job, Blackadder, is to root this spy out. How long do you think   you'll need?
 
 **Blackadder**
 (looks at his watch) Ooh, er...
@@ -469,12 +398,7 @@ Six months?
 (??), Blackadder. You've got three weeks.
 
 **Melechett**
-Yes, three weeks to smoke the bugger out! Use any method you see
-          fit. Personally, I'd recommend you get hold of a cocker spaniel,
-          tie your suspect down on a chair, with a potty on his head, then
-          pop his todger between two floury baps and shout, "Dinnertime,
-          Fido!" However, if you are successful, I shall need you back here
-          permanently, to head up my new security network, Operation Winkle.
+Yes, three weeks to smoke the bugger out! Use any method you see   fit. Personally, I'd recommend you get hold of a cocker spaniel,   tie your suspect down on a chair, with a potty on his head, then   pop his todger between two floury baps and shout, "Dinnertime,   Fido!" However, if you are successful, I shall need you back here   permanently, to head up my new security network, Operation Winkle.
 
 **Blackadder**
 Winkle?
@@ -483,8 +407,7 @@ Winkle?
 Yes -- to winkle out the spies.
 
 **Darling**
-(upset that he wasn't offered the position) You never mentioned
-         this to me, sir!
+(upset that he wasn't offered the position) You never mentioned  this to me, Sir!
 
 **Melechett**
 Well, we have to have some secrets, don't we, Darling...
@@ -493,36 +416,28 @@ Well, we have to have some secrets, don't we, Darling...
 Right, well, I'll be back in three weeks. (takes his hat and revolver)
 
 **Melechett**
-Excellent. And if you come back with the information, Captain
-          Darling will pump you thoroughly in the debriefing room.
+Excellent. And if you come back with the information, Captain   Darling will pump you thoroughly in the debriefing room.
 
 **Blackadder**
-Not while I have my strength, he won't. (exits, as Darling points at
-        him angrily)
+Not while I have my strength, he won't. (exits, as Darling points at him angrily)
 
 **Darling**
-Damnation, sir! His insolence makes my blood boil! Once more, I
-         don't trust him, sir. I think it would be best if I went to the
-         hospital myself, to keep an eye on him.
+Damnation, Sir! His insolence makes my blood boil! Once more, I  don't trust him, Sir. I think it would be best if I went to the  hospital myself, to keep an eye on him.
 
 **Melechett**
-What, spy on our own spy as he searches for their spy? Yes, why
-          not? -- sounds rather fun. You'll have to go under cover...
+What, spy on our own spy as he searches for their spy? Yes, why   not? -- sounds rather fun. You'll have to go under cover...
 
 **Darling**
-Oh, definitely, sir.
+Oh, definitely, Sir.
 
 **Melechett**
 You'll need some sort of wound, a convincing wound...
 
 **Darling**
-Naturally, sir.
+Naturally, Sir.
 
 **Melechett**
-Yes. (shoots Darling in the foot; Darling screams and falls down,
-          his hand weakly poking up from behind the side of the desk) Yes,
-          that looks quite convincing. (Darling's hand finally falls behind
-          the desk)
+Yes. (shoots Darling in the foot; Darling screams and falls down,   his hand weakly poking up from behind the side of the desk) Yes,   that looks quite convincing. (Darling's hand finally falls behind   the desk)
 
 
 (back in the room at the trenches)
@@ -530,43 +445,41 @@ Yes. (shoots Darling in the foot; Darling screams and falls down,
 **Blackadder**
 Right, pack me a toothbrush, Baldrick. We're going on holiday.
 
-Baldrick: Hurray! Where to?
+**Baldrick**
+Hurray! Where to?
 
 **Blackadder**
 Hospital.
 
-Baldrick: Oh, no, I hate hostipals. My grandfather went into one, and when he
-          come out, he was dead.
+**Baldrick**
+Oh, no, I hate hostipals. My grandfather went into one, and when he   come out, he was dead.
 
 **Blackadder**
-He was also dead when he went in, Baldrick. He'd been run over by a
-        traction engine.
+He was also dead when he went in, Baldrick. He'd been run over by a traction engine.
 
-Baldrick: I don't like them doctors. If they start poking around inside me--
+**Baldrick**
+I don't like them doctors. If they start poking around inside me--
 
 **Blackadder**
 Baldrick, why would anyone wish to poke around inside you?
 
-Baldrick: They might find me interesting.
+**Baldrick**
+They might find me interesting.
 
 **Blackadder**
-Baldrick, I find the Great Northern and Metropolitan Sewage System
-        interesting, but that doesn't mean that I want to put on some
-        rubber gloves and pull things out if it with a pair of tweezers.
+Baldrick, I find the Great Northern and Metropolitan Sewage System interesting, but that doesn't mean that I want to put on some rubber gloves and pull things out if it with a pair of tweezers.
 
-Baldrick: Still, I tell you what, sir, you might have a chance to get to know
-          that pretty nurse. (tries to make a cute face)
+**Baldrick**
+Still, I tell you what, Sir, you might have a chance to get to know   that pretty nurse. (tries to make a cute face)
 
 **Blackadder**
-No, thank you, Baldrick. She's as wet as a fish's wet bits. I'd rather
-        get to know you.
+No, thank you, Baldrick. She's as wet as a fish's wet bits. I'd rather get to know you.
 
-Baldrick: I'm not available, sir. I'm waiting for Miss Right to come along and
-          gather me up in her arms.
+**Baldrick**
+I'm not available, Sir. I'm waiting for Miss Right to come along and   gather me up in her arms.
 
 **Blackadder**
-Yes, I wouldn't be too hopeful; we'd have to get her arms out of a
-        straightjacket first. Now get packing!
+Yes, I wouldn't be too hopeful; we'd have to get her arms out of a straightjacket first. Now get packing!
 
 
 (at hospital; George is writing another letter, and reading it out to Mary
@@ -575,15 +488,13 @@ and Smith)
 Smith: So very interesting! Please do continue, Old Fruit.
 
 **George**
-Right, then I go on to say, "The orders came through for us to
-        advance at 0800 hours in a pincer movement."
+Right, then I go on to say, "The orders came through for us to advance at 0800 hours in a pincer movement."
 
 Mary: Gosh, how exciting!
 
 **George**
 Yes, well, hmm...
-
-        (enter Edmund)
+ (enter Edmund)
 
 **Blackadder**
 'afternoon, George.
@@ -596,9 +507,7 @@ Mary: Ah, Captain. I hope you're going to conduct yourself with a little more
 
 **Blackadder**
 No, I am going to conduct myself with no decorum. Shove off!
-
-        (Mary leaves in a huff; Edmund waves his hat at Smith, to make him
-         leave the bedside)
+ (Mary leaves in a huff; Edmund waves his hat at Smith, to make him  leave the bedside)
 
 Smith: (??), Herr Kapitan! (??)!
 
@@ -606,20 +515,16 @@ Smith: (??), Herr Kapitan! (??)!
 So, Cap, what's going on?
 
 **Blackadder**
-Well, there's a German spy in the hospital and it's my job to find
-        him.
+Well, there's a German spy in the hospital and it's my job to find him.
 
 **George**
-A Ger--? Well, snakes alive! Exciting stuff, eh? Wait a minute;
-        I think I might have a plan already.
+A Ger--? Well, snakes alive! Exciting stuff, eh? Wait a minute; I think I might have a plan already.
 
 **Blackadder**
 What is it?
 
 **George**
-Well, have a look through the list of patients and see if there's
-        anyone here whose name begins with `von'. Well, it's almost bound
-        to be your bloke!
+Well, have a look through the list of patients and see if there's anyone here whose name begins with `von'. Well, it's almost bound to be your bloke!
 
 **Blackadder**
 I think we may find that he's using a false name, actually, George.
@@ -627,37 +532,34 @@ I think we may find that he's using a false name, actually, George.
 **George**
 Oh, crikey. Well, that's hardly fair, now, is it...
 
-Baldrick: I, too, have a cunning plan to catch the spy, sir.
+**Baldrick**
+I, too, have a cunning plan to catch the spy, Sir.
 
 **Blackadder**
 Do you, Baldrick, do you...
 
-Baldrick: You go round the hostipal and ask everyone, "Are you a German spy?"
+**Baldrick**
+You go round the hostipal and ask everyone, "Are you a German spy?"
 
 **Blackadder**
-Yes, I must say, Baldrick, I appreciate your involvement on the
-        creative side.
+Yes, I must say, Baldrick, I appreciate your involvement on the creative side.
 
-Baldrick: If it was me, I'd own up.
-
-**Blackadder**
-Of course you would. But, sadly, the enemy have not added to the
-        German Army Entrance Form the requirement "Must have intellectual
-        capacity of a boiled potato." Now, Baldrick, see that man over there?
-        (looks at Smith)
-
-Baldrick: Yeah.
-
-        (Smith is looking at them through field glasses; he waves)
+**Baldrick**
+If it was me, I'd own up.
 
 **Blackadder**
-I want you to stick to him like a limpet, and make sure he doesn't
-        leave the hospital.
+Of course you would. But, sadly, the enemy have not added to the German Army Entrance Form the requirement "Must have intellectual capacity of a boiled potato." Now, Baldrick, see that man over there? (looks at Smith)
 
-Baldrick: Yes, sir.
+**Baldrick**
+Yeah.
+ (Smith is looking at them through field glasses; he waves)
 
-        (As Baldrick walks across to Smith's bed, Darling hobbles in, with
-         help from a cane)
+**Blackadder**
+I want you to stick to him like a limpet, and make sure he doesn't leave the hospital.
+
+**Baldrick**
+Yes, Sir.
+ (As Baldrick walks across to Smith's bed, Darling hobbles in, with  help from a cane)
 
 **Blackadder**
 Hello, Darling. What are you doing here?
@@ -666,8 +568,7 @@ Hello, Darling. What are you doing here?
 Bullet in the foot.
 
 **Blackadder**
-Well, I can understand people at the front trying to shoot themselves
-        in the foot, but when you're 35 miles behind the line...
+Well, I can understand people at the front trying to shoot themselves in the foot, but when you're 35 miles behind the line...
 
 **Darling**
 I did not shoot myself. The General did it.
@@ -688,33 +589,26 @@ He wasn't aiming for anything.
 Oh, so he was going for between your legs, then.
 
 **Darling**
-Very funny, Blackadder. You'll be laughing on the other side of your
-         face if you don't find this spy.
+Very funny, Blackadder. You'll be laughing on the other side of your  face if you don't find this spy.
 
 **Blackadder**
-Don't you worry, Darling. I intend to start interviewing suspects
-        immediately.
+Don't you worry, Darling. I intend to start interviewing suspects immediately.
 
 
 (later, in another room in the hospital; Darling is tied to a chair, with a
 potty on his head)
 
 **Darling**
-This is completely ridiculous, Blackadder! You can't suspect me. I've
-         only just arrived.
+This is completely ridiculous, Blackadder! You can't suspect me. I've  only just arrived.
 
 **Blackadder**
-The first rule of counterespionage, Darling, is to suspect everyone.
-        Believe me, I shall be asking myself pretty searching questions later
-        on. Now, tell me: What is the colour of the Queen of England's
-        favourite hat?
+The first rule of counterespionage, Darling, is to suspect everyone. Believe me, I shall be asking myself pretty searching questions later on. Now, tell me: What is the colour of the Queen of England's favourite hat?
 
 **Darling**
 How the hell should I know?
 
 **Blackadder**
-I see. Well, let me ask you another question: What is the name of the
-        German Head of State?
+I see. Well, let me ask you another question: What is the name of the German Head of State?
 
 **Darling**
 Well, Kaiser Wilhelm, obviously.
@@ -729,43 +623,32 @@ Well, Kaiser Wilhelm, obviously.
 Darling, Darling, shh... (offers) Cigarette?
 
 **Darling**
-(as Edmund puts cigarette in his mouth and begins to light it)
-         Thank you.
-
+(as Edmund puts cigarette in his mouth and begins to light it)  Thank you. 
         (pause)
 
 **Blackadder**
-(suddenly knocks the cigarette out of Darling's mouth) All right, you
-        stinking piece of crap!
+(suddenly knocks the cigarette out of Darling's mouth) All right, you stinking piece of crap!
 
 **Darling**
 I beg your pardon?
 
 **Blackadder**
-Shut your cakehole, sonny! I know you! Tell me, von Darling:
-        What was it finally won you over, eh? Was it the pumpernickel, or
-        was it the thought of hanging around with big men in leather shorts?
+Shut your cakehole, sonny! I know you! Tell me, von Darling: What was it finally won you over, eh? Was it the pumpernickel, or was it the thought of hanging around with big men in leather shorts?
 
 **Darling**
 I'll have you courtmartialed for this, Blackadder!
 
 **Blackadder**
-What, for obeying the general's orders? That may be what you do in
-        Munich -- or should I say Muechen? -- but not here, Wernher! You're
-        a filthy Hun spy, aren't you! (calls) Baldrick, the cocker spaniel,
-        please!
+What, for obeying the general's orders? That may be what you do in Munich -- or should I say Muechen? -- but not here, Wernher! You're a filthy Hun spy, aren't you! (calls) Baldrick, the cocker spaniel, please!
 
 **Darling**
-Agh! No! No, no, wait! No, look, I'm engaged! I was born in Croydon;
-         I was educated in (???) primary school; I've got a girlfriend called
-         Doris; I know the words to all three verses of God Save the King!
+Agh! No! No, no, wait! No, look, I'm engaged! I was born in Croydon;  I was educated in (???) primary school; I've got a girlfriend called  Doris; I know the words to all three verses of God Save the King!
 
 **Blackadder**
 (enjoying this) Four verses...
 
 **Darling**
-Four verses! Four verses! I meant four verses! Look, I'm as British
-         as Queen Victoria.
+Four verses! Four verses! I meant four verses! Look, I'm as British  as Queen Victoria.
 
 **Blackadder**
 So your father's German, you're half German, and you married a German?
@@ -775,14 +658,12 @@ So your father's German, you're half German, and you married a German?
 
 **Blackadder**
 Good. Thanks very much. Send in the next man, would you?
-
-        (Mary enters)
+ (Mary enters)
 
 Mary: What is all this noise about? Don't you realise this is a hospital?
 
 **Darling**
-(stands, still tied to the chair) You'll regret this, Blackadder.
-         You'd better find the real spy or I'll make it very hard for you.
+(stands, still tied to the chair) You'll regret this, Blackadder.  You'd better find the real spy or I'll make it very hard for you.
 
 **Blackadder**
 (protesting) Please, Darling -- there are ladies present.
@@ -813,8 +694,7 @@ So you're not a drip after all.
 Mary: Oh, no. So, Mr Spycatcher, how's it going?
 
 **Blackadder**
-Well, not much luck so far. I think he might be as difficult to find
-        as a piece of hay in a massive stack full of needles.
+Well, not much luck so far. I think he might be as difficult to find as a piece of hay in a massive stack full of needles.
 
 Mary: So you're going to be around for quite a while, then.
 
@@ -825,8 +705,7 @@ Mary: Good, because, er, it can get pretty lonely round here, you know.
       God, it's nice to have someone healthy to talk to. (offers) Cigarette?
 
 **Blackadder**
-No, thank you. I only smoke cigarettes after making love. So, back in
-        England, I'm a twenty-a-day man.
+No, thank you. I only smoke cigarettes after making love. So, back in England, I'm a twenty-a-day man.
 
 Mary: (blows smoke in Edmund's face) A man should smoke. It acts as an
       expectorant and gives his voice a deep, gravely, masculine tone.
@@ -843,9 +722,7 @@ Mary: Edmund. When this war is over do you think we might get to know each
       other a little better?
 
 **Blackadder**
-Yes, why not? When this madness is finished, perhaps we could go
-        cycling together, take a trip down to the Old Swan at Henley and go
-        for a walk in the woods.
+Yes, why not? When this madness is finished, perhaps we could go cycling together, take a trip down to the Old Swan at Henley and go for a walk in the woods.
 
 Mary: Yes, or we could just do it right now on the desk.
 
@@ -856,15 +733,14 @@ Mary: Yes, or we could just do it right now on the desk.
 (in the ward; Smith hobbles in hurriedly, followed immediately by Baldrick)
 
 **George**
-Ah, Baldrick. Have you seen Nurse Mary? I need someone to post this
-        letter.
+Ah, Baldrick. Have you seen Nurse Mary? I need someone to post this letter.
 
-Baldrick: She's in the office with the captain, sir.
+**Baldrick**
+She's in the office with the captain, Sir.
 
 **George**
 Ah, poor girl -- tied to her desk, day and night...
-
-        (Edmund enters)
+ (Edmund enters)
 
 **George**
 Ah, Cap! I hear you've been seeing a lot of Nurse Mary.
@@ -873,18 +749,16 @@ Ah, Cap! I hear you've been seeing a lot of Nurse Mary.
 Yes -- almost all of her, in fact.
 
 **George**
-How is she, sir?
+How is she, Sir?
 
 **Blackadder**
 Unbelievable!
 
 **George**
-(motions Edmund to come closer, then speaks softly) What I really want
-        to know is, are you any closer to finding the spy?
+(motions Edmund to come closer, then speaks softly) What I really want to know is, are you any closer to finding the spy?
 
 **Blackadder**
-Yes, I think I'm getting there, George. (looks across, calls)
-        Everything all right, Smith?
+Yes, I think I'm getting there, George. (looks across, calls) Everything all right, Smith?
 
 Smith: (Baldrick is in bed with him, reading a Punch magazine) Oh, ja,
        excellent, excellent.
@@ -893,8 +767,7 @@ Smith: (Baldrick is in bed with him, reading a Punch magazine) Oh, ja,
 Jolly good. (leaves)
 
 **George**
-Smithy, you haven't seen any suspicious characters hanging around,
-        have you, who might be German spies?
+Smithy, you haven't seen any suspicious characters hanging around, have you, who might be German spies?
 
 Smith: Nein.
 
@@ -925,18 +798,12 @@ Mary: No, but, back home, in England, there must be someone waiting --
       some sweetheart.
 
 **Blackadder**
-Oh, a girl... Nah. I've always been a soldier -- married to the army.
-        The book of King's Regulations is my mistress, possibly with a
-        Harrod's lingerie catalogue discreetly tucked between the pages.
+Oh, a girl... Nah. I've always been a soldier -- married to the army. The book of King's Regulations is my mistress, possibly with a Harrod's lingerie catalogue discreetly tucked between the pages.
 
 Mary: And no casual girlfriends...?
 
 **Blackadder**
-Skirt? Hah! If only... When I joined up, we were still fighting
-        colonial wars. If you saw someone in a skirt, you shot him and
-        nicked his country. What about you? Have you got a man? Some fine
-        fellow in an English country village? A vicar, maybe? Quiet, gentle,
-        hung like a babboon...
+Skirt? Hah! If only... When I joined up, we were still fighting colonial wars. If you saw someone in a skirt, you shot him and nicked his country. What about you? Have you got a man? Some fine fellow in an English country village? A vicar, maybe? Quiet, gentle, hung like a babboon...
 
 Mary: There was a man I cared for a little. Wonderful chap -- strong,
       athletic...
@@ -947,9 +814,7 @@ What happened to him?
 Mary: He bought it.
 
 **Blackadder**
-I'm so sorry; I didn't realise that was the arrangement. (stands,
-        goes to desk) Erm, so what's it been? Twelve nights, let's say
-        nine afternoons... How much is--? Oh, and a couple of mornings...
+I'm so sorry; I didn't realise that was the arrangement. (stands, goes to desk) Erm, so what's it been? Twelve nights, let's say nine afternoons... How much is--? Oh, and a couple of mornings...
 
 Mary: I mean he died.
 
@@ -960,11 +825,7 @@ Mary: He was test-driving one of those new tank contraptions, and the bloody
       thing blew up. What a waste. God, I hope they've scrapped the lot.
 
 **Blackadder**
-Huh, fat chance! They're going to use forty of them next week at, oh,
-        sorry, I mustn't talk about that; you never know who might be
-        listening. (There is a black dot, possibly a hole, in the wall behind
-        him -- possibly the location of a microphone, or maybe it's just a
-        problem with the set.)
+Huh, fat chance! They're going to use forty of them next week at, oh, sorry, I mustn't talk about that; you never know who might be listening. (There is a black dot, possibly a hole, in the wall behind him -- possibly the location of a microphone, or maybe it's just a problem with the set.)
 
 Mary: No, of course. Oh God, I miss him so much. He was such a wonderful chap.
 
@@ -974,16 +835,13 @@ Clever, too, I expect.
 Mary: Oh, brilliant.
 
 **Blackadder**
-Went to one of the great universities, I suppose: Oxford; Cambridge;
-        Hull...
+Went to one of the great universities, I suppose: Oxford; Cambridge; Hull...
 
 Mary: Mmm... But why are we making small talk when we could be making big
       love?
 
 **Blackadder**
-Good point. This could be our last chance; my three weeks are up.
-        I'm going back to staff HQ tomorrow. Look, why don't you come with me?
-        It could be fun. We could have supper or something.
+Good point. This could be our last chance; my three weeks are up. I'm going back to staff HQ tomorrow. Look, why don't you come with me? It could be fun. We could have supper or something.
 
 Mary: How about something first, then supper?
 
@@ -997,28 +855,22 @@ Good idea!
 Ah, hello, Blackadder...
 
 **Blackadder**
-Good morning, sir. Er, may I introduce Nurse Fletcher-Brown. She's
-        been very supportive during my work at the hospital.
+Good morning, Sir. Er, may I introduce Nurse Fletcher-Brown. She's been very supportive during my work at the hospital.
 
 **Melechett**
-How do you do, young lady? (chuckles) Do sit down. (he moans in pain
-          as he sits) So, any news of the spy, Blackadder?
+How do you do, young lady? (chuckles) Do sit down. (he moans in pain   as he sits) So, any news of the spy, Blackadder?
 
 **Blackadder**
-Yes, sir.
+Yes, Sir.
 
 **Melechett**
-Excellent! The Germans seem to know every move we make! I had a
-          letter from Jerry yesterday. It said, "Isn't it about time you
-          changed your shirts, Walrus-face?" So, do you have any ideas who
-          it might be, young lady?
+Excellent! The Germans seem to know every move we make! I had a   letter from Jerry yesterday. It said, "Isn't it about time you   changed your shirts, Walrus-face?" So, do you have any ideas who   it might be, young lady?
 
-Mary: Well, sir, I'm only a humble nurse, but I did at one point think it
+Mary: Well, Sir, I'm only a humble nurse, but I did at one point think it
       might be Captain Darling.
 
 **Melechett**
-Well, bugger me with a fishfork! Old Darling, a Jerry morsetapper?
-          What on Earth made you suspect him?
+Well, bugger me with a fishfork! Old Darling, a Jerry morsetapper?   What on Earth made you suspect him?
 
 Mary: Well, he pooh-poohed the captain here and said that he'd never find
       the spy.
@@ -1030,34 +882,22 @@ Is this true, Blackadder? Did Captain Darling pooh-pooh you?
 Well, perhaps a little.
 
 **Melechett**
-Well then, damn it all, how much more evidence do you need? The
-          pooh-poohing alone is a court-martial offence!
+Well then, damn it all, how much more evidence do you need? The   pooh-poohing alone is a court-martial offence!
 
 **Blackadder**
-I can assure you, sir, that the pooh-poohing was purely circumstantial.
+I can assure you, Sir, that the pooh-poohing was purely circumstantial.
 
 **Melechett**
-Well, I hope so, Blackadder. You know, if there's one thing I've
-          learned from being in the army, it's never ignore a pooh-pooh.
-          I knew a major: got pooh-poohed; made the mistake of ignoring the
-          pooh-pooh -- he pooh-poohed it. Fatal error, because it turned out
-          all along that the soldier who pooh-poohed him had been pooh-poohing
-          a lot of other officers, who pooh-poohed their pooh-poohs. In the
-          end, we had to disband the regiment -- morale totally destroyed ...
-          by pooh-pooh!
-
-        (Mary has begun reading an Ideas magazine. During the next line,
+Well, I hope so, Blackadder. You know, if there's one thing I've   learned from being in the army, it's never ignore a pooh-pooh.   I knew a major: got pooh-poohed; made the mistake of ignoring the   pooh-pooh -- he pooh-poohed it. Fatal error, because it turned out   all along that the soldier who pooh-poohed him had been pooh-poohing   a lot of other officers, who pooh-poohed their pooh-poohs. In the   end, we had to disband the regiment -- morale totally destroyed ...   by pooh-pooh!  (Mary has begun reading an Ideas magazine. During the next line,
          she looks around nervously and puts the paper down, sitting on it)
 
 **Blackadder**
-Yes, I think we might be drifting slightly from the point here, sir,
-        which is that, unfortuantely, and to my lasting regret, Captain
-        Darling is not the spy.
+Yes, I think we might be drifting slightly from the point here, Sir, which is that, unfortuantely, and to my lasting regret, Captain Darling is not the spy.
 
 **Melechett**
 Oh? And then who the hell is?
 
-Mary: Well, sir, there is a man in the hospital with a pronounced limp and
+Mary: Well, Sir, there is a man in the hospital with a pronounced limp and
       a very strong German accent. It must be him. It's obvious.
 
 **Blackadder**
@@ -1067,8 +907,7 @@ Obvious, but wrong. It's not him.
 And why not?
 
 **Blackadder**
-Because, sir, not even the Germans would be stupid enough to field a
-        spy with a strong German accent.
+Because, Sir, not even the Germans would be stupid enough to field a spy with a strong German accent.
 
 Mary: Well then, who is it?
 
@@ -1079,36 +918,28 @@ Mary: (gasps; stands) Edmund!
 
 **Blackadder**
 (calls as he stands) Baldrick!
-
-        (Baldrick enters, pointing a rifle at Mary)
+ (Baldrick enters, pointing a rifle at Mary)
 
 **Melechett**
-(stands) Explain yourself, Blackadder, before I have you shot for
-          being rude to a lady!
+(stands) Explain yourself, Blackadder, before I have you shot for   being rude to a lady!
 
 **Blackadder**
-Well, sir, the first seeds of suspicion were sown when Lieutenant
-        George unwittingly revealed that she spoke German. Do you deny, Nurse
-        Fletcher-Brown -- or should I say Nurse Fleischer-Baum? -- that you
-        helped Lieutenant George with the German words in his letters?
+Well, Sir, the first seeds of suspicion were sown when Lieutenant George unwittingly revealed that she spoke German. Do you deny, Nurse Fletcher-Brown -- or should I say Nurse Fleischer-Baum? -- that you helped Lieutenant George with the German words in his letters?
 
 Mary: No, I did, but--
 
 **Blackadder**
-My suspicions were confirmed when she probed me expertly about tank
-        movements.
+My suspicions were confirmed when she probed me expertly about tank movements.
 
 Murse: Oh, Edmund, how could you? After all we've been through.
 
 **Blackadder**
-And then the final, irrefutable proof. Remember, you mentioned
-        a clever boyfriend...
+And then the final, irrefutable proof. Remember, you mentioned a clever boyfriend...
 
 Mary: Yes.
 
 **Blackadder**
-I then leapt on the opportunity to test you. I asked if he'd been
-        to one of the great universities: Oxford, Cambridge, or Hull...
+I then leapt on the opportunity to test you. I asked if he'd been to one of the great universities: Oxford, Cambridge, or Hull...
 
 Mary: Well?
 
@@ -1129,26 +960,22 @@ Mary: Oh, Edmund, I thought there was something beautiful between us.
 **Blackadder**
 Nah... Take her away, Baldrick.
 
-Baldrick: (?? [mispronouncing something in German, perhaps])
-
-        (Baldrick takes Mary out)
+**Baldrick**
+(?? [mispronouncing something in German, perhaps])
+ (Baldrick takes Mary out)
 
 **Melechett**
-Well, good work, Blackadder. Now I've got to assemble a firing
-          squad. (while Edmund warms himself by the fire, goes to his desk,
-          sits and picks up the telephone)
-
+Well, good work, Blackadder. Now I've got to assemble a firing   squad. (while Edmund warms himself by the fire, goes to his desk,   sits and picks up the telephone) 
         (Smith, in uniform, hobbles in. Darling runs up from behind)
 
 **Darling**
-Watch out, sir!  (jumps on Smith, taking his revolver)
+Watch out, Sir!  (jumps on Smith, taking his revolver)
 
 **Melechett**
 Darling, what on Earth do you think you're doing?
 
 **Darling**
-I'll tell you exactly what I am doing, sir. I'm doing what Blackadder
-         should have done three weeks ago, sir.
+I'll tell you exactly what I am doing, Sir. I'm doing what Blackadder  should have done three weeks ago, Sir.
 
 **Melechett**
 What?
@@ -1160,29 +987,25 @@ This is the guilty man!
 Darling, you're hysterical.
 
 **Darling**
-No, sir! No, I'm not, sir! I'll ask him outright: Are you a spy?
+No, Sir! No, I'm not, Sir! I'll ask him outright: Are you a spy?
 
 Smith: Yes, I am a spy!
 
 **Darling**
-You see, sir??
+You see, Sir??
 
 **Melechett**
-Well, of course he's a spy, Darling -- a British spy! This is
-          Brigadier Sir Bernard Proudfoot-Smith (Smith stands up straight,
-          showing that he in fact doesn't limp at all), the finest spy in
-          the British army!
+Well, of course he's a spy, Darling -- a British spy! This is   Brigadier Sir Bernard Proudfoot-Smith (Smith stands up straight,   showing that he in fact doesn't limp at all), the finest spy in   the British army!
 
 **Darling**
-b-But he can't be, sir; he, he doesn't even sound British.
+b-But he can't be, Sir; he, he doesn't even sound British.
 
 Smith: (still sounding as German as ever) Unfortunately, I have been working
        under cover in Germany for so long that I have picked up a teensy-
        weensy bit of an accent.
 
 **Melechett**
-This, Darling, is the man who told us that there was a German spy in
-          the hospital in the first place.
+This, Darling, is the man who told us that there was a German spy in   the hospital in the first place.
 
 **Darling**
 Ah.
@@ -1191,36 +1014,34 @@ Ah.
 Right. Well, that's that, then. Blackadder...
 
 **Blackadder**
-Yes, sir?
+Yes, Sir?
 
 **Melechett**
 You are now head of Operation Winkle.
 
 **Blackadder**
-Thank you, sir.
+Thank you, Sir.
 
 **Melechett**
 Darling...
 
 **Darling**
-Yes, sir?
+Yes, Sir?
 
 **Melechett**
 You are a complete arse.
 
 **Darling**
-Thank you, sir.
+Thank you, Sir.
 
 **Melechett**
 Right, Bernard, let's go watch the firing squad. (starts out)
 
 Smith: (??), von General! (takes his revolver from Darling; leaves)
-
-        (George rushes in)
+ (George rushes in)
 
 **George**
-Sir, what the devil is going on? I've just seen Nurse Mary being led
-        away to a firing squad!
+Sir, what the devil is going on? I've just seen Nurse Mary being led away to a firing squad!
 
 **Blackadder**
 Nurse Mary is the spy, George.
@@ -1232,10 +1053,7 @@ What? Y-- Impossible!
 Afraid so.
 
 **George**
-Well, cover me with eggs and flour and bake me for fourteen minutes.
-        Who'd have thought it, eh? Nurse Mary, a Boche nosepokerinner...
-        Ker! Oh well, lots of exciting stuff to put into my next letter to my
-        Uncle Hermann in Munich...
+Well, cover me with eggs and flour and bake me for fourteen minutes. Who'd have thought it, eh? Nurse Mary, a Boche nosepokerinner... Ker! Oh well, lots of exciting stuff to put into my next letter to my Uncle Hermann in Munich...
 
 **Blackadder**
 Sorry?
@@ -1250,15 +1068,10 @@ New information, Blackadder...?
 George...
 
 **George**
-Oh, yes, well, I know there's a war on, but family is family, and
-        old Uncle Hermie does so love to be kept abreast of what's going on.
-        I even wrote and told him about old walrus-face Melchett and his
-        smelly old shirts!
+Oh, yes, well, I know there's a war on, but family is family, and old Uncle Hermie does so love to be kept abreast of what's going on. I even wrote and told him about old walrus-face Melchett and his smelly old shirts!
 
 **Darling**
-Would you like me to tell this one to the general, Blackadder, or
-         would you enjoy that very special moment?
-
+Would you like me to tell this one to the general, Blackadder, or  would you enjoy that very special moment? 
         (They race out, leaving George bewildered behind)
 
 

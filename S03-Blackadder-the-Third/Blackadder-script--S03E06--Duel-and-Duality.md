@@ -691,7 +691,7 @@ You speak when you're spoken to. Unless you want to be flayed across a gun carri
 > He hits him again. Prince George can scarcely believe it. He comes and stands next to Blackadder, hoping for protection
 
 **Blackadder**
-Sir, sir, I fear you have been too long a soldier. We no longer treat servants that way in London society.
+Sir, Sir, I fear you have been too long a soldier. We no longer treat servants that way in London society.
 
 **Wellington**
  Why, I hardly touched the man!

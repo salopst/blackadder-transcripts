@@ -1246,23 +1246,6 @@ Oh damn, so we have. One thing puzzles me, Baldrick; how did you manage to get s
 [CLOSING CREDITS]
                                       ----------
 
-                            B L A C K A D D E R
-                             G O E S  F O R T H
-
-                         Captain Edmund Blackadder
-                              ROWAN ATKINSON
-
-                            Private S. Baldrick
-                               TONY ROBINSON
-
-                         General Sir Anthony Cecil
-                             Hogmanay Melchett
-                                STEPHEN FRY
-
-                         Lieutenant The Honourable
-                       George Colhurst St. Barleigh
-                                HUGH LAURIE
-
                            Captain Kevin Darling
                                TIM McINNERY
 

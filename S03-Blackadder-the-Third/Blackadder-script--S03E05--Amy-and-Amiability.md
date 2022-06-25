@@ -257,7 +257,7 @@ Now, let me see. "Beau Brummel in purple pants probe." "King talks to tree. Phew
 Honestly Blackadder, I don't know why I'm bothering to get dressed. As soon as I get to the Naughty Hellfire Club I'll be debagged and radished for non-payment of debts.
 
 **Blackadder**
-"Radished", sir?
+"Radished", Sir?
 
 **Prince**
 Yes, they pull your breeches down and push a large radish right up your—
@@ -471,7 +471,7 @@ No,  Sir, As we rehearsed, poetry first, sausage later.
 Right. So what do you think? "Harold the Horny Hunter" should do the trick.
 
 **Blackadder**
-Just remind me of it, sir?
+Just remind me of it, Sir?
 
 **Prince**
  [LOUDLY] "Harold the Horny hunter, had an enormous horn..."
@@ -1181,7 +1181,7 @@ Amy, Amy, Amy, I shall never forget you, never ever, ever ever!
 Right, what's for breakfast?
 
 **Blackadder**
-Kedgeree, sir.
+Kedgeree, Sir.
 
 **Prince**
 Great. Actually, come to think of it Blackadder, I didn't need to get married anyway. I've got pots of money.
