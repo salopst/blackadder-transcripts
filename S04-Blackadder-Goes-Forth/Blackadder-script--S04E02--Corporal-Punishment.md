@@ -121,7 +121,7 @@ Well, not you, obviously, Sir.
 In any case, it's scarcely a court-martial offence. Get plucking, Baldrick.
 
 **Baldrick**
-Alright, Sir. Look, it's got a little ring 'round it's leg, there's  a novelty!
+Alright, Sir. Look, it's got a little ring 'round it's leg, there's a novelty!
 
 **George**
 Oh, really? Is there a paper hat as well?
@@ -162,7 +162,7 @@ Well, Sir, call me a bluff old traditionalist, but I was always taught to wait f
 Are you trying to tell me you haven't received any orders? What the hell are you playing at, Darling?
 
 **Darling**
-That's a blatant lie, Sir. I spoke to Blackadder less than an hour  ago.
+That's a blatant lie, Sir. I spoke to Blackadder less than an hour ago.
 
 **Blackadder**
 Yes, you did. To tell me some gobbledygook about having a lion up your bottom.
@@ -181,7 +181,7 @@ Yes, Sir.
 And make a note of the word 'gobbledegook'— I like it— I want to use it more often in conversation.
 
 **Darling**
-I must say, Sir, I find this all very unlikely. Not only did I tele-  phone Blackadder, but as you'll recall, we sent him a telegram and  a carrier pigeon.
+I must say, Sir, I find this all very unlikely. Not only did I tele- phone Blackadder, but as you'll recall, we sent him a telegram and a carrier pigeon.
 
 **Blackadder**
 [IN MOCK ASTONISHMENT]
@@ -307,7 +307,7 @@ Not when he's the finest mind in English legal history. Ever heard of Bob Massin
 Oh, yes indeed, Sir! A most gifted gentleman!
 
 **Blackadder**
-Quite. I remember Massingbird's most famous case— the Case of the Bloody Knife. A man was found next to a murdured body. He had the knife in his hand, thirteen witnesses had seen him stab the victim, and when the police arrived he said, "I'm glad I killed the bastard."  Massingbird not only got him off, but he got him knighted in the New Year's Honors list, and the relatives of the victim had to pay to have the blood washed out of his jacket.
+Quite. I remember Massingbird's most famous case— the Case of the Bloody Knife. A man was found next to a murdured body. He had the knife in his hand, thirteen witnesses had seen him stab the victim, and when the police arrived he said, "I'm glad I killed the bastard." Massingbird not only got him off, but he got him knighted in the New Year's Honors list, and the relatives of the victim had to pay to have the blood washed out of his jacket.
 
 **Perkins**
 I hear he's a dab hand at the prosecution as well, Sir.
@@ -326,7 +326,7 @@ Exactly. Big, bearded, bonking, butch Oscar. The terror of the ladies. 114 illeg
 Ah, Baldrick. Anything from Massingbird yet?
 
 **Baldrick**
-Yes, Sir.  It just arrived, Sir.
+Yes, Sir. It just arrived, Sir.
 
 **Blackadder**
 What is it?
@@ -371,7 +371,7 @@ Baldrick, I'll deal you later. Am I to understand that you are going to represen
 > Baldrick leaves before this important briefing.
 
 **George**
-Absolutly, Sir.  Well, it's a sort of family tradition, really.  My uncle's a lawyer, you know.
+Absolutly, Sir. Well, it's a sort of family tradition, really. My uncle's a lawyer, you know.
 
 **Blackadder**
 Your uncle's a lawyer... but you're not?
@@ -386,7 +386,7 @@ Sentence?
 That's it, yes! But anyway, my dear old friend, it's an honour to serve.
 
 **Blackadder**
-George, I'm in trouble here. I need to construct a case that's as watertight as a mermaid's brassiere.  I'm not sure your particular brand of mindless optimism is going to contribute much to the proceedings.
+George, I'm in trouble here. I need to construct a case that's as watertight as a mermaid's brassiere. I'm not sure your particular brand of mindless optimism is going to contribute much to the proceedings.
 
 **George**
 Well, that's a shame, Sir, because I was planning on playing the mindless optimisim card really strongly during this trial.
@@ -399,7 +399,7 @@ Yes, I've already planned my closing address based on that very thing.
 
 > He takes out paper and grandly prepares to read.
 
-"Oh, go on, let him off, your honour, please! It's a lovely day. Pretty clouds, trees, birds, etc.  I rest my case."
+"Oh, go on, let him off, your honour, please! It's a lovely day. Pretty clouds, trees, birds, etc. I rest my case."
 
 **Blackadder**
 So, Counsel, with that summing up in mind, what do you think my chances are?
@@ -417,12 +417,7 @@ Charming.
 > Blackadder is standing between two guards. George charges in afer him, in a wig and gown. He rushes forward to speak.
 
 **George**
-Crikey! So sorry I'm late, m'lord.
-
-A voice: 'allo.
-
-**George**
-But anyway, let me open up my defence straight away, by saying that I've known this man for three years, he's an absolutely gawking chap.
+Crikey! So sorry I'm late, m'lord. But anyway, let me open up my defence straight away, by saying that I've known this man for three years, he's an absolutely corking chap...
 
 **Blackadder**
 George?
@@ -439,25 +434,28 @@ Is it? Oh!
 **Blackadder**
 We haven't started yet.
 
-[Enter Darling]
+**George**
+Ah!
+
+> Darling enters.
 
 **Darling**
 Good luck, Blackadder.
 
 **Blackadder**
-Well, thank you,  Darling.  And what's your big job here today? Straightening chairs?
+Well, thank you, Darling. And what's your big job here today? Straightening chairs?
 
 **Darling**
-No, in fact I'm appearing for the prosecution.  I wouldn't raise your  hopes too much, you're guilty as hell, you haven't got a chance.
+No, in fact I'm appearing for the prosecution. I wouldn't raise your hopes too much, you're guilty as hell. You haven't got a chance.
 
 **Blackadder**
-Why thank you,  Darling.  And I hope your mother dies in a freak yachting accident.
+Why thank you, Darling. And I hope your mother dies in a freak yachting accident.
 
 **Darling**
-Just doing my job, Blackadder.
+Just doing my job, Blackadder. Obeying orders. And of course, having enormous fun into the bargain.
 
 **Blackadder**
-Obeying orders, and of course, having enormous fun into the bargain. I wouldn't be too confident if I were you, any reasonably impartial judge is bound to let me off.
+I wouldn't be too confident if I were you— any reasonably impartial judge is bound to let me off.
 
 **Darling**
 Well, absolutely.
@@ -465,14 +463,24 @@ Well, absolutely.
 **Blackadder**
 Who is the judge, by the way?
 
+> Melchett's familiar 'baarp' sounds from outside.
+
 **Melechett**
-[Boldly] Me!
+BAARP!
 
 **Blackadder**
 I'm dead.
 
+> And Melchett enters, judge and jury.
+
 **Melechett**
-Well, come on, then.  Come on.  Get this over in five minutes, and   then we can have a spot of lunch. [Some noise from the others] The   court is now in session, General Sir Anthony Cecil Hogmenay Melchett   in the chair.  The case before us is that of the crown vs. Captain   Edmund Blackadder, the flanderous pigeon murderer!  Oh, uh hand me   the black cap, I'll be needing that.
+Well, come on, then. Come on. Get this over in five minutes, and then we can have a spot of lunch.
+
+Ooh, ah. The court is now in session, General Sir Anthony Cecil Hogmenay Melchett in the chair. The case before us is that of the Crown vs. Captain Edmund Blackadder, the Flanders Pigeon Murderer! Oh, uh, Clerk, hand me the black cap shall you,? I'll be needing that.
+
+> The cap is handed to him
+
+Thank you.
 
 **Blackadder**
 I love a fair trial.
@@ -481,10 +489,17 @@ I love a fair trial.
 Anything to say before we kick off, Captain Darling?
 
 **Darling**
-May it please the court, as this is clearly an open and shut case, I  beg leave to bring a privete prosecution against the defence council  for wasting the court's time.
+May it please the court. As this is clearly an open and shut case, I beg leave to bring a private prosecution against the defence counsel for wasting the court's time.
 
 **Melechett**
-Granted.  Council, he is fined fifty pounds for turning up.  This is   fun!  This is just like a real court!  Alright!  Let the trial begin!   The chagre before us is that the flanderous pigeon murderer did de-   liberately, callously, and with beastliness of forethought murder a   lovely, innocent pigeon.  And disobeyed some orders as well.   Is this true?
+Granted. The defence counsel is fined fifty pounds for turning up.
+
+**George**
+[TO BLACKADDER]
+This is fun! This is just like a real court!
+
+**Melchett**
+Alright! Let the trial begin! The charge before us is that the Flanders Pigeon Murderer did deliberately, callously, and with beastliness of forethought murder lovely, innocent pigeon. And disobeyed some orders as well. Is this true?
 
 **George**
 Perfectly true, Sir. I was there.
@@ -496,10 +511,10 @@ Thanks George.
 Oh, dammit.
 
 **Melechett**
-Right.  Council for the defence, get on with it.
+Right. Council for the defence, get on with it.
 
 **George**
-Oh, right, yes, right.  Um, yes.  I'd like to call my first witness Captain Darling.
+Oh, right, yes, right. Um, yes. I'd like to call my first witness Captain Darling.
 
 **Melechett**
 You wish to call the council for the prosecution as a defence   witness?
@@ -517,10 +532,10 @@ Captain, leaving aside the incident in question, would you think of Captain Blac
 Yes, I would.
 
 **George**
- Ah, um.  You sure?  I was rather banking on you saying no.
+ Ah, um. You sure? I was rather banking on you saying no.
 
 **Darling**
-I'm sure.  In fact, I have a list of other orders he's disobeyed,  if it would be useful.  November 16th, 9:15am, 10:23am, 10:24am,  11:17am...
+I'm sure. In fact, I have a list of other orders he's disobeyed, if it would be useful. November 16th, 9:15am, 10:23am, 10:24am,  11:17am...
 
 **George**
 You missed one out, there.
@@ -556,7 +571,7 @@ Um, but you are Captain Balckadder's batman?
 NO!
 
 **George**
-Come on, Baldrick.  Be a bit more helpful, it's me!
+Come on, Baldrick. Be a bit more helpful, it's me!
 
 **Baldrick**
 No it isn't!
@@ -565,16 +580,16 @@ No it isn't!
 Sir, I must protest!
 
 **Melechett**
-Quite right!  We don't need your kind here, Private.  Get out.   Sum up, please.
+Quite right! We don't need your kind here, Private. Get out.  Sum up, please.
 
 **George**
 Oh, right, yes, uhhhh, oh.....Uh, gentlemen, you have heard all the evidence presented here today, but in the end it is up to the conscience of your hearts to decide, and I firmly belive, that like me, you will conclude that Captain Blackadder is in fact, totally and utterly, GUILTY......of nothing more than trying to do his duty under difficult circumstances.
 
 **Melechett**
-Nonsence!  He's a hound and a rutter, and he's going to be shot!   However, before we proceed to the formality of sentancing the   deceased,  I mean the defendant, [Laughs] I think we'd all rather   enjoy the case of the prosecution.  Captain Darling, if you please.
+Nonsence! He's a hound and a rutter, and he's going to be shot!  However, before we proceed to the formality of sentancing the  deceased, I mean the defendant, [Laughs] I think we'd all rather  enjoy the case of the prosecution. Captain Darling, if you please.
 
 **Darling**
-Sir, my case is very simple. I call my first witness, General Sir  Anthony Cecil Hogmaney Melchett.
+Sir, my case is very simple. I call my first witness, General Sir Anthony Cecil Hogmaney Melchett.
 
 **Melechett**
 Ah..umm! [Goes up to the stand]
@@ -583,7 +598,7 @@ Ah..umm! [Goes up to the stand]
 Clever, clever.
 
 **Darling**
-General, did you own a lovely, plump, speckily pigeon called Speckled  Jim, which you hand reared  from a chick and which was your only  childhood friend?
+General, did you own a lovely, plump, speckily pigeon called Speckled Jim, which you hand reared from a chick and which was your only childhood friend?
 
 **Melechett**
 [Hysterical] Yes! [Calmer] Yes, I did.
@@ -598,13 +613,13 @@ Yes, he did!
 [Shouts] Can you see Captain Blackadder anywhere in this courtroom?
 
 **Melechett**
-[Overwrought, pointing his finger at Edmund] YES, THAT'S HIM!!!   THAT'S THE MAN!!!!! AAHHHHH AAAAHHHHHH!!!!!
+[Overwrought, pointing his finger at Edmund] YES, THAT'S HIM!!!  THAT'S THE MAN!!!!! AAHHHHH AAAAHHHHHH!!!!!
 
 **Darling**
 No more questions, Sir.
 
 **Melechett**
-Very good, excellent, first class. Carry on. I therefore have ab-   solutely no hesitation in announcing that the sentence of this   court is: that you Captain Edmund Blackadder be taken from this   place and shot to death by shooting tommorrow at dawn. [Bangs   gavel]. Do you have anything to say?
+Very good, excellent, first class. Carry on. I therefore have ab-  solutely no hesitation in announcing that the sentence of this  court is: that you Captain Edmund Blackadder be taken from this  place and shot to death by shooting tommorrow at dawn. [Bangs  gavel]. Do you have anything to say?
 
 **Blackadder**
 Yes, can I have an alarm call, please?
@@ -639,7 +654,7 @@ The expression, Baldrick, is 'as a do-do'. 'Dead as a do-do'.
 Well, I'll leave you to it then, shall I? [Leaves]
 
 **Baldrick**
-Do not despair, Sir. All my talk of food was jsut a dead herring.   In fact, I have a cunning plan. This is not food, but an escape   kit.
+Do not despair, Sir. All my talk of food was jsut a dead herring.  In fact, I have a cunning plan. This is not food, but an escape  kit.
 
 **Blackadder**
 Good Lord! A saw, a hammer, a chisel, a gun, a change of clothes, a Swiss passport, and a huge false moustache, I may just stand a chance.
@@ -651,7 +666,7 @@ Ah....
 Let's see, what have we here? A small painted wooden duck.
 
 **Baldrick**
-Yeah, I thought if you get caught near water, you can balance   it on the top of your head as a brillaint disguise.
+Yeah, I thought if you get caught near water, you can balance  it on the top of your head as a brillaint disguise.
 
 **Blackadder**
 Yeeeesss, I would, of course, have to escape first. Ah, but what's this, unless I'm much mistaken, a hammer and a chisel?
@@ -663,7 +678,7 @@ You *are* much mistaken!
 A pencil and a miniature trumpet.
 
 **Baldrick**
-Yes, a pencil so you can drop me a postcard to tell me how the break   out went and a small little tiny miniature trumpet in case during   your escape, you have to win favour with a difficult child.
+Yes, a pencil so you can drop me a postcard to tell me how the break  out went and a small little tiny miniature trumpet in case during  your escape, you have to win favour with a difficult child.
 
 **Blackadder**
 Baldrick, I don't want to spend my last precious hours rummaging through this feeble collection of stocking-fillers. Now let me ask you some simple questions: is there are a saw in this bag?
@@ -705,13 +720,13 @@ Yes, Sir, of course I wouldn't forget a change of clothes.
 Ah, now that's something, let's see.....a Robin Hood costume.
 
 **Baldrick**
-I put in a French peasant's outfit first, but then I thought   'What if you arrive in a French peasant's village and they're   in the middle of a fancy dress party?'
+I put in a French peasant's outfit first, but then I thought  'What if you arrive in a French peasant's village and they're  in the middle of a fancy dress party?'
 
 **Blackadder**
 And what if I arrive in a French peasant village, dressed in a Robin Hood costume and there *isn't* a fancy dress party?
 
 **Baldrick**
-Well, to be quite frank, Sir, I didn't consider that eventuality,   because if you did, you'd stick out like a.....
+Well, to be quite frank, Sir, I didn't consider that eventuality,  because if you did, you'd stick out like a.....
 
 **Blackadder**
 [Interrupting] Like a man standing in a lake with a small painted wooden duck on his head?
@@ -734,13 +749,13 @@ Alright. Aaahhmm, thank you, Baldrick, we'll finish this picnic later.
 Do you mind if I disturb you for a moment, Sir?
 
 **Blackadder**
-No, no, not at all.  My diary's pretty empty this week.  Let's see, Thursday morning, get shot, yes, that's about it, actually.
+No, no, not at all. My diary's pretty empty this week. Let's see, Thursday morning, get shot, yes, that's about it, actually.
 
 **Perkins**
 It's just there's a few chaps out here would like a bit of a chinwag.
 
 **Blackadder**
-Oh, loveley.  Always keen to meet new poeple.
+Oh, loveley. Always keen to meet new poeple.
 
 **Perkins**
 Corpral Jones and Privates Spacer, Robinson, and Tipperwick
@@ -748,7 +763,7 @@ Corpral Jones and Privates Spacer, Robinson, and Tipperwick
 All: Hello
 
 **Blackadder**
-Oh, nice of you to drop by.  And what do you do?
+Oh, nice of you to drop by. And what do you do?
 
 Leader: We're your firing squad, Sir.
 
@@ -761,12 +776,12 @@ Leader: Shut up, lad.
 
 Squad man 2: Sir!
 
-Leader: You see, us firing squads are a bit like taxmen, Sir, everyone hates us, but we're just doin' our job,  'aven't we, Sir?
+Leader: You see, us firing squads are a bit like taxmen, Sir, everyone hates us, but we're just doin' our job, 'aven't we, Sir?
 
 **Blackadder**
 My heart bleeds for you.
 
-Leader: Well, Sir, we aim to please.  Just a little firing squad joke there, Sir!  You see, Sir, we take pride in the termanatory service we supply.  So, is there any particular area you'd like us to go for, hmm? We can aim anywhere.
+Leader: Well, Sir, we aim to please. Just a little firing squad joke there, Sir! You see, Sir, we take pride in the termanatory service we supply. So, is there any particular area you'd like us to go for, hmm? We can aim anywhere.
 
 **Blackadder**
 Well, in that case, just above my head might be a good spot.
@@ -780,12 +795,12 @@ Squad man 3: A good pulse and jugular, there as well.
 **Blackadder**
 Look, I'm sorry, I know you mean to be friendly, but I hope you won't take it amiss if I ask you to sod off and die.
 
-Leader: No, no, no, no, no, no, no, fair enough, 'course not, Sir.  No one likes being shot first thing in the morning, do they?  No, no, no, So, look foreward to seeing you tomorow, Sir.  You'll have a blindfold on of course, but you'll recognize me.  I'm the one that says, "Ready, aim, fire!"
+Leader: No, no, no, no, no, no, no, fair enough, 'course not, Sir. No one likes being shot first thing in the morning, do they? No, no, no, So, look foreward to seeing you tomorow, Sir. You'll have a blindfold on of course, but you'll recognize me. I'm the one that says, "Ready, aim, fire!"
 
 **Blackadder**
-Can I ask you to leave a pause between the word "aim" and the word "fire"?  Thirty or forty years, perhaps?
+Can I ask you to leave a pause between the word "aim" and the word "fire"? Thirty or forty years, perhaps?
 
-Leader: Ahh, wish I could pause, Sir.  I really wish I could, but I can't, you see, cos I'm a gabbler, you see.
+Leader: Ahh, wish I could pause, Sir. I really wish I could, but I can't, you see, cos I'm a gabbler, you see.
 
 [Lots of inaudible lines, sorry]
 
@@ -924,7 +939,7 @@ You think that!
 No, it hasn't helped.
 
 **Baldrick**
-Yes it has, Sir. Your Uncle Rupert who's just been made Minister   of War.
+Yes it has, Sir. Your Uncle Rupert who's just been made Minister of War.
 
 **George**
 Of course. Uncle Rupert shall be made Minister of War. Baldrick, I'll, I'll send him a telegram and he'll, he'll pull strings and scratch backs and fiddle with nobs, and....
@@ -1098,4 +1113,5 @@ As I suspected. Now, I'm not a religious man, as you know. Henceforth, I shall n
 
 **Blackadder**
 Captain Blackadder. Ah, Captain Darling. Well, you know, some of us just have friends in high places, I suppose. Yes, I can hear you per- fectly. You want what? You want two volunteers for a mission into No Man's Land, Code name: Operation Certain Death. yes, yes I think I have just the fellows. [hangs up; to George and Baldrick] God is *very* quick these days.
-                 ***FINIS***
+
+***FINIS***
