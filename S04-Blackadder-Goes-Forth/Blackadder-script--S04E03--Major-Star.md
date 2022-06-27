@@ -5,60 +5,78 @@ Major Star
 
 ---------------------------------------------------------------------------
 
-(in the army barracks, sound of whistling is heard)
+# Blackadder goes Forth: Episode 3: Major Star
 
-(Edmund sighs)
+## DRAMATIS PERSONAE
+
+E: Captain Edmund Blackadder
+B: Private S Baldrick
+G: Lieutenant The Honourable George Colthurst St. Barleigh
+D: Captain Kevin Darling
+M: General Sir Anthony Cecil Hogmanay Melchett
+
+## SCENE 1: THE DUG-OUT
+
+> George is sitting on the table oiling a cricket bat and whistling irritatingly. Blackadder is lying on his bed getting irritated. Blackadder does a big sigh.
 
 **George**
-You're a bit cheezed off, Sir?
+You a bit cheesed off, Sir?
 
 **Blackadder**
-George, the day this war began I was cheezed off. Within ten minutes of you turning up, I finished the cheeze and moved on to the coffee and cigars. And at this late stage, I'm in a cab with two lady com- panions on my way to the Pink Pussycat in Lower Regency.
+George, the day this war began I was cheesed off. Within ten minutes of you turning up, I finished the cheese and moved on to the coffee and cigars. And at this late stage, I'm in a cab with two lady companions on my way to the Pink Pussycat in Lower Regency Street.
 
 **George**
-Oh well, because if you are cheezed off, you know what would cheer you up, alot of Charlie Chaplin films. Oh, I love Old Chappers, don't you, Cap?
+Oh well, because if you are cheesed off, you know what would cheer you up? A Charlie Chaplin film. Oh, I love old Chappers, don't you, Cap?
 
 **Blackadder**
-Unfortuately no I don't. I find his films about as funny as getting an arrow through the neck and discovering there's a gas bill tied to it.
+Unfortuately, no, I don't. I find his films about as funny as getting an arrow through the neck and then discovering there's a gas bill tied to it.
 
 **George**
-Ah, beg pardon, Sir, but come off! His films are ball-bouncingly funny.
+Oh, beg pardon, Sir, but come off! His films are ball-bouncingly funny.
 
 **Blackadder**
 Rubbish!
 
 **George**
-Alright, why let's consult the men for a casting vote, shall we? Bal- drick?
+Well ,alright, why let's consult the men for a casting vote, shall we? Baldrick!
+
+> Baldrick enters.
 
 **Baldrick**
-(entering) Sir!
+Sir?
 
 **George**
 Charlie Chaplin, Baldrick. What do you make of him?
 
 **Baldrick**
-Oh, Sir, he's as funny as a vegetable that's grown into a rude and   amusing shape, Sir.
+Oh, Sir, he's as funny as a vegetable that's grown into a rude and amusing shape, Sir.
 
 **Blackadder**
-So you agree with me. Not at all funny?
+So you agree with me. Not at all funny.
 
 **George**
-Oh come on, skipper, it ain't fair. I haven't asked for all of this. When he kicked that fellow in the backside, I thought I'd die!
+Oh, come on, skipper, it ain't fair. I haven't asked for all of this. When he kicked that fellow in the backside, I thought I'd die!
 
 **Blackadder**
-Well, if that's your idea of comedy, we can provide our own without (??) for the priviledge. (kicks Baldrick) There, you find that funny?
+Well, if that's your idea of comedy, we can provide our own without expending a ha'penny for the privilege.
+
+> He gets up and knocks Baldrick's cap to the ground. As Baldrick bends to pick it up, Blackadder kicks Baldrick in the pants.
+
+There, did you find that funny?
 
 **George**
 Well, no of course not, Sir, but you see, Chaplin is a genius.
 
 **Blackadder**
-He certainly is a genuis, George. He invented a way of getting a million dollars a year by wearing stupid trousers. Did you find that funny, Baldrick?
+He certainly is a genuis, George. He invented a way of getting a million dollars a year for wearing a pair og stupid trousers. Did you find that funny, Baldrick?
 
 **Baldrick**
 What funny, Sir?
 
+> Blackadder chucks Baldrick's hat on the floor again, Baldrick bends down and Blackadder kicks him.
+
 **Blackadder**
-(kicks Baldrick again) That funny.
+That funny.
 
 **Baldrick**
 No, Sir, you mustn't do that to me, Sir, because that is a bourgois   act of repression, Sir.
@@ -949,4 +967,56 @@ Not at all Darling. Uh, care for a Liquorice Allsort?
 
 **Darling**
 [accepts it....which turns out to be Baldrick's dead slug] Well,  thank you. [eats it]
-                 *****FINIS****
+
+[CLOSING CREDITS]
+                                ----------
+                           Captain Edmund Blackadder
+                                ROWAN ATKINSON
+
+                             Private S. Baldrick
+                                TONY ROBINSON
+
+                           General Sir Anthony Cecil
+                               Hogmanay Melchett
+                                  STEPHEN FRY
+
+                           Lieutenant the Honourable
+                         George Colthurst St. Barleigh
+                                  HUGH LAURIE
+
+                             Captain Kevin Darling
+                                 TIM McINNERNY
+
+                                Title Music
+                         Composed and Arranged by
+                              HOWARD GOODALL
+
+                                 Played by
+                       The Band of the 3rd Battalion
+                        The Royal Anglian Regiment
+                             (The Pompadours)
+
+                                Bandmaster
+                             WOI TIM PARKINSON
+
+                         P/BR.  647989  Libotte, J
+                         Vis/E.  110143  Turner, R
+                        Tech/Co. 364007  Massen, D
+                          V/M  420372  Abbott, C
+                        VTE.  614981  Wadsworth, C
+                         Cm/S.  841842  Hoare, J
+                         S/Svr.  733731  Deane, M
+                         Dep/Svr.  713429  Way, N
+                        L/Dr.  988212  Bristow, R
+                        P/Mgr.  323476  Cooper, D
+                       P/Att.  114209  Sharples, V
+                         AFM  529614  Kennedy, J
+                       C/Dgr.  368807  Hardinge, A
+                        M/V Dgr.  82641  Noble, C
+                          Dgr.  404371  Hull, C
+
+                         Dir.  232418  Boden, R
+
+                         Prod.  597602  Lloyd, J
+
+                          (c) BBC TV MCMLXXXIX

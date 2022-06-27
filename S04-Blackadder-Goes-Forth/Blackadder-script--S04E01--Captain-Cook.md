@@ -612,6 +612,7 @@ Well, I'm not having anyone staring in disbelief at *my willy suspension*. Now, 
 > Blackadder strikes a pose for the picture.
 
 ## SCENE 4: THE DUG-OUT
+
 > An hour later. Blackadder, George, and Baldrick are inspecing the painting.
 
 **Blackadder**
@@ -757,7 +758,7 @@ About thirty-five miles behind you.
 Right, well stand by your beds. Let's have a look at this artist of yours, Blackadder. Next to me, Darling.
 
 **Darling**
-Thank you, Sir. 
+Thank you, Sir.
 [SITS DOWN NEXT TO MELCHETT]
 
 **Melchett**
@@ -778,7 +779,6 @@ This is called "War".
 
 [SHOWS HIS OWN PAINTING]
 > The painting is not good.
-
 
 **Melchett**
 Damn silly title George. Looks more like a couple of his socks and a stick of pineapple to me.
@@ -808,7 +808,7 @@ He's called it My *Family and other Animals*.
 Oh, good Lord no.
 
 **Blackadder**
-Well, I'm afraid that's about it, Sir. Apart from... this little thing. 
+Well, I'm afraid that's about it, Sir. Apart from... this little thing.
 
 [SHOW GEORGE'S PAINTING]
 
@@ -967,7 +967,9 @@ Ah, hm. That is a point. I tell you what: we'll send up a couple of flares. You'
 **Blackadder**
 Oh, excellent, excellent. Glad I checked.
                ---------------
+
 ## SCENE 6: No-Man's Land
+
 > Blackadder, George and Baldrick are crawling through very dangerous-looking territory.
 
 **Blackadder**
@@ -1046,7 +1048,7 @@ Well, on this occasion I've been stupidest of all.
 **George**
 Oh, now, Sir! I will not have that! Baldrick and I will always be more stupid than you. Isn't that right, Baldrick?
 
-[STANDING UP] 
+[STANDING UP]
 
 Stupid, stupid, stupid.
 
@@ -1076,6 +1078,7 @@ Oh, Sir, just one thing. If we should happen to tread on a mine, what do we do?
 Well, normal procedure, Lieutenant, is to jump 200 feet into the air and scatter yourself over a wide area.
 
 ## SCENE 7: STAFF HQ
+
 > George and Blackadder stand at attention. Melchett and Darling are inspecting the map. Now the entire German army is massed opposite Blackadder's trench.
 
 **Darling**
@@ -1140,6 +1143,7 @@ Good luck against those elephants...
 [BLACKADDER AND GEORGE SALUTE AND LEAVE.]
 
 ## SCENE 8: THE DUG-OUT
+
 > Blackadder and George enter. Baldrick has been cooking.
 
 **Blackadder**
@@ -1178,6 +1182,7 @@ Yeah, it's rat that's been...
 ...run over by a van. No thank you, Baldrick. Although it gives me an idea. Telephone please.
 
 ## SCENE 9: STAFF HQ
+
 > A candle-lit table is set up with crystal goblets and salt and pepper, with china dishes and silver serving dishes.
 
 > Darling and Melchett are finishing their main course and the pudding waits on a giant silver platter.
@@ -1192,7 +1197,7 @@ Yes. God, I wish I were out there with them, dodging the bullets, instead of hav
 My thoughts exactly, Sir. Damn this Château Lafite.
 
 **Melchett**
-He's a very brave man, Blackadder. And of course that Lieutenant of his, George. Cambridge man, you know. His uncle Bertie and I used to break wind for our college. 
+He's a very brave man, Blackadder. And of course that Lieutenant of his, George. Cambridge man, you know. His uncle Bertie and I used to break wind for our college.
 
 > He takes a bite.
 
@@ -1234,8 +1239,8 @@ Ah, hm, Hm, HM , Ah, Oh, OH!! Jumping giblets! Are  you sure these are real rais
 Oh yes, I'm sure they are, Sir. Everything will be alright, once the cream custard arrives.
 
 ## SCENE 10: THE DUG-OUT
-> Enter Blackadder, George and Baldrick with false moustaches and chefs' coats on after their night of catering at HQ. Baldrick is carrying a jug and a small kitten.
 
+> Enter Blackadder, George and Baldrick with false moustaches and chefs' coats on after their night of catering at HQ. Baldrick is carrying a jug and a small kitten.
 
 **George**
 Well, that was all jolly good fun, Sir. But dash it all, we appear to have missed the big push.
@@ -1244,10 +1249,23 @@ Well, that was all jolly good fun, Sir. But dash it all, we appear to have misse
 Oh damn, so we have. One thing puzzles me, Baldrick; how did you manage to get so much custard out of such a small cat?
 
 [CLOSING CREDITS]
-                                      ----------
+                                ----------
+                           Captain Edmund Blackadder
+                                ROWAN ATKINSON
 
-                           Captain Kevin Darling
-                               TIM McINNERY
+                             Private S. Baldrick
+                                TONY ROBINSON
+
+                           General Sir Anthony Cecil
+                               Hogmanay Melchett
+                                  STEPHEN FRY
+
+                           Lieutenant the Honourable
+                         George Colthurst St. Barleigh
+                                  HUGH LAURIE
+
+                             Captain Kevin Darling
+                                 TIM McINNERNY
 
                                 Title Music
                          Composed and Arranged by
