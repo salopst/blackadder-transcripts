@@ -68,7 +68,7 @@ There, did you find that funny?
 Well, no of course not, Sir, but you see, Chaplin is a genius.
 
 **Blackadder**
-He certainly is a genuis, George. He invented a way of getting a million dollars a year for wearing a pair og stupid trousers. Did you find that funny, Baldrick?
+He certainly is a genuis, George. He invented a way of getting paid a million dollars a year for wearing a pair of stupid trousers. Did you find that funny, Baldrick?
 
 **Baldrick**
 What funny, Sir?
@@ -79,74 +79,80 @@ What funny, Sir?
 That funny.
 
 **Baldrick**
-No, Sir, you mustn't do that to me, Sir, because that is a bourgois   act of repression, Sir.
+No, Sir And you mustn't do that to me, Sir, because that is a bourgeois act of repression, Sir.
 
 **Blackadder**
 What?
 
 **Baldrick**
-I think I smelt it, Sir, there's something afoot in the wind. The   huddled masses yearning to be free.
+Haven't you smelt it, Sir? There's something afoot in the wind. The huddled masses yearning to be free.
 
 **Blackadder**
-Baldrick, have you been through the diesel oil again?
+Baldrick, have you been at the diesel oil again?
 
 **Baldrick**
-No, Sir, I've been sopping the milk of freedom. Already our Russian   comrades are poised on the brink of Revolution. And here too, Sir,   the huddled what's-names such as myself, Sir, are ready to throw   off the hated oppressors like you and the Lieutenant. Present com   pany accepted, Sir.
+No, Sir. I've been supping the milk of freedom. Already our Russian comrades are poised on the brink of Revolution. And here too, Sir, the huddled what's-names such as myself, Sir, are ready to throw   off the hated oppressors like you and the Lieutenant. Present company excepted, Sir.
 
 **Blackadder**
 Go and clean out the latrines.
 
 **Baldrick**
-Yes, Sir, right away, Sir.
+Yes, Sir. Right away, Sir.
 
 **George**
-Now the reason why Chaplin is so funny, because he's part of a great British music hall tradition.
+You see, now the reason why Chaplin is so funny is because he's part of the great British music-hall tradition.
 
 **Blackadder**
-Oh yes, the Great British Music Hall Tradition. Two men, with incred- ibly unconvincing Cockney accents going, "what's up with you then? What's up with me then? Yeah, what's up with you then? (????????)" GET ON WITH IT!!!
+Oh yes, the Great British music-hall tradition. Two men, with incredibly unconvincing Cockney accents going: "what's up with you then? What's up with me then? Yeah, what's up with you then? I'll tell you what's up with me then. I'm right browned off, that's what's up with me. Right browned off? Yeah. right browned off." GET ON WITH IT!!!
 
 **George**
-Now, Sir, that was funny! You should have gotten a part yourself!
+Now, Sir, that was funny! You should go on the boards yourself!
 
 **Blackadder**
 Thank you, George, but if you don't mind, I'd rather have my tongue beaten wafer-thin by a steak tenderiser and then stapled to the floor with a croquet hoop.
 
-(loud voices are heard outside)
+> From the trenches outside comes a loud cheer. Baldrick enters with a bucket and newspaper.
 
 **Baldrick**
-(rushing in) Sir, Sir, it's all over the trenches!
+Sir, Sir, it's all over the trenches!
 
 **Blackadder**
 Well, mop it up then.
 
 **Baldrick**
-No, Sir, the news. The Russian Revolution has started. The masses   have risen up and shoveled their nobs!
+No, Sir.The news.
+
+> He gives the newspaper to Blackadder, who sits on the bed to read it.
+
+The Russian Revolution have started. The masses have risen up and shot all their nobs!
 
 **George**
 Well, hurrah!
 
+> Blackadder is engrossed in the paper.
+
 **Blackadder**
-(reading a newspaper) Oh no, the Russians have pulled out of the war.
+Oh, no, the bloody Russians have pulled out of the war.
 
 **George**
-Well, we soon sawed them off, didn't we, Sir? Miserable slant-eye, sausage eating swine.
+Humph! Well, we soon saw them off, didn't we, Sir? Miserable slant-eyed, sausage-eating swine.
 
 **Blackadder**
 The Russians are on *our* side, George.
 
 **George**
-Oh really?
+Are they? Oh.
 
 **Blackadder**
 And they've abandoned the Eastern Front.
 
 **Baldrick**
-And they've overthrown Nicholas II who used to be bizzare.
+And they've overthrown Nicholas II who used to be bizarre.
 
 **Blackadder**
-Who used to be *the czar*, Baldrick. The point is, now that the Russians have made peace with the Kaiser. At this very moment, three quarters of a million Germans are leaving the Russian Front and coming over *here* with the express purpose of using my nipples for target practise. There's only one thing for it, I'll have to desert and I'm going to have to do it....right now.
+Who used to be *the czar*, Baldrick. The point is, now that the Russians have made peace with the Kaiser, at this very moment, three quarters of a million Germans are leaving the Russian Front and coming over *here* with the express purpose of using my nipples for target practice. There's only one thing for it. I'm going to have to desert. And I'm going to have to do it right now.
 
-(enter General Melchett)
+> Blackadder reaches for his coat and is about to exit as Melchett come through the door.
 
 **Melechett**
 Are you leaving us, Blackadder?
@@ -155,7 +161,7 @@ Are you leaving us, Blackadder?
 No, Sir.
 
 **Melechett**
-Well I'm relieved to hear it. I need you to help me shoot more   deserters later on. There have been some subversive mutterings   amongst the men. You'll recall the French army last year at   Verdun where the top eschelons suffered from horrendeous uprisings   from the bottom.
+Well, I'm relieved to hear it. I need you to help me shoot more   deserters later on. There have been some subversive mutterings   amongst the men. You'll recall the French army last year at   Verdun where the top eschelons suffered from horrendeous uprisings   from the bottom.
 
 **Blackadder**
 Yes, Sir, but surely that was traced to a shipment of garlic eclairs.
