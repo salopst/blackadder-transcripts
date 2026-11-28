@@ -1,0 +1,278 @@
+/* --- Base & Typography --- */
+:root {
+  --bg-color: #f7f7f7;
+  --text-main: #1a1a1a;
+  --text-muted: #666;
+  --card-radius: 12px;
+  --row-radius: 6px;
+  
+  /* Theme Colors matching the image */
+  --color-red: #e55555;
+  --color-green: #7eb56e;
+  --color-blue: #4f8ecc;
+  --color-orange: #d89c4a;
+  
+  /* Soft backgrounds for the tables */
+  --bg-red: #f7f4f4;
+  --bg-green: #f5f7f4;
+  --bg-blue: #f2f5f8;
+  --bg-orange: #faf6f0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.5;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Headers --- */
+.section-header {
+  margin-bottom: 1.5rem;
+}
+
+.section-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  font-style: italic;
+  color: #333;
+}
+
+.accent-line {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(to right, var(--color-blue) 50%, var(--color-red) 50%);
+  border-radius: 2px;
+  margin-top: 0.5rem;
+}
+
+.mt-large {
+  margin-top: 3rem;
+}
+
+/* --- Season Cards (Top Section) --- */
+.season-cards-wrapper {
+  overflow-x: auto;
+  padding-bottom: 1rem;
+  /* Hide scrollbar for a cleaner look */
+  scrollbar-width: none; 
+}
+.season-cards-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.season-cards {
+  display: flex;
+  gap: 1rem;
+  min-width: max-content;
+}
+
+.season-card {
+  position: relative;
+  width: 240px;
+  height: 320px;
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  transition: transform 0.2s ease;
+}
+
+.season-card:hover {
+  transform: translateY(-4px);
+}
+
+.season-card img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.season-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.2) 60%, transparent 100%);
+  z-index: 2;
+}
+
+.card-content {
+  position: relative;
+  z-index: 3;
+  padding: 1.25rem;
+  color: white;
+}
+
+.card-title {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.card-subtitle {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+}
+
+/* --- Filter Action --- */
+.filter-action {
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+.pill-btn {
+  background: transparent;
+  border: 1px solid var(--color-blue);
+  color: var(--color-blue);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pill-btn:hover {
+  background: rgba(79, 142, 204, 0.1);
+}
+
+/* --- Table Grid (Bottom Section) --- */
+.table-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.table-card {
+  background: #fff;
+  border-radius: var(--card-radius);
+  padding: 1.25rem;
+  border: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+}
+
+/* Table Headers */
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  margin-bottom: 1rem;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.avatar-red { background: var(--color-red); }
+.avatar-green { background: var(--color-green); }
+.avatar-blue { background: var(--color-blue); }
+.avatar-orange { background: var(--color-orange); }
+
+.table-header h2 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.count {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.count.red { color: var(--color-red); }
+.count.green { color: var(--color-green); }
+.count.blue { color: var(--color-blue); }
+.count.orange { color: var(--color-orange); }
+
+/* Background tints for the rows based on the season */
+#season-1 { background: var(--bg-red); }
+#season-2 { background: var(--bg-green); }
+#season-3 { background: var(--bg-blue); }
+#season-4 { background: var(--bg-orange); }
+
+/* Table Rows (Links) */
+.table-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.table-row {
+  display: block;
+  background: #fff;
+  padding: 0.75rem 1rem;
+  border-radius: var(--row-radius);
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+}
+
+.table-row:hover {
+  /* Hover effect matches the table's theme color */
+  border-color: rgba(0,0,0,0.1);
+  transform: translateX(4px);
+}
+
+#season-1 .table-row:hover { border-color: var(--color-red); color: var(--color-red); }
+#season-2 .table-row:hover { border-color: var(--color-green); color: var(--color-green); }
+#season-3 .table-row:hover { border-color: var(--color-blue); color: var(--color-blue); }
+#season-4 .table-row:hover { border-color: var(--color-orange); color: var(--color-orange); }
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+  .section-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .season-card {
+    width: 200px;
+    height: 280px;
+  }
+}
