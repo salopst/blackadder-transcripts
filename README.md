@@ -29,6 +29,17 @@ I've since found out that— and it should have been bloody obvious that that ww
 
 For the most part, the transcripts are taken from the aired shows, and not from the published scripts. There is some variation between the two.
 
+## Transcription to .foundation
+Gereric instructions to AI when dealing with transcriptions:
+- Adhere strictly to .fountain best practices and syntax
+- Replace and typographical punctuation with plain ASCII chars
+- British English is base
+- Keep archaisms (eg elided 'e' in captur'd)
+- Capitalize God, King, Majesty, Sir according to period rules.
+- check for em and en dash consistency; apply stricly
+- All notes or other material not part of .fountain structure to go into comments. /* comment */ I think.
+
+
 ## References
 
 - [0] <https://en.wikipedia.org/wiki/Blackadder>
