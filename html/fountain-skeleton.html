@@ -1,0 +1,64 @@
+<!--
+/fountain-skeleton.html
+2026-11-29T10:39:24
+-->
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Blackadder — S01E01: The Foretelling</title>
+  <link rel="stylesheet" href="styles/fountain.css" />
+</head>
+
+<body>
+  <header class="script-meta">
+    <h1>The Blackadder — S01E01: The Foretelling</h1>
+    <p>Written by Richard Curtis and Rowan Atkinson</p>
+    <button type="button" id="toggle-notes" aria-pressed="false">
+      Toggle transcriber notes
+    </button>
+  </header>
+
+  <main>
+    <article class="script" aria-label="Screenplay transcript">
+      <div class="note">
+        faceReconciled from personal .txt and .md archives (posted to Usenet); intentional Shakespearean spellings like
+        "black-fac'd" preserved.
+      </div>
+
+      <h2 class="scene-heading">INT. CASTLE - THE GREAT HALL - NIGHT</h2>
+
+      <p class="action">
+        Various nobles and lords are gathered for a great feast. KING RICHARD
+        III addresses the hall.
+      </p>
+
+      <div class="character">KING RICHARD III</div>
+      <p class="dialogue">
+        Now is the summer of our sweet content,
+        Made o'ercast winter by these Tudor clouds.
+        And I that am not shaped for black-fac'd war,
+      </p>
+
+      <div class="character">EDMUND</div>
+      <div class="parenthetical">(stands, raising his goblet)</div>
+      <p class="dialogue">Hurray, hurray, absolutely! Hurray!</p>
+
+      <div class="transition">CUT TO:</div>
+    </article>
+  </main>
+
+  <script>
+    const button = document.getElementById("toggle-notes");
+    const script = document.querySelector(".script");
+
+    button?.addEventListener("click", () => {
+      const isOpen = script?.classList.toggle("show-notes") ?? false;
+      button.setAttribute("aria-pressed", String(isOpen));
+    });
+  </script>
+</body>
+
+</html>
