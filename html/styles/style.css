@@ -1,0 +1,518 @@
+/* ==========================================================================
+   1. Custom Properties & Base Reset
+   ========================================================================== */
+:root {
+  /* Media & Cropping */
+  --hero-src: url('hero-image.jpg');
+  --avatar-s1: 20% 40%;
+  --avatar-s2: 40% 40%;
+  --avatar-s3: 60% 40%;
+  --avatar-s4: 80% 40%;
+
+  /* Palette & Surfaces */
+  --bg-color: #f7f7f7;
+  --surface-card: #ffffff;
+  --text-main: #1a1a1a;
+  --text-muted: #666666;
+
+  /* Theme Accents (Seasons) */
+  --color-red: #e55555;
+  --color-green: #7eb56e;
+  --color-blue: #4f8ecc;
+  --color-orange: #d89c4a;
+
+  /* Theme Accents (Specials) */
+  --color-lavender: #9d81d6;
+  --color-teal: #4bb3a5;
+  --color-pink: #d67f9f;
+  --color-grey: #7f8c8d;
+  --color-gold: #c9a857;
+
+  /* Soft Season Table Tints */
+  --bg-red: #f7f4f4;
+  --bg-green: #f5f7f4;
+  --bg-blue: #f2f5f8;
+  --bg-orange: #faf6f0;
+
+  /* Soft Special Table Tints */
+  --bg-lavender: #f7f5fa;
+  --bg-teal: #f2faf9;
+  --bg-pink: #fcf5f7;
+  --bg-grey: #f4f6f6;
+  --bg-gold: #fcfbf5;
+
+  /* Radii & Elevation */
+  --card-radius: 12px;
+  --row-radius: 6px;
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.02);
+  --shadow-row: 0 1px 3px rgba(0, 0, 0, 0.02);
+  --shadow-hero: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.5;
+  padding: 2rem 1rem;
+}
+
+/* ==========================================================================
+   2. Layout & Shared Typography
+   ========================================================================== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mt-large {
+  margin-top: 3rem;
+}
+
+.section-header {
+  margin-bottom: 1.5rem;
+}
+
+.section-header h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  font-style: italic;
+  color: #333333;
+}
+
+.accent-line {
+  width: 60px;
+  height: 4px;
+  margin-top: 0.5rem;
+  border-radius: 2px;
+  background: linear-gradient(to right, var(--color-blue) 50%, var(--color-red) 50%);
+}
+
+/* ==========================================================================
+   3. Header & Search
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 1rem 0;
+  background-color: var(--surface-card);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.site-logo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: var(--text-main);
+}
+
+.site-logo span {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: italic;
+  margin-left: 0.25rem;
+  color: var(--text-muted);
+}
+
+.search-container {
+  flex-grow: 1;
+  max-width: 400px;
+  margin-left: auto;
+}
+
+.search-container form {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 0.6rem 2.5rem 0.6rem 1rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.875rem;
+  background-color: var(--bg-color);
+  outline: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-container input:focus {
+  background-color: var(--surface-card);
+  border-color: var(--color-blue);
+  box-shadow: 0 0 0 3px rgba(79, 142, 204, 0.15);
+}
+
+.search-container button {
+  position: absolute;
+  right: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.search-container button:hover {
+  color: var(--color-blue);
+}
+
+/* ==========================================================================
+   4. Hero & Avatars
+   ========================================================================== */
+.hero-image-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 2rem auto 0;
+  padding: 0 1rem;
+  border-radius: var(--card-radius);
+  overflow: hidden;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-shadow: var(--shadow-hero);
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--surface-card);
+}
+
+.avatar-img {
+  background-image: var(--hero-src);
+  background-size: 400% auto;
+  background-repeat: no-repeat;
+  border: 3px solid transparent; 
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.avatar-s1 { background-position: 10% 30%; }
+.avatar-s2 { background-position: 37% 30%; }
+.avatar-s3 { background-position: 63% 30%; }
+.avatar-s4 { background-position: 90% 30%; }
+
+/* Solid colors for Season text fallbacks */
+.avatar-red    { background-color: var(--color-red); }
+.avatar-green  { background-color: var(--color-green); }
+.avatar-blue   { background-color: var(--color-blue); }
+.avatar-orange { background-color: var(--color-orange); }
+
+/* Solid colors for Specials */
+.avatar-lavender { background-color: var(--color-lavender); }
+.avatar-teal     { background-color: var(--color-teal); }
+.avatar-pink     { background-color: var(--color-pink); }
+.avatar-grey     { background-color: var(--color-grey); }
+.avatar-gold     { background-color: var(--color-gold); }
+
+/* ==========================================================================
+   5. Season Cards & Filter Controls
+   ========================================================================== */
+.season-cards-wrapper {
+  overflow-x: auto;
+  padding-bottom: 1rem;
+  scrollbar-width: none;
+}
+
+.season-cards-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.season-cards {
+  display: flex;
+  gap: 1rem;
+  min-width: max-content;
+}
+
+.season-card {
+  position: relative;
+  width: 240px;
+  height: 320px;
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  transition: transform 0.2s ease;
+}
+
+.season-card:hover {
+  transform: translateY(-4px);
+}
+
+.season-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.season-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.85) 0%,
+    rgba(0, 0, 0, 0.2) 60%,
+    transparent 100%
+  );
+  z-index: 2;
+}
+
+.card-content {
+  position: relative;
+  z-index: 3;
+  padding: 1.25rem;
+  color: var(--surface-card);
+}
+
+.card-title {
+  display: block;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.card-subtitle {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+}
+
+.filter-action {
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+.pill-btn {
+  background: transparent;
+  border: 1px solid var(--color-blue);
+  color: var(--color-blue);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.pill-btn:hover {
+  background-color: rgba(79, 142, 204, 0.1);
+}
+
+/* ==========================================================================
+   6. Tables & Episode Rows
+   ========================================================================== */
+.table-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.table-card {
+  background-color: var(--surface-card);
+  border-radius: var(--card-radius);
+  padding: 1.25rem;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: var(--shadow-card);
+}
+
+/* Season Backgrounds */
+#season-1 { background-color: var(--bg-red); }
+#season-2 { background-color: var(--bg-green); }
+#season-3 { background-color: var(--bg-blue); }
+#season-4 { background-color: var(--bg-orange); }
+
+/* Special Backgrounds */
+#special-01 { background-color: var(--bg-lavender); }
+#special-02 { background-color: var(--bg-teal); }
+#special-03 { background-color: var(--bg-pink); }
+#special-04 { background-color: var(--bg-grey); }
+#special-05 { background-color: var(--bg-gold); }
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.table-header h2 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.count {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* Count Colors */
+.count.red      { color: var(--color-red); }
+.count.green    { color: var(--color-green); }
+.count.blue     { color: var(--color-blue); }
+.count.orange   { color: var(--color-orange); }
+.count.lavender { color: var(--color-lavender); }
+.count.teal     { color: var(--color-teal); }
+.count.pink     { color: var(--color-pink); }
+.count.grey     { color: var(--color-grey); }
+.count.gold     { color: var(--color-gold); }
+
+/* --- Themed Avatar Borders (Seasons) --- */
+#season-1 .avatar-img { border-color: var(--color-red); }
+#season-2 .avatar-img { border-color: var(--color-green); }
+#season-3 .avatar-img { border-color: var(--color-blue); }
+#season-4 .avatar-img { border-color: var(--color-orange); }
+
+.table-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.table-row {
+  display: block;
+  background-color: var(--surface-card);
+  padding: 0.75rem 1rem;
+  border-radius: var(--row-radius);
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid transparent;
+  box-shadow: var(--shadow-row);
+  transition: transform 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.table-row:hover {
+  border-color: rgba(0, 0, 0, 0.1);
+  transform: translateX(4px);
+}
+
+/* Row Hover Colors (Seasons) */
+#season-1 .table-row:hover { border-color: var(--color-red);    color: var(--color-red); }
+#season-2 .table-row:hover { border-color: var(--color-green);  color: var(--color-green); }
+#season-3 .table-row:hover { border-color: var(--color-blue);   color: var(--color-blue); }
+#season-4 .table-row:hover { border-color: var(--color-orange); color: var(--color-orange); }
+
+/* Row Hover Colors (Specials) */
+#special-01 .table-row:hover { border-color: var(--color-lavender); color: var(--color-lavender); }
+#special-02 .table-row:hover { border-color: var(--color-teal);     color: var(--color-teal); }
+#special-03 .table-row:hover { border-color: var(--color-pink);     color: var(--color-pink); }
+#special-04 .table-row:hover { border-color: var(--color-grey);     color: var(--color-grey); }
+#special-05 .table-row:hover { border-color: var(--color-gold);     color: var(--color-gold); }
+
+/* ==========================================================================
+   7. Responsive Breakpoints
+   ========================================================================== */
+@media (max-width: 768px) {
+  .section-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .season-card {
+    width: 200px;
+    height: 280px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-container {
+    max-width: 100%;
+  }
+}
+
+/* ==========================================================================
+   YouTube Video Link Styling
+   ========================================================================== */
+.video-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Pushes the icon to the far right */
+}
+
+.video-link::after {
+  content: '';
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  /* Official YouTube Red, rendered as an inline SVG icon */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23FF0000'%3E%3Cpath d='M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Bouncy transition */
+}
+
+/* Cutesy hover effect: make the icon pop and wiggle slightly */
+.video-link:hover::after {
+  transform: scale(1.2) rotate(-5deg);
+}
+
+/* Ensure the text stays themed on hover, overriding the default special hover */
+#special-02 .table-row.video-link:hover {
+  color: var(--text-main); /* Keeps the text dark so it doesn't clash with the red icon */
+  border-color: #FF0000;   /* Matches the YouTube red border */
+}

@@ -5,15 +5,42 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blackadder Transcriptions</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="styles/style.css">
   <link
-    href="
-    https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Inter:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet">
-  <!-- or google philosopher-->
 </head>
 
 <body>
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- Site Title / Logo -->
+      <a href="/" class="site-logo">
+        Blackadder <span>Transcripts</span>
+      </a>
+
+      <!-- Search Box -->
+      <div class="search-container">
+        <form action="/search" method="GET" role="search">
+          <input type="search" name="q" id="site-search" placeholder="Find a quote or episode..."
+            aria-label="Search transcripts">
+          <button type="submit" aria-label="Submit search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Image -->
+  <div class="hero-image-container">
+    <img src="assets/hero-image.jpg" alt="The four incarnations of Blackadder" class="hero-image">
+  </div>
 
   <main class="container">
     <!-- Top Section: Season Selector -->
@@ -24,33 +51,29 @@
 
     <div class="season-cards-wrapper">
       <div class="season-cards">
-        <!-- Season 1 -->
         <a href="#season-1" class="season-card">
-          <img src="BA-1.jpg" alt="The Black Adder">
+          <img src="assets/BA-1.jpg" alt="The Black Adder">
           <div class="card-content">
             <span class="card-title">The Black Adder</span>
             <span class="card-subtitle">6 EPISODES &rarr;</span>
           </div>
         </a>
-        <!-- Season 2 -->
         <a href="#season-2" class="season-card">
-          <img src="BA-2.jpg" alt="Blackadder II">
+          <img src="assets/BA-2.jpg" alt="Blackadder II">
           <div class="card-content">
             <span class="card-title">Blackadder II</span>
             <span class="card-subtitle">6 EPISODES &rarr;</span>
           </div>
         </a>
-        <!-- Season 3 -->
         <a href="#season-3" class="season-card">
-          <img src="BA-3.jpg" alt="Blackadder the Third">
+          <img src="assets/BA-3.jpg" alt="Blackadder the Third">
           <div class="card-content">
             <span class="card-title">Blackadder the Third</span>
             <span class="card-subtitle">6 EPISODES &rarr;</span>
           </div>
         </a>
-        <!-- Season 4 -->
         <a href="#season-4" class="season-card">
-          <img src="BA-4.jpg" alt="Blackadder Goes Forth">
+          <img src="assets/BA-4.jpg" alt="Blackadder Goes Forth">
           <div class="card-content">
             <span class="card-title">Blackadder Goes Forth</span>
             <span class="card-subtitle">6 EPISODES &rarr;</span>
@@ -59,25 +82,23 @@
       </div>
     </div>
 
-    <!-- Filter Button -->
     <div class="filter-action">
       <button class="pill-btn">ALL 24 EPISODES &rarr;</button>
     </div>
 
-    <!-- Bottom Section: Tables -->
+    <!-- Bottom Section: Seasons -->
     <header class="section-header mt-large">
       <h1>every episode</h1>
       <div class="accent-line"></div>
     </header>
 
     <div class="table-grid">
-
       <!-- Table 1: Season 1 -->
       <div class="table-card" id="season-1">
         <div class="table-header">
           <div class="header-title">
-            <div class="avatar avatar-red">B1</div>
-            <h2>The Black Adder</h2>
+            <div class="avatar avatar-img avatar-s1"></div>
+            <h2>The Black Adder (1983)</h2>
           </div>
           <span class="count red">06</span>
         </div>
@@ -95,8 +116,8 @@
       <div class="table-card" id="season-2">
         <div class="table-header">
           <div class="header-title">
-            <div class="avatar avatar-green">B2</div>
-            <h2>Blackadder II</h2>
+            <div class="avatar avatar-img avatar-s2"></div>
+            <h2>Blackadder II (1986)</h2>
           </div>
           <span class="count green">06</span>
         </div>
@@ -114,8 +135,8 @@
       <div class="table-card" id="season-3">
         <div class="table-header">
           <div class="header-title">
-            <div class="avatar avatar-blue">B3</div>
-            <h2>The Third</h2>
+            <div class="avatar avatar-img avatar-s3"></div>
+            <h2>Blackadder the Third (1987)</h2>
           </div>
           <span class="count blue">06</span>
         </div>
@@ -133,8 +154,8 @@
       <div class="table-card" id="season-4">
         <div class="table-header">
           <div class="header-title">
-            <div class="avatar avatar-orange">B4</div>
-            <h2>Goes Forth</h2>
+            <div class="avatar avatar-img avatar-s4"></div>
+            <h2>Blackadder Goes Forth (1989)</h2>
           </div>
           <span class="count orange">06</span>
         </div>
@@ -145,6 +166,86 @@
           <a href="/transcripts/S04E04" class="table-row">4. Private Plane</a>
           <a href="/transcripts/S04E05" class="table-row">5. General Hospital</a>
           <a href="/transcripts/S04E06" class="table-row">6. Goodbyeee</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Section: Specials -->
+    <header class="section-header mt-large">
+      <h1>every special</h1>
+      <div class="accent-line"></div>
+    </header>
+
+    <div class="table-grid">
+      <!-- Table 5: 1982 pilot episode -->
+      <div class="table-card" id="special-01">
+        <div class="table-header">
+          <div class="header-title">
+            <div class="avatar avatar-lavender">S1</div>
+            <h2>Pilot Episode (1982)</h2>
+          </div>
+          <span class="count lavender">1</span>
+        </div>
+        <div class="table-list">
+          <a href="/transcripts/special-01-1982-pilot" class="table-row">1. Transcript</a>
+        </div>
+      </div>
+
+      <!-- Table 6: The Cavalier Years -->
+      <div class="table-card" id="special-02">
+        <div class="table-header">
+          <div class="header-title">
+            <div class="avatar avatar-teal">S2</div>
+            <h2>The Cavalier Years (1988)</h2>
+          </div>
+          <span class="count teal">1</span>
+        </div>
+        <div class="table-list">
+          <a href="/transcripts/special-02-cavalier-years" class="table-row">1. Transcript</a>
+          <a href="https://www.youtube.com/watch?v=HpTova4Cdbw" class="table-row video-link" target="_blank"
+            rel="noopener">2. Video</a>
+        </div>
+      </div>
+
+      <!-- Table 7: A Christmas Carol -->
+      <div class="table-card" id="special-03">
+        <div class="table-header">
+          <div class="header-title">
+            <div class="avatar avatar-pink">S3</div>
+            <h2>A Christmas Carol (1988)</h2>
+          </div>
+          <span class="count pink">1</span>
+        </div>
+        <div class="table-list">
+          <a href="/transcripts/special-03-christmas-carol" class="table-row">1. Transcript</a>
+        </div>
+      </div>
+
+      <!-- Table 8: Back and Forth -->
+      <div class="table-card" id="special-04">
+        <div class="table-header">
+          <div class="header-title">
+            <div class="avatar avatar-grey">S4</div>
+            <h2>Back & Forth (1999)</h2>
+          </div>
+          <span class="count grey">1</span>
+        </div>
+        <div class="table-list">
+          <a href="/transcripts/special-04-back-and-forth" class="table-row">1. Transcript</a>
+        </div>
+      </div>
+
+      <!-- Table 9: The Big Night In -->
+      <div class="table-card" id="special-05">
+        <div class="table-header">
+          <div class="header-title">
+            <div class="avatar avatar-gold">S5</div>
+            <h2>The Big Night In (2020)</h2>
+          </div>
+          <span class="count gold">1</span>
+        </div>
+        <div class="table-list">
+          <a href="/transcripts/special-05-big-night-in" class="table-row">1. Transcript</a>
         </div>
       </div>
 
