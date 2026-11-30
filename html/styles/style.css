@@ -1,6 +1,23 @@
-/* ==========================================================================
+/*
+/styles/style.css
+2026-11-29T21:02:12Z
+
+Contents
+  1. Custom Properties & Base Reset
+  2. Layout & Shared Typography
+  3. Header & Search
+  4. Hero & Avatars
+  5. Season Cards & Filter Controls
+  6. Theme Accents (one place to map each section/era to a colour)
+  7. Tables & Episode Rows
+  8. YouTube Video Links
+  9. Dramatis Personae (intro, era tables, hero, filters, profile cards)
+ 10. Responsive Breakpoints
+ 11. Accessibility
+
+==========================================================================
    1. Custom Properties & Base Reset
-   ========================================================================== */
+========================================================================== */
 :root {
   /* Media & Cropping */
   --hero-src: url('hero-image.jpg');
@@ -15,31 +32,31 @@
   --text-main: #1a1a1a;
   --text-muted: #666666;
 
-  /* Theme Accents (Seasons) */
-  --color-red: #e55555;
-  --color-green: #7eb56e;
-  --color-blue: #4f8ecc;
-  --color-orange: #d89c4a;
+  /* Theme Accents (Seasons) - a touch more vivid than v1 */
+  --color-red: #e0383e;
+  --color-green: #4fa23c;
+  --color-blue: #2f7fd0;
+  --color-orange: #e8902a;
 
   /* Theme Accents (Specials) */
-  --color-lavender: #9d81d6;
-  --color-teal: #4bb3a5;
-  --color-pink: #d67f9f;
-  --color-grey: #7f8c8d;
-  --color-gold: #c9a857;
+  --color-lavender: #8660d4;
+  --color-teal: #1fa595;
+  --color-pink: #d95f8d;
+  --color-grey: #6b7f80;
+  --color-gold: #c49a2a;
 
-  /* Soft Season Table Tints */
-  --bg-red: #f7f4f4;
-  --bg-green: #f5f7f4;
-  --bg-blue: #f2f5f8;
-  --bg-orange: #faf6f0;
+  /* Soft Season Tints */
+  --bg-red: #fbeaea;
+  --bg-green: #eaf5e6;
+  --bg-blue: #e6f0fa;
+  --bg-orange: #fcf0de;
 
-  /* Soft Special Table Tints */
-  --bg-lavender: #f7f5fa;
-  --bg-teal: #f2faf9;
-  --bg-pink: #fcf5f7;
-  --bg-grey: #f4f6f6;
-  --bg-gold: #fcfbf5;
+  /* Soft Special Tints */
+  --bg-lavender: #f1ecfb;
+  --bg-teal: #e3f6f3;
+  --bg-pink: #fbebf1;
+  --bg-grey: #ecf0f0;
+  --bg-gold: #faf3dc;
 
   /* Radii & Elevation */
   --card-radius: 12px;
@@ -47,6 +64,10 @@
   --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.02);
   --shadow-row: 0 1px 3px rgba(0, 0, 0, 0.02);
   --shadow-hero: 0 10px 30px rgba(0, 0, 0, 0.1);
+
+  /* Shared fonts */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 *,
@@ -58,7 +79,7 @@
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-body);
   background-color: var(--bg-color);
   color: var(--text-main);
   line-height: 1.5;
@@ -82,7 +103,7 @@ body {
 }
 
 .section-header h1 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 2.2rem;
   font-weight: 600;
   font-style: italic;
@@ -95,6 +116,15 @@ body {
   margin-top: 0.5rem;
   border-radius: 2px;
   background: linear-gradient(to right, var(--color-blue) 50%, var(--color-red) 50%);
+}
+
+.intro-text {
+  font-family: var(--font-body);
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin-top: 1rem;
+  line-height: 1.6;
 }
 
 /* ==========================================================================
@@ -121,7 +151,7 @@ body {
 }
 
 .site-logo {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.5rem;
   font-weight: 600;
   letter-spacing: -0.02em;
@@ -130,7 +160,7 @@ body {
 }
 
 .site-logo span {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-body);
   font-size: 1rem;
   font-weight: 400;
   font-style: italic;
@@ -155,7 +185,7 @@ body {
   padding: 0.6rem 2.5rem 0.6rem 1rem;
   border: 1px solid rgba(0, 0, 0, 0.1);
   border-radius: 20px;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-body);
   font-size: 0.875rem;
   background-color: var(--bg-color);
   outline: none;
@@ -165,7 +195,7 @@ body {
 .search-container input:focus {
   background-color: var(--surface-card);
   border-color: var(--color-blue);
-  box-shadow: 0 0 0 3px rgba(79, 142, 204, 0.15);
+  box-shadow: 0 0 0 3px rgba(47, 127, 208, 0.18);
 }
 
 .search-container button {
@@ -221,7 +251,7 @@ body {
   background-image: var(--hero-src);
   background-size: 400% auto;
   background-repeat: no-repeat;
-  border: 3px solid transparent; 
+  border: 3px solid transparent;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
@@ -230,13 +260,11 @@ body {
 .avatar-s3 { background-position: 63% 30%; }
 .avatar-s4 { background-position: 90% 30%; }
 
-/* Solid colors for Season text fallbacks */
-.avatar-red    { background-color: var(--color-red); }
-.avatar-green  { background-color: var(--color-green); }
-.avatar-blue   { background-color: var(--color-blue); }
-.avatar-orange { background-color: var(--color-orange); }
-
-/* Solid colors for Specials */
+/* Solid colours for text fallbacks (seasons, then specials) */
+.avatar-red      { background-color: var(--color-red); }
+.avatar-green    { background-color: var(--color-green); }
+.avatar-blue     { background-color: var(--color-blue); }
+.avatar-orange   { background-color: var(--color-orange); }
 .avatar-lavender { background-color: var(--color-lavender); }
 .avatar-teal     { background-color: var(--color-teal); }
 .avatar-pink     { background-color: var(--color-pink); }
@@ -292,12 +320,7 @@ body {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    to top,
-    rgba(0, 0, 0, 0.85) 0%,
-    rgba(0, 0, 0, 0.2) 60%,
-    transparent 100%
-  );
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.2) 60%, transparent 100%);
   z-index: 2;
 }
 
@@ -310,7 +333,7 @@ body {
 
 .card-title {
   display: block;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 600;
   margin-bottom: 0.25rem;
@@ -344,11 +367,27 @@ body {
 }
 
 .pill-btn:hover {
-  background-color: rgba(79, 142, 204, 0.1);
+  background-color: rgba(47, 127, 208, 0.1);
 }
 
 /* ==========================================================================
-   6. Tables & Episode Rows
+   6. Theme Accents
+   Every themed section sets --accent (strong) and --tint (soft background).
+   Rules further down just read those two variables, so adding a new era or
+   special is a single line here.
+   ========================================================================== */
+#season-1, #era-medieval,    [data-era="medieval"]    { --accent: var(--color-red);      --tint: var(--bg-red); }
+#season-2, #era-elizabethan, [data-era="elizabethan"] { --accent: var(--color-green);    --tint: var(--bg-green); }
+#season-3, #era-regency,     [data-era="regency"]     { --accent: var(--color-blue);     --tint: var(--bg-blue); }
+#season-4, #era-ww1,         [data-era="ww1"]         { --accent: var(--color-orange);   --tint: var(--bg-orange); }
+#special-01, #era-specials                            { --accent: var(--color-lavender); --tint: var(--bg-lavender); }
+#special-02                                           { --accent: var(--color-teal);     --tint: var(--bg-teal); }
+#special-03                                           { --accent: var(--color-pink);     --tint: var(--bg-pink); }
+#special-04                                           { --accent: var(--color-grey);     --tint: var(--bg-grey); }
+#special-05, [data-era="all"]                         { --accent: var(--color-gold);     --tint: var(--bg-gold); }
+
+/* ==========================================================================
+   7. Tables & Episode Rows
    ========================================================================== */
 .table-grid {
   display: grid;
@@ -364,18 +403,12 @@ body {
   box-shadow: var(--shadow-card);
 }
 
-/* Season Backgrounds */
-#season-1 { background-color: var(--bg-red); }
-#season-2 { background-color: var(--bg-green); }
-#season-3 { background-color: var(--bg-blue); }
-#season-4 { background-color: var(--bg-orange); }
-
-/* Special Backgrounds */
-#special-01 { background-color: var(--bg-lavender); }
-#special-02 { background-color: var(--bg-teal); }
-#special-03 { background-color: var(--bg-pink); }
-#special-04 { background-color: var(--bg-grey); }
-#special-05 { background-color: var(--bg-gold); }
+/* Themed section backgrounds (seasons, specials, eras) */
+:is(#season-1, #season-2, #season-3, #season-4,
+    #special-01, #special-02, #special-03, #special-04, #special-05,
+    #era-medieval, #era-elizabethan, #era-regency, #era-ww1, #era-specials) {
+  background-color: var(--tint);
+}
 
 .table-header {
   display: flex;
@@ -398,13 +431,13 @@ body {
 }
 
 .count {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-style: italic;
   font-size: 1.25rem;
   font-weight: 600;
 }
 
-/* Count Colors */
+/* Count colours (class-based, used directly in HTML) */
 .count.red      { color: var(--color-red); }
 .count.green    { color: var(--color-green); }
 .count.blue     { color: var(--color-blue); }
@@ -415,11 +448,15 @@ body {
 .count.grey     { color: var(--color-grey); }
 .count.gold     { color: var(--color-gold); }
 
-/* --- Themed Avatar Borders (Seasons) --- */
-#season-1 .avatar-img { border-color: var(--color-red); }
-#season-2 .avatar-img { border-color: var(--color-green); }
-#season-3 .avatar-img { border-color: var(--color-blue); }
-#season-4 .avatar-img { border-color: var(--color-orange); }
+/* Era counts take their colour from the section's accent */
+:is(#era-medieval, #era-elizabethan, #era-regency, #era-ww1, #era-specials) .count {
+  color: var(--accent);
+}
+
+/* Themed avatar borders (seasons) */
+:is(#season-1, #season-2, #season-3, #season-4) .avatar-img {
+  border-color: var(--accent);
+}
 
 .table-list {
   display: flex;
@@ -446,22 +483,309 @@ body {
   transform: translateX(4px);
 }
 
-/* Row Hover Colors (Seasons) */
-#season-1 .table-row:hover { border-color: var(--color-red);    color: var(--color-red); }
-#season-2 .table-row:hover { border-color: var(--color-green);  color: var(--color-green); }
-#season-3 .table-row:hover { border-color: var(--color-blue);   color: var(--color-blue); }
-#season-4 .table-row:hover { border-color: var(--color-orange); color: var(--color-orange); }
-
-/* Row Hover Colors (Specials) */
-#special-01 .table-row:hover { border-color: var(--color-lavender); color: var(--color-lavender); }
-#special-02 .table-row:hover { border-color: var(--color-teal);     color: var(--color-teal); }
-#special-03 .table-row:hover { border-color: var(--color-pink);     color: var(--color-pink); }
-#special-04 .table-row:hover { border-color: var(--color-grey);     color: var(--color-grey); }
-#special-05 .table-row:hover { border-color: var(--color-gold);     color: var(--color-gold); }
+/* Row hover colours (seasons, specials, eras) */
+:is(#season-1, #season-2, #season-3, #season-4,
+    #special-01, #special-02, #special-03, #special-04, #special-05,
+    #era-medieval, #era-elizabethan, #era-regency, #era-ww1, #era-specials) .table-row:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
 
 /* ==========================================================================
-   7. Responsive Breakpoints
+   8. YouTube Video Links
    ========================================================================== */
+.video-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* pushes the icon to the far right */
+}
+
+.video-link::after {
+  content: '';
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  /* YouTube red, as an inline SVG icon */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23FF0000'%3E%3Cpath d='M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* bouncy */
+}
+
+/* Cutesy hover: the icon pops and wiggles */
+.video-link:hover::after {
+  transform: scale(1.2) rotate(-5deg);
+}
+
+/* Keep the text dark on hover so it doesn't clash with the red icon.
+   Overrides the themed row hover above. */
+#special-02 .table-row.video-link:hover {
+  color: var(--text-main);
+  border-color: #FF0000;
+}
+
+/* ==========================================================================
+   9. Dramatis Personae
+   ========================================================================== */
+
+/* --- Era tables (reuse .table-grid / .table-card / .table-row) --- */
+.character-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem;
+}
+
+.char-desc {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* --- Hero --- */
+.personae-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #222;
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  margin-top: 2rem;
+  color: #fff;
+}
+
+.hero-content {
+  padding: 4rem 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-content h1 {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.hero-search input {
+  width: 100%;
+  padding: 0.8rem 1.5rem;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: background-color 0.2s ease;
+}
+
+.hero-search input:focus {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.hero-search input::placeholder {
+  color: #999;
+}
+
+/* Hero mosaic */
+.hero-image-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 4px;
+  padding: 4px;
+  background-color: #222;
+}
+
+.hero-img {
+  background-size: cover;
+  background-position: top center;
+  border-radius: 4px;
+  filter: sepia(0.4) contrast(1.1); /* blends mismatched portraits together */
+}
+
+/* --- Filter bar --- */
+.filter-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  background-color: var(--surface-card);
+  padding: 0.75rem 1rem;
+  border-radius: var(--card-radius);
+  box-shadow: var(--shadow-card);
+  margin-bottom: 2rem;
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filter-btn {
+  background: var(--bg-color);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Era chips light up in their era colour when selected */
+.filter-btn[aria-pressed="true"] {
+  background: var(--accent, var(--color-blue));
+  border-color: var(--accent, var(--color-blue));
+  color: #fff;
+}
+
+.people-count {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+/* --- Profile cards --- */
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface-card);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--text-main);
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-top: 4px solid var(--accent, var(--color-grey)); /* grey if no data-era */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.profile-card[hidden] {
+  display: none; /* beats display:flex so the search/filters can hide cards */
+}
+
+.profile-img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background-size: cover;
+  background-position: center top;
+  background-color: var(--tint, var(--bg-grey));
+}
+
+/* Portrait-less cards show the character's initials until a photo is added */
+.profile-img.no-photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-img.no-photo::after {
+  content: attr(data-initials);
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-style: italic;
+  font-weight: 600;
+  color: var(--accent, var(--color-grey));
+}
+
+.profile-content {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.profile-content h2 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.profile-era {
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent, var(--color-grey));
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.profile-content p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #555;
+  flex-grow: 1;
+}
+
+.profile-actor {
+  display: block;
+  margin-top: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed rgba(0, 0, 0, 0.12);
+  font-size: 0.75rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.no-results {
+  grid-column: 1 / -1;
+  padding: 3rem 1rem;
+  text-align: center;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.25rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   10. Responsive Breakpoints
+   ========================================================================== */
+@media (max-width: 900px) {
+  .personae-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image-grid {
+    display: none; /* hide mosaic on mobile */
+  }
+
+  .hero-content {
+    padding: 3rem 2rem;
+  }
+}
+
 @media (max-width: 768px) {
   .section-header h1 {
     font-size: 1.8rem;
@@ -485,34 +809,17 @@ body {
 }
 
 /* ==========================================================================
-   YouTube Video Link Styling
+   11. Accessibility
    ========================================================================== */
-.video-link {
-  display: flex;
-  align-items: center;
-  justify-content: space-between; /* Pushes the icon to the far right */
+:is(a, button):focus-visible {
+  outline: 3px solid var(--accent, var(--color-blue));
+  outline-offset: 2px;
 }
 
-.video-link::after {
-  content: '';
-  display: inline-block;
-  width: 20px;
-  height: 20px;
-  /* Official YouTube Red, rendered as an inline SVG icon */
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23FF0000'%3E%3Cpath d='M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z'/%3E%3C/svg%3E");
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
-  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Bouncy transition */
-}
-
-/* Cutesy hover effect: make the icon pop and wiggle slightly */
-.video-link:hover::after {
-  transform: scale(1.2) rotate(-5deg);
-}
-
-/* Ensure the text stays themed on hover, overriding the default special hover */
-#special-02 .table-row.video-link:hover {
-  color: var(--text-main); /* Keeps the text dark so it doesn't clash with the red icon */
-  border-color: #FF0000;   /* Matches the YouTube red border */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
 }
