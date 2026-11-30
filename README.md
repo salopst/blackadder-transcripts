@@ -39,6 +39,8 @@ Gereric instructions to AI when dealing with transcriptions:
 - check for em and en dash consistency; apply stricly
 - All notes or other material not part of .fountain structure to go into comments. /* comment */ I think.
 
+More detail in [fountain-style-guide.md](fountain-style-guide.md), distilled from several conversations with [venica.ai](https://venice.ai).
+
 
 ## References
 
