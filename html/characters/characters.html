@@ -1,0 +1,374 @@
+<!--
+charachters/characters.html
+2026-11-29T16:45:00Z
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dramatis Personae | Blackadder Transcripts</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- Global Header (Same as index.html) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        Blackadder <span>Transcripts</span>
+      </a>
+      <div class="search-container">
+        <form action="/search" method="GET" role="search">
+          <input type="search" name="q" id="site-search" placeholder="Find a quote or character..."
+            aria-label="Search transcripts">
+          <button type="submit" aria-label="Submit search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero Section -->
+    <section class="personae-hero">
+      <div class="hero-content">
+        <h1>Dramatis Personae</h1>
+        <p>The many faces, fools, and fiends of the Blackadder dynasty. Select a character to read their full biography.
+        </p>
+        <div class="hero-search">
+          <input type="search" id="character-search" placeholder="Search by name, like Edmund..."
+            aria-label="Search characters">
+        </div>
+      </div>
+      <div class="hero-image-grid">
+        <!-- Placeholder mosaic images (replace with character portraits) -->
+        <div class="hero-img" style="background-image: url('assets/BA-1.jpg');"></div>
+        <div class="hero-img" style="background-image: url('assets/BA-2.jpg');"></div>
+        <div class="hero-img" style="background-image: url('assets/BA-3.jpg');"></div>
+        <div class="hero-img" style="background-image: url('assets/BA-4.jpg');"></div>
+        <div class="hero-img" style="background-image: url('assets/BA-1.jpg');"></div>
+        <div class="hero-img" style="background-image: url('assets/BA-2.jpg');"></div>
+        <div class="hero-img" style="background-image: url('assets/BA-3.jpg');"></div>
+        <div class="hero-img" style="background-image: url('assets/BA-4.jpg');"></div>
+      </div>
+    </section>
+
+    <!-- Section Header & Filters -->
+    <header class="section-header mt-large">
+      <h1>all the characters</h1>
+      <div class="accent-line"></div>
+    </header>
+
+    <div class="filter-bar">
+      <div class="filter-group" role="group" aria-label="Filter by era">
+        <button class="filter-btn" data-era="all" aria-pressed="true">All eras</button>
+        <button class="filter-btn" data-era="medieval" aria-pressed="false">Medieval</button>
+        <button class="filter-btn" data-era="elizabethan" aria-pressed="false">Elizabethan</button>
+        <button class="filter-btn" data-era="regency" aria-pressed="false">Regency</button>
+        <button class="filter-btn" data-era="ww1" aria-pressed="false">Great War</button>
+      </div>
+      <span class="people-count" aria-live="polite">27 CHARACTERS</span>
+    </div>
+
+    <!-- Profile Cards Grid
+         Cards without a portrait show initials. To add a photo, drop the placeholder class and add
+         style="background-image: url('assets/NAME.jpg');" to the .profile-img div.
+         data-era sets the colour; data-also lets a character appear under a second era filter. -->
+    <div class="profile-grid">
+
+      <a href="/characters/edmund-1" class="profile-card" data-era="medieval">
+        <div class="profile-img" data-initials="PE" style="background-image: url('assets/BA-1.jpg');"></div>
+        <div class="profile-content">
+          <h2>Prince Edmund</h2>
+          <span class="profile-era">MEDIEVAL</span>
+          <p>The least intelligent (yet highest-ranked) Blackadder: cowardly, and allergic to thinking things through. He wanted to be “the Black Vegetable” until Baldrick talked him out of it. He does become king, for roughly thirty seconds.</p>
+          <span class="profile-actor">Rowan Atkinson</span>
+        </div>
+      </a>
+      <a href="/characters/edmund-2" class="profile-card" data-era="elizabethan">
+        <div class="profile-img" data-initials="LE" style="background-image: url('assets/BA-2.jpg');"></div>
+        <div class="profile-content">
+          <h2>Lord Edmund</h2>
+          <span class="profile-era">ELIZABETHAN</span>
+          <p>One of Queen Elizabeth I’s favourites, which mostly means she threatens to cut off his head more often. Spends the series dodging death, from a baby-eating bishop to a sea captain with no crew.</p>
+          <span class="profile-actor">Rowan Atkinson</span>
+        </div>
+      </a>
+      <a href="/characters/edmund-3" class="profile-card" data-era="regency">
+        <div class="profile-img" data-initials="EB" style="background-image: url('assets/BA-3.jpg');"></div>
+        <div class="profile-content">
+          <h2>Mr. E. Blackadder</h2>
+          <span class="profile-era">REGENCY</span>
+          <p>Butler to the Prince Regent: devious, cheeky and probably the cleverest Blackadder. Profits nicely from selling the Prince’s possessions (socks included) and is the only Blackadder we never see die.</p>
+          <span class="profile-actor">Rowan Atkinson</span>
+        </div>
+      </a>
+      <a href="/characters/edmund-4" class="profile-card" data-era="ww1">
+        <div class="profile-img" data-initials="CB" style="background-image: url('assets/BA-4.jpg');"></div>
+        <div class="profile-content">
+          <h2>Captain Blackadder</h2>
+          <span class="profile-era">GREAT WAR</span>
+          <p>A disillusioned, cynical Army captain and stone-cold realist who knows exactly what going over the top means. Spends the war on plans to avoid it. The war has plans of its own.</p>
+          <span class="profile-actor">Rowan Atkinson</span>
+        </div>
+      </a>
+      <a href="/characters/baldrick-1" class="profile-card" data-era="all">
+        <div class="profile-img no-photo" data-initials="B"></div>
+        <div class="profile-content">
+          <h2>Baldrick</h2>
+          <span class="profile-era">ALL ERAS</span>
+          <p>Blackadder’s servant and sidekick in every era, and the only other character in every instalment. Cunning plans, turnips and contempt flow freely, yet he is arguably Edmund’s best friend. Once won the Dunny-on-the-Wold by-election.</p>
+          <span class="profile-actor">Tony Robinson</span>
+        </div>
+      </a>
+      <a href="/characters/queenie" class="profile-card" data-era="elizabethan">
+        <div class="profile-img no-photo" data-initials="Q"></div>
+        <div class="profile-content">
+          <h2>Queenie</h2>
+          <span class="profile-era">ELIZABETHAN</span>
+          <p>Elizabeth I as a spoiled, fiery-tempered schoolgirl who loves parties, games and getting squiffy. Fail to laugh at her jokes and you risk execution. She prefers cynical Blackadder to her toadying courtiers.</p>
+          <span class="profile-actor">Miranda Richardson</span>
+        </div>
+      </a>
+      <a href="/characters/melchett-1" class="profile-card" data-era="elizabethan">
+        <div class="profile-img no-photo" data-initials="LM"></div>
+        <div class="profile-content">
+          <h2>Lord Melchett</h2>
+          <span class="profile-era">ELIZABETHAN</span>
+          <p>Queenie’s Lord Chamberlain, “Melchy” to her: a snivelling, obsequious sycophant who guards his position as closest adviser. Quite unlike his loud, shouty descendant.</p>
+          <span class="profile-actor">Stephen Fry</span>
+        </div>
+      </a>
+      <a href="/characters/percy" class="profile-card" data-era="elizabethan" data-also="medieval">
+        <div class="profile-img no-photo" data-initials="LP"></div>
+        <div class="profile-content">
+          <h2>Lord Percy</h2>
+          <span class="profile-era">MEDIEVAL &amp; ELIZABETHAN</span>
+          <p>Dim-witted, gullible and foppish: a duke in the first series, heir to the title in the second. Terrified of water after being “savaged by a turbot”. Accidentally poisons an entire royal court’s wine.</p>
+          <span class="profile-actor">Tim McInnerny</span>
+        </div>
+      </a>
+      <a href="/characters/nursie" class="profile-card" data-era="elizabethan">
+        <div class="profile-img no-photo" data-initials="N"></div>
+        <div class="profile-content">
+          <h2>Nursie</h2>
+          <span class="profile-era">ELIZABETHAN</span>
+          <p>Queenie’s former nurse (real name Bernard), now senile or irreversibly stupid. Tells embarrassing tales of the Queen’s childhood, earning the usual “Shut up, Nursie.” Blackadder suspects an udder fixation.</p>
+          <span class="profile-actor">Patsy Byrne</span>
+        </div>
+      </a>
+      <a href="/characters/flashheart-1" class="profile-card" data-era="elizabethan">
+        <div class="profile-img no-photo" data-initials="LF"></div>
+        <div class="profile-content">
+          <h2>Lord Flashheart</h2>
+          <span class="profile-era">ELIZABETHAN</span>
+          <p>Boisterous, arrogant swashbuckler who bursts through doors to become the centre of attention. Woof! Serves as best man at Blackadder’s wedding, then leaves with the bride.</p>
+          <span class="profile-actor">Rik Mayall</span>
+        </div>
+      </a>
+      <a href="/characters/bob-1" class="profile-card" data-era="elizabethan">
+        <div class="profile-img no-photo" data-initials="BK"></div>
+        <div class="profile-content">
+          <h2>Bob (Kate)</h2>
+          <span class="profile-era">ELIZABETHAN</span>
+          <p>Kate, disguised as a boy named “Bob” to find work in London, becomes Blackadder’s manservant. His confusion is considerable. Engaged to him for a few minutes, until Flashheart arrives.</p>
+          <span class="profile-actor">Gabrielle Glaister</span>
+        </div>
+      </a>
+      <a href="/characters/whiteadders" class="profile-card" data-era="elizabethan">
+        <div class="profile-img no-photo" data-initials="W"></div>
+        <div class="profile-content">
+          <h2>Lord &amp; Lady Whiteadder</h2>
+          <span class="profile-era">ELIZABETHAN</span>
+          <p>Blackadder’s Puritan aunt and uncle, “the most fanatical in England”, visit about their whopping great inheritance. Their dinner collides with a drinking contest, a phallic turnip and a very drunk Percy.</p>
+          <span class="profile-actor">Miriam Margolyes &amp; Daniel Thorndike</span>
+        </div>
+      </a>
+      <a href="/characters/rum" class="profile-card" data-era="elizabethan">
+        <div class="profile-img no-photo" data-initials="RR"></div>
+        <div class="profile-content">
+          <h2>Captain Redbeard Rum</h2>
+          <span class="profile-era">ELIZABETHAN</span>
+          <p>A deranged seafarer with a beard you could lose a badger in. Sole captain with few enough marbles to sail Blackadder round the Cape; a trip meant to reach France somehow ends in Australia.</p>
+          <span class="profile-actor">Tom Baker</span>
+        </div>
+      </a>
+      <a href="/characters/richard-iii" class="profile-card" data-era="medieval">
+        <div class="profile-img no-photo" data-initials="R3"></div>
+        <div class="profile-content">
+          <h2>King Richard III</h2>
+          <span class="profile-era">MEDIEVAL</span>
+          <p>History’s villain reimagined as a kind, thoughtful uncle who dotes on his nephews. Accidentally killed by Edmund, he keeps dropping back in as a ghost.</p>
+          <span class="profile-actor">Peter Cook</span>
+        </div>
+      </a>
+      <a href="/characters/richard-iv" class="profile-card" data-era="medieval">
+        <div class="profile-img no-photo" data-initials="R4"></div>
+        <div class="profile-content">
+          <h2>King Richard IV</h2>
+          <span class="profile-era">MEDIEVAL</span>
+          <p>Father of Harry and Edmund: bellowing, hot-tempered and a devoted fan of Harry. Slowly warms to Edmund, then drinks a toast with the entire court from Percy’s poisoned wine.</p>
+          <span class="profile-actor">Brian Blessed</span>
+        </div>
+      </a>
+      <a href="/characters/harry" class="profile-card" data-era="medieval">
+        <div class="profile-img no-photo" data-initials="PH"></div>
+        <div class="profile-content">
+          <h2>Prince Harry</h2>
+          <span class="profile-era">MEDIEVAL</span>
+          <p>Prince of Wales and Edmund’s favoured elder brother. His many titles include Chief Lunatic of the Duchy of Gloucester and Harbinger of the Doomed Rat.</p>
+          <span class="profile-actor">Robert East</span>
+        </div>
+      </a>
+      <a href="/characters/infanta" class="profile-card" data-era="medieval">
+        <div class="profile-img no-photo" data-initials="SI"></div>
+        <div class="profile-content">
+          <h2>The Spanish Infanta</h2>
+          <span class="profile-era">MEDIEVAL</span>
+          <p>Maria Escalosa, briefly engaged to Edmund in “The Queen of Spain’s Beard”. He expected a ravishing royal princess. His mental picture did not survive the meeting.</p>
+          <span class="profile-actor">Miriam Margolyes</span>
+        </div>
+      </a>
+      <a href="/characters/george" class="profile-card" data-era="regency" data-also="ww1">
+        <div class="profile-img no-photo" data-initials="PG"></div>
+        <div class="profile-content">
+          <h2>Prince George</h2>
+          <span class="profile-era">REGENCY &amp; GREAT WAR</span>
+          <p>The easily-tricked Prince Regent who cannot tell actors from reality, and later the overexcited Lieutenant George in the trenches. Always dim, always delighted.</p>
+          <span class="profile-actor">Hugh Laurie</span>
+        </div>
+      </a>
+      <a href="/characters/miggins" class="profile-card" data-era="regency">
+        <div class="profile-img no-photo" data-initials="MM"></div>
+        <div class="profile-content">
+          <h2>Mrs Miggins</h2>
+          <span class="profile-era">REGENCY</span>
+          <p>An unseen pie-shop owner in Series 2, then proprietor of the coffee shop Blackadder frequents. Finally runs off to Scotland with his cousin MacAdder.</p>
+          <span class="profile-actor">Helen Atkinson-Wood</span>
+        </div>
+      </a>
+      <a href="/characters/johnson" class="profile-card" data-era="regency">
+        <div class="profile-img no-photo" data-initials="SJ"></div>
+        <div class="profile-content">
+          <h2>Samuel Johnson</h2>
+          <span class="profile-era">REGENCY</span>
+          <p>Comically verbose lexicographer who spent ten years on his Dictionary. Storms out and leaves the manuscript behind, where Baldrick accidentally destroys it.</p>
+          <span class="profile-actor">Robbie Coltrane</span>
+        </div>
+      </a>
+      <a href="/characters/byron" class="profile-card" data-era="regency">
+        <div class="profile-img no-photo" data-initials="LB"></div>
+        <div class="profile-content">
+          <h2>Lord Byron</h2>
+          <span class="profile-era">REGENCY</span>
+          <p>Romantic junkie poet in Mrs Miggins’ literary salon, alongside Shelley and Coleridge. Dr Johnson had died before Byron was even born, but we shall allow it.</p>
+          <span class="profile-actor">Steve Steen</span>
+        </div>
+      </a>
+      <a href="/characters/pimpernel" class="profile-card" data-era="regency">
+        <div class="profile-img no-photo" data-initials="SP"></div>
+        <div class="profile-content">
+          <h2>The Scarlet Pimpernel</h2>
+          <span class="profile-era">REGENCY</span>
+          <p>Two irritating fops, Lord Topper and Lord Smedley, who share the heroic identity. Blackadder’s rescue mission ends with suicide pills for both.</p>
+          <span class="profile-actor">Tim McInnerny &amp; Nigel Planer</span>
+        </div>
+      </a>
+      <a href="/characters/revolutionary" class="profile-card" data-era="regency">
+        <div class="profile-img no-photo" data-initials="FR"></div>
+        <div class="profile-content">
+          <h2>French Revolutionary</h2>
+          <span class="profile-era">REGENCY</span>
+          <p>Fearsome rebel who throws Blackadder, Baldrick and “Frou Frou” into jail in “Nob and Nobility”. A short role, with maximum menace.</p>
+          <span class="profile-actor">Chris Barrie</span>
+        </div>
+      </a>
+      <a href="/characters/melchett-2" class="profile-card" data-era="ww1">
+        <div class="profile-img no-photo" data-initials="GM"></div>
+        <div class="profile-content">
+          <h2>General Melchett</h2>
+          <span class="profile-era">GREAT WAR</span>
+          <p>General Sir Anthony Cecil Hogmanay Melchett: loud, childish, incompetent and pompous. Has not noticed that trench warfare exists, and sends his men to certain death without any tactics at all.</p>
+          <span class="profile-actor">Stephen Fry</span>
+        </div>
+      </a>
+      <a href="/characters/darling" class="profile-card" data-era="ww1">
+        <div class="profile-img no-photo" data-initials="CD"></div>
+        <div class="profile-content">
+          <h2>Captain Darling</h2>
+          <span class="profile-era">GREAT WAR</span>
+          <p>Blackadder’s intellectual peer, bitter rival and Melchett’s sycophantic adjutant, safely stationed away from the front. Originally “Captain Cartwright” until Stephen Fry suggested a funnier name.</p>
+          <span class="profile-actor">Tim McInnerny</span>
+        </div>
+      </a>
+      <a href="/characters/flashheart-2" class="profile-card" data-era="ww1">
+        <div class="profile-img no-photo" data-initials="SF"></div>
+        <div class="profile-content">
+          <h2>Sqn Cdr Lord Flashheart</h2>
+          <span class="profile-era">GREAT WAR</span>
+          <p>Flying-ace descendant with the same swagger. Shoots Baron von Richthofen mid-speech, then runs off with Bob. (The credits spell it “Flasheart”. We do not judge.)</p>
+          <span class="profile-actor">Rik Mayall</span>
+        </div>
+      </a>
+      <a href="/characters/bob-2" class="profile-card" data-era="ww1">
+        <div class="profile-img no-photo" data-initials="BP"></div>
+        <div class="profile-content">
+          <h2>Bob Parkhurst</h2>
+          <span class="profile-era">GREAT WAR</span>
+          <p>Melchett’s driver: a woman posing as a man to see how a war is fought. Blackadder spots it instantly; Lieutenant George misses it even when she appears in a towel.</p>
+          <span class="profile-actor">Gabrielle Glaister</span>
+        </div>
+      </a>
+
+      <p class="no-results" hidden>No such character. Baldrick has checked under the turnip.</p>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.profile-card'));
+      var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+      var count = document.querySelector('.people-count');
+      var empty = document.querySelector('.no-results');
+      var input = document.getElementById('character-search');
+      var era = 'all';
+
+      function apply() {
+        var term = input.value.trim().toLowerCase(), shown = 0;
+        cards.forEach(function (c) {
+          var eras = [c.dataset.era, c.dataset.also];
+          var okEra = era === 'all' || c.dataset.era === 'all' || eras.indexOf(era) !== -1;
+          var ok = okEra && c.textContent.toLowerCase().indexOf(term) !== -1;
+          c.hidden = !ok;
+          if (ok) shown++;
+        });
+        count.textContent = shown + (shown === 1 ? ' CHARACTER' : ' CHARACTERS');
+        empty.hidden = shown !== 0;
+      }
+
+      chips.forEach(function (b) {
+        b.addEventListener('click', function () {
+          era = b.dataset.era;
+          chips.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+          apply();
+        });
+      });
+      input.addEventListener('input', apply);
+    })();
+  </script>
+
+</body>
+
+</html>

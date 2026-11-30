@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dramatis Personae | Blackadder Transcripts</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- Global Header (Same as index.html) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        Blackadder <span>Transcripts</span>
+      </a>
+      <div class="search-container">
+        <form action="/search" method="GET" role="search">
+          <input type="search" name="q" id="site-search" placeholder="Find a quote or character..."
+            aria-label="Search transcripts">
+          <button type="submit" aria-label="Submit search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Image -->
+    <div class="hero-image-container">
+      <img src="assets/hero-image.jpg" alt="The four incarnations of Blackadder" class="hero-image">
+    </div>
+
+    <!-- Page Header -->
+    <header class="section-header mt-large">
+      <h1>dramatis personae</h1>
+      <div class="accent-line"></div>
+      <p class="intro-text">The many faces, fools, and fiends of the Blackadder dynasty. Select a character to read
+        their full biography.</p>
+    </header>
+
+    <!-- Characters Grid -->
+    <div class="table-grid">
+
+      <!-- Card 1: The Black Adder (Medieval) -->
+      <div class="table-card" id="era-medieval">
+        <div class="table-header">
+          <div class="header-title">
+            <div class="avatar avatar-red">M</div>
+            <h2>The Medieval Era</h2>
+          </div>
+          <span class="count red">15th C.</span>
+        </div>
+        <div class="table-list">
+          <a href="/characters/edmund-1" class="table-row character-row">
+            <strong>Prince Edmund, The Black Adder</strong>
+            <span class="char-desc">The least intelligent of the clan. Very cowardly and often does not think things
+              through.</span>
+          </a>
+          <a href="/characters/baldrick-1" class="table-row">Baldrick</a>
+          <a href="/characters/percy-1" class="table-row">Lord Percy Percy</a>
+          <a href="/characters/richard-iv" class="table-row">King Richard IV</a>
+          <a href="/characters/harry" class="table-row">Harry, Prince of Wales</a>
+          <a href="/characters/queenie-1" class="table-row">Gertrude of Flanders</a>
+          <a href="/characters/witchsmeller" class="table-row">The Witchsmeller Pursuivant</a>
+        </div>
+      </div>
+
+      <!-- Card 2: The Elizabethan Era -->
+      <div class="table-card" id="era-elizabethan">
+        <div class="table-header">
+          <div class="header-title">
+            <div class="avatar avatar-green">E</div>
+            <h2>The Elizabethan Era</h2>
+          </div>
+          <span class="count green">16th C.</span>
+        </div>
+        <div class="table-list">
+          <a href="/characters/edmund-2" class="table-row">Lord Edmund Blackadder</a>
+          <a href="/characters/baldrick-2" class="table-row">Baldrick</a>
+          <a href="/characters/queenie" class="table-row">Queenie (Queen Elizabeth I)</a>
+          <a href="/characters/melchett-1" class="table-row">Lord Melchett</a>
+          <a href="/characters/nursie" class="table-row">Nursie</a>
+          <a href="/characters/percy-2" class="table-row">Lord Percy Percy</a>
+          <a href="/characters/flashheart-1" class="table-row">Lord Flashheart</a>
+          <a href="/characters/ludwig" class="table-row">Prince Ludwig the Indestructible</a>
+        </div>
+      </div>
+
+      <!-- Card 3: The Regency Era -->
+      <div class="table-card" id="era-regency">
+        <div class="table-header">
+          <div class="header-title">
+            <div class="avatar avatar-blue">R</div>
+            <h2>The Regency Era</h2>
+          </div>
+          <span class="count blue">18th C.</span>
+        </div>
+        <div class="table-list">
+          <a href="/characters/edmund-3" class="table-row">Mr. E. Blackadder, Esquire</a>
+          <a href="/characters/baldrick-3" class="table-row">Baldrick</a>
+          <a href="/characters/george-1" class="table-row">George, The Prince Regent</a>
+          <a href="/characters/miggins" class="table-row">Mrs. Miggins</a>
+          <a href="/characters/johnson" class="table-row">Samuel Johnson</a>
+          <a href="/characters/pitt" class="table-row">William Pitt the Younger</a>
+          <a href="/characters/duke-wellington" class="table-row">The Duke of Wellington</a>
+        </div>
+      </div>
+
+      <!-- Card 4: The Great War -->
+      <div class="table-card" id="era-ww1">
+        <div class="table-header">
+          <div class="header-title">
+            <div class="avatar avatar-orange">W1</div>
+            <h2>The Great War</h2>
+          </div>
+          <span class="count orange">20th C.</span>
+        </div>
+        <div class="table-list">
+          <a href="/characters/edmund-4" class="table-row">Captain Edmund Blackadder</a>
+          <a href="/characters/baldrick-4" class="table-row">Private S. Baldrick</a>
+          <a href="/characters/george-2" class="table-row">Lt. George Colthurst St Barleigh</a>
+          <a href="/characters/melchett-2" class="table-row">General Sir Anthony Cecil Hogmanay Melchett</a>
+          <a href="/characters/darling" class="table-row">Captain Kevin Darling</a>
+          <a href="/characters/flashheart-2" class="table-row">Squadron Commander Lord Flashheart</a>
+          <a href="/characters/bob-2" class="table-row">Bob Parkhurst</a>
+        </div>
+      </div>
+
+      <!-- Card 5: The Specials & One-Offs -->
+      <div class="table-card" id="era-specials">
+        <div class="table-header">
+          <div class="header-title">
+            <div class="avatar avatar-lavender">S</div>
+            <h2>Specials & One-Offs</h2>
+          </div>
+          <span class="count lavender">Temporal</span>
+        </div>
+        <div class="table-list">
+          <a href="/characters/sir-edmund" class="table-row">Sir Edmund Blackadder (Civil War)</a>
+          <a href="/characters/ebenezer" class="table-row">Ebenezer Blackadder</a>
+          <a href="/characters/lord-edmund" class="table-row">Lord Edmund Blackadder / King Edmund III</a>
+          <a href="/characters/king-charles" class="table-row">King Charles I</a>
+          <a href="/characters/cromwell" class="table-row">Oliver Cromwell</a>
+          <a href="/characters/spirit-christmas" class="table-row">The Spirit of Christmas</a>
+          <a href="/characters/queen-victoria" class="table-row">Queen Victoria & Prince Albert</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+
+</html>
