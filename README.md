@@ -39,7 +39,11 @@ Gereric instructions to AI when dealing with transcriptions:
 - check for em and en dash consistency; apply stricly
 - All notes or other material not part of .fountain structure to go into comments. /* comment */ I think.
 
-More detail in [fountain-style-guide.md](fountain-style-guide.md), distilled from several conversations with [venica.ai](https://venice.ai).
+More detail in [Fountain house style](docs/fountain-style-guide.md), distilled from several conversations with [venica.ai](https://venice.ai).
+
+## Website prototype
+
+The static site lives in `html/`. Build its transcript pages, character profiles, and local search index with `python3 scripts/build_site_data.py`; validate local paths with `python3 scripts/check_site_links.py`. See the [site architecture](docs/site-architecture.md) and [deployment plan](docs/deployment-plan.md) for the build and future GitHub-to-Cloudflare setup.
 
 
 ## References

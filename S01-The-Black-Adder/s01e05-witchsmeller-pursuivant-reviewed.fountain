@@ -1,0 +1,1578 @@
+Title: The Black Adder: Episode 5: Witchsmeller Pursuivant
+Credit: written by
+Author: Richard Curtis and Rowan Atkinson
+Credit: with additional dialogue by
+Author: William Shakespeare
+Credit: directed by
+Author: Martin Shardlow
+Credit: produced by
+Author: John Lloyd
+Credit: music by
+Author: Howard Goodall
+Source: A BBC TV Production in association with The Seven Network, Australia
+Draft date: 13 July 1983
+Notes:
+    UNOFFICIAL TRANSCRIPTION FROM AIRED SHOW
+    Original air date: 13 July 1983 (BBC One)
+    Source transcript: S01-The-Black-Adder/archived-originals/blackadder-script-s01e05-witchsmeller-pursuivant.txt
+Copyright: (c) 1983, British Broadcasting Corporation
+
+/*
+BLACKADDER TRANSCRIPTION SET - FILE 5 OF 24
+EPISODE: S01E05 - Witchsmeller Pursuivant
+SET VERSION: 1.2
+FILE REV: 0.1
+DATE: 30 November 2026
+STYLE GUIDE: docs/fountain-style-guide.md
+*/
+
+= Edmund is accused of witchcraft by a travelling witch-hunter and must find a way to save himself, Percy, and Baldrick from the stake.
+
+/*
+TRANSCRIPTION NOTES - FIRST PASS - 30 NOVEMBER 2026
+Converted from the archived `.txt` source. Source labels Woman 1/2, Lord 1/2, and Peasant/Villager speakers remain unresolved. Editorial questions about identifying speakers were omitted from the script. The `Caption:` block is formatted as a silent card pending audio review. Wording has not been checked against the broadcast audio.
+
+EDITORIAL REVIEW - CHATGPT (GPT-6) - 1 DECEMBER 2026
+Scope: Fountain markup, house-style consistency, and obvious internal editorial issues. Dialogue and uncertain readings have not been altered. Line references below refer to the file as received, before this review block was inserted.
+
+1. FOUNTAIN SYNTAX - KEEP / CORRECT
+- KEEP `.SCENE N - ...`: a single leading period is the official Fountain mechanism for forcing any line to be a Scene Heading. My earlier advice to replace it with `INT.` was wrong. The house convention is valid; the issue is consistency with your own slug template, not Fountain validity. Reference: https://fountain.io/syntax/
+- `> OPENING CREDITS` is a forced Transition in Fountain. It is not centred text. Keep it if that is the intended transition. Centred text/cards use both delimiters, e.g. `> TWELVE MONTHS LATER. <`.
+- `NARRATOR (V.O.)` is valid character-extension syntax. Patrick Allen is listed as the episode narrator, voice, uncredited: https://www.imdb.com/title/tt0526543/fullcredits/ and https://www.tvmaze.com/characters/91261/blackadder-narrator
+- The title page at the start and the boneyards are structurally appropriate.
+
+2. PARENTHETICALS AND INLINE ACTION
+- Parentheticals must be standalone lines to be parsed as Fountain parenthetical elements. Parentheses embedded inside a dialogue line are just part of that dialogue paragraph; a parser will not treat each embedded aside as a separate parenthetical.
+- Under this house style, put brief delivery/gesture parentheticals on their own line. Move physical business that is more than a brief aside into uppercase action paragraphs. When action interrupts a speech, re-cue the speaker when dialogue resumes, as your guide already proposes.
+- Priority examples to review: HARRY's council speech (the long run of asides at the original line 163); EDMUND reading Harry's notes (169); PERCY laying down his cape (359); EDMUND avoiding it (362); EDMUND's aside while questioning the peasants (376, 418); WITCHSMELLER appearing behind EDMUND (456); the physical asides in EDMUND's exchanges with WITCHSMELLER (459, 484, 490, 533, 539, 548); the Witchsmeller's demonstration (498, 576, 582, 588); and the later physical asides at 607, 705, 902, 954, 969, 990, 999, 1045, 1096, 1125, 1182, 1260, 1293, 1328, 1339, 1355, 1374, 1391, 1437 and 1478. This is a review list, not an instruction to convert every parenthesis mechanically.
+- IMPORTANT: do not mistake uncertainty readings such as `(Harrigate?)`, `(Rye?)`, `(??)`, `(Taunton?)`, or `(accoveted?)` for stage directions. Preserve these verbatim pending audio review.
+
+3. CUES AND EDITORIAL ANNOTATIONS
+- `PEASANT 3 [NED OR JACK]: ...`, `PEASANT 1 [CAIN OR ABEL]: ...`, and `PEASANT 2 [CAIN OR ABEL]: ...` combine an uncertain speaker label, a colon, and dialogue on one line. Split these into a canonical uppercase cue and dialogue; move the identity uncertainty into a `[[note]]` or the transcription-notes boneyard. Do not guess which actor/character is speaking.
+- `EDMUND, PERCY AND BALDRICK: (EXCITED) YES?` also conflicts with the guide's no-colon, cue-on-its-own-line convention. Use the combined cue on its own line, then `(excited)` on its own line, then `Yes?`.
+- `TO THE HOODED FIGURE) THAT'S RIGHT, ISN'T IT!` (original line 452) appears to have lost its opening parenthesis and its speaker/context boundary. Check against the source before repairing.
+- `READS)` (original line 985) is an orphaned direction/marker; check the source and decide whether it should be a parenthetical or action line.
+- The editorial instruction embedded in the scene 5 action paragraph (original line 299: the request to identify Cain, Abel, Ned and Jack) does not belong in the visible script. Move it into the transcription-notes boneyard. The square-bracketed speaker guesses elsewhere in that scene should likewise be notes, not dialogue.
+- The transcription note says Woman 1/2 remain unresolved, but the opening cues have already been changed to MRS TYLER and MRS FIELD. Reconcile that note with the actual editorial decision. Also, the action paragraph after the opening supper still says WOMAN 1 although the cue is MRS TYLER.
+
+4. HOUSE-STYLE CONSISTENCY
+- Original lines 73 and 102 use `.SCENE ... - INT. ...`, whereas the guide specifies `.SCENE N - LOCATION - TIME`. I would remove the redundant `INT.` from those two slugs, not replace the forced heading with a conventional slug. For example: `.SCENE 1 - COTTAGE - NIGHT` and `.SCENE 2 - CASTLE CORRIDOR`.
+- Several other slugs omit a time. Clarify in the guide that time is optional when it is not established by the episode; do not invent one to satisfy the template.
+- `.SCENE 5 - CASTLE GATE, VILLAGE` may have the nested-place order reversed relative to the guide's location-first convention. Consider `VILLAGE, CASTLE GATE` only if that accurately describes the geography.
+- Cue labels and dramatis personae are not fully aligned: `MRS TYLER` / `MRS FIELD` versus `MRS. TYLER` / `MRS. FIELD`; `QUEEN` versus `WITCH QUEEN`; `KING` versus `KING RICHARD`. Choose canonical cue forms and use them consistently, or explicitly document aliases.
+- HARRY is a speaking character but is absent from the dramatis personae. IMDb's episode credits list Robert East as Harry, Prince of Wales (uncredited): https://www.imdb.com/title/tt0526543/fullcredits/ . I would add `HARRY: Harry, Prince of Wales (Robert East, uncredited)` if that source is acceptable under your verification policy.
+- The dramatis personae's NARRATOR entry for Patrick Allen is supported by the episode cast listings. It is appropriate to mark him voice/uncredited; do not add him to the on-screen closing-credit transcription unless he appears there.
+- The dramatis personae includes named Lords, but the script uses LORD 1 and LORD 2. Do not map those generic cues to ROSS, ANGUS or FIFE without evidence. The same caution applies to WOMAN 1/2 and VILLAGER/PEASANT 1-4.
+- The closing-credit boneyard includes Stuntman Gareth Milne, while the dramatis personae does not. That is not necessarily an error if the dramatis personae is intended to list speaking characters only; define that scope in the guide.
+- The backslash/slash overlap markers around the laundry-basket exchange (original lines 1282-1290) appear to remain in the script despite the guide saying source overlap markers are dropped. Check whether these are source markers and remove them if so.
+
+5. TRANSCRIPTION ACCURACY - NOT VERIFIED
+- The file itself says the wording has not been checked against broadcast audio. I have therefore not silently corrected apparent slips or spellings (for example `propogates`, `than` in the horse question, or any uncertain proper noun). Check against audio first, then document any emendation under the guide's variant policy.
+- This review is editorial markup guidance, not a claim that the transcript has been audio-verified.
+*/
+
+/*
+DRAMATIS PERSONAE
+EDMUND / THE GREAT GRUMBLEDOOK: Edmund (Rowan Atkinson)
+WITCHSMELLER: The Witchsmeller Pursuivant (Frank Finlay)
+WITCH QUEEN: The Witch Queen (Elspet Gray)
+PERCY: Percy, a Witch (Tim McInnerny)
+BALDRICK: Baldrick, a Witch (Tony Robinson)
+LORD ROSS: Ross, a Lord (Richard Murdoch)
+LORD ANGUS: Angus, a Lord (Valentine Dyall)
+LORD FIFE: Fife, a Lord (Peter Schofield)
+SOFT: Soft, a Guard (Stephen Frost)
+ANON: Anon, a Guard (Mark Arden)
+DAFT NED: Daft Ned, a Peasant (Perry Benson)
+CAIN: Dim Cain, a Peasant (Bert Parnaby)
+ABEL: Dumb Abel, a Peasant (Roy Evans)
+DOPEY JACK: Dopey Jack, a Peasant (Forbes Collins)
+OFFICER: An Officer (Patrick Duncan)
+JANE FIRKETTLE: Jane Firkettle (Barbara Miller)
+PRINCESS LEIA: Princess Leia (Natasha King)
+PIERS: Piers, a Yeoman (Howard Lew Lewis)
+MRS. FIELD: Mrs. Field, a Goodwife (Sarah Thomas)
+MRS. TYLER: Mrs. Tyler, a Goodwife (Louise Gold)
+KING RICHARD: Richard IV, a King (Brian Blessed)
+NARRATOR: Narrator (Patrick Allen, voice, uncredited)
+*/
+
+.SCENE 1 - INT. COTTAGE - NIGHT
+
+IN A COTTAGE, FOUR PEOPLE ARE EATING SUPPER. THE WIND HOWLS OUTSIDE.
+
+MRS TYLER
+What about this plague, then? Rumours from the North say it's worse there than ever.
+
+PIERS
+No, no... Now that we've found out about the rats, we'll never have plague again.
+
+MRS FIELD
+You know what they're saying: "A rat a day keeps the plague away!"
+
+PIERS
+Believe me, Madam: There'll be no more plague in our lifetime.
+
+MRS TYLER
+Well, I hope you're right.
+
+(She stands and walks to get a bowl.)
+
+THE THREE LEFT AT THE TABLE SUDDENLY DIE. WOMAN 1 TURNS AROUND AND SCREAMS. THE 'BLACK ADDER' LOGO COMES OUT OF HER MOUTH AS THE OPENING THEME BEGINS.
+
+> OPENING CREDITS
+
+NARRATOR (V.O.)
+By the autumn of the Year of Our Lord, 1495, the Black Plague once again howled westwards across Europe from the Indies, carried by seamen and entering England by the South West Passage. Each day, thousands died. Village after village disappeared in its evil wake, and not even the best and noblest escaped its horror.
+
+
+.SCENE 2 - INT. CASTLE CORRIDOR
+IN A CORRIDOR IN THE CASTLE, PRINCE EDMUND, DUKE OF EDINBURGH AND HIS SQUIRE, BALDRICK, ARE FIDDLING WITH A ROYAL PORTRAIT WHILE LORD PERCY GUARDS THE CORRIDOR. PERCY, HOWEVER, TURNS HIS HEAD ROUND TO SEE WHAT EDMUND IS DOING, AND, AT THAT MOMENT, EDMUND'S OLDER BROTHER, PRINCE HARRY, WALKS UP.
+
+HARRY
+Ah, Edmund, I'm glad I've caught you.
+
+EDMUND
+(hiding the portrait behind his back)
+Er, doing what?
+
+HARRY
+I'm afraid Father's feeling a bit under the weather.
+
+EDMUND
+(a bit excited at the possibility of being closer to the throne)
+Oh dear! Any idea what?
+
+HARRY
+Not sure - I think it's probably Black Death. Nevertheless, I am sure that he'd appreciate a little visit from you...
+
+EDMUND
+Oh. Well, I'm sure I can pop my head round the door...
+
+HARRY
+...sort of nowish.
+
+.SCENE 3 - THRONE ROOM DOORWAY
+LATER, EDMUND APPROACHES THE DOOR TO THE THRONE ROOM; THE QUEEN IS OUTSIDE THE DOOR
+
+EDMUND
+Mother, would you like to, err...?
+
+QUEEN
+Oh, no, dear - he won't let me near him.
+
+EDMUND OPENS THE DOOR TO FIND THE KING WITH HIS SWORD RAISED. EDMUND SHUTS THE DOOR AND STEPS ASIDE AS THE KING'S SWORD POKES THROUGH THE DOOR.
+
+QUEEN
+How is he?
+
+EDMUND
+Well, he's up.
+
+.SCENE 4 - COUNCIL CHAMBER
+IN MEETING ROOM, HARRY IS HOLDING A COUNCIL WITH VARIOUS LORDS.
+
+HARRY
+my Lords of the Council, we face today the gravest crisis this country has known since the Roman invasion.
+
+ALL
+Hear hear!
+
+AN OFFICER ENTERS, CARRYING A HELMET
+
+HARRY
+Therefore, I propose -
+
+OFFICER
+Your Highness, the King has stirred and calls for you.
+
+HARRY
+Ah. (swallows nervously) Very well. (removes his hat; stands) Gentlemen, I must leave you. (takes the helmet from Officer and draws his sword, preparing to meet the deranged King) Prince Edmund is in charge!
+
+PERCY BEGINS TO BANG ON THE TABLE IN APPROVAL, BUT ALL THE LORDS MUTTER "OH SHAME..." SO HE STOPS. HARRY AND OFFICER LEAVE. BALDRICK
+
+BRINGS HARRY'S NOTES TO EDMUND.
+EDMUND
+Er, yes, right. Gentlemen, right... (reads from Harry's notes) As you know, today we face the gravest crisis this country has known since the Roman invasion.
+
+THEY ALL MAKE SOUNDS OF PROTEST: "NONSENSE!"; "RUBBISH!"; ETC.
+
+LORD 1
+What about the Viking invasion?
+
+LORD 2
+...and the Norman invasion?
+
+ANGUS
+...and the Swiss invasion?
+
+EDMUND
+Er, well, the greatest crisis for some time.
+
+LORD 2
+And we all know why!
+
+EDMUND
+Why?
+
+ANGUS
+Because the King is possessed!
+
+EDMUND
+What?!
+
+LORD 2
+True! True! The land is full of omens of bewitchment. Only last week in Cornwall, a man with four heads was seen taking tea on the beach; and two women in Windsor claimed to have been raped by a fish!
+
+LORD 1
+I, too, have heard such tales. In (Harrigate?), it rained phlegm; and they do say that, in Edinburgh, the graves did open and the ghosts of our ancestors rose up and competed in athletic sports!
+
+PERCY
+...and a friend of mine had this awful pimple on the inside of his nose!!!
+
+EDMUND
+Percy, shut up, for God's sake.
+
+THERE ARE MUTTERS OF "WITCHCRAFT!"
+
+ANGUS
+...and a farmer in (Rye?) heard a cow reciting Geoffrey Chaucer; and a young woman in Shropshire saw Geoffrey Chaucer in a field, mooing and suckling a young heifer!
+
+EDMUND
+Gentlemen, gentlemen, surely we aren't the sort of people who believe in this sort of thing. I mean, next you'll be telling me is that washing your hair in bat's droppings stops you going bald.
+
+LORD 2
+But it's true! I couldn't find enough bats, and look what happened!
+
+REMOVES HIS HAT TO SHOW HIS BALDNESS
+
+ANGUS
+I move that we do the only thing we can do to remove this curse from the kingdom.
+
+EDMUND
+Ah, well, that sounds like the answer, doesn't it!
+
+LORD 1
+Send for the Witchsmeller Pursuivant!
+
+THEY ALL AGREE, AND STAND UP. EDMUND'S PROTESTS ARE NOT HEARD.
+
+LORD 2
+Call for the (??)
+
+ANGUS
+The Prince of Wales must be informed!
+
+THEY BEGIN TO WALK OUT. EDMUND'S CALLS OF "NO, WAIT!" ARE IGNORED. PERCY STARTS TO WALK OUT WITH THEM.
+
+EDMUND
+Percy, PERCY!
+
+PERCY
+What?
+
+EDMUND
+What the devil do you think you're doing?
+
+PERCY
+Look, look, I just can't take the pressure of all these omens anymore!
+
+EDMUND
+Percy...
+
+PERCY
+No, no, really, I'm serious. Only this morning in the courtyard, I saw a horse with two heads and two bodies!
+
+EDMUND
+Two horses standing next to each other?
+
+PERCY
+Yes, I suppose it could have been.
+
+EDMUND
+Honestly, Percy, I bet you're just the sort of person who thinks that sticking your finger up a sheep's bottom on Good Friday will make you fertile!
+
+BALDRICK
+That's rubbish!
+
+EDMUND
+Quite, really.
+
+BALDRICK
+It's Easter Monday.
+
+EDMUND
+Yes, remind me not to shake your hand during a religious festival, Baldrick. I don't believe it; I mean, who is this Witchsmeller Pursuivant, anyway?
+
+BALDRICK
+I don't know, my Lord, but Mistress Scott would.
+
+EDMUND
+Ah yes; the old crone with a cat...
+
+PERCY
+Oh yes, the cat! Lovely. Oh, but she lives in the village!
+
+EDMUND
+So?
+
+PERCY
+Everyone's dying of the plague!
+
+EDMUND
+Oh, yes, that's what they claim, those peasants! Any excuse to get off a decent day's work...
+
+.SCENE 5 - CASTLE GATE, VILLAGE
+OUTSIDE OF THE CASTLE GATE; EDMUND, PERCY AND BALDRICK ENTER THE VILLAGE. CORPSES ARE STREWN ABOUT THE STREETS, AND MOANS AND CRIES ARE HEARD. [AGAIN, THOSE WHO CAN TELL US WHICH PEASANT IS CAIN AND WHICH IS ABEL, AND WHICH IS NED AND WHICH IS JACK, PLEASE DO. CAIN AND ABEL WILL BE NUMBERED THE SAME WAY THEY WERE IN THE TRANSCRIPTION OF "THE ARCHBISHOP."
+
+EDMUND
+(stepping over some of the corpses)
+I mean, obviously, there are some genuine cases...
+
+PERCY TRIPS OVER A CORPSE AND FALLS TO THE GROUND; EDMUND AND BALDRICK CONTINUE WALKING.
+
+VILLAGER 1
+Good morning, Prince Edmund.
+
+EDMUND
+'morning, peasant!
+
+VILLAGER 2
+'morning, Prince Edmund.
+
+EDMUND
+'morning, peasant!
+
+VILLAGER 3
+(speaking from atop a heap of corpses in a carriage)
+'morning, Prince Edmund.
+
+EDMUND
+'morning, peasant!
+
+VILLAGER 3 DIES
+
+BALDRICK
+my Lord, shouldn't you disguise yourself?
+
+EDMUND
+Hmm?
+
+BALDRICK
+Well, I mean: we don't want someone with a grudge coming up and infecting you on purpose.
+
+EDMUND
+Ah, yes, you're right.
+
+EDMUND WALKS THROUGH A CLOTHESLINE. HE EMERGES WEARING A BIT OF CLOTH WITH A THIN PART RUNNING DIAGONALLY ACROSS HIS FACE, NOT HIDING
+
+HIS FEATURES AT ALL; THE REST FLOWING BEHIND HIM.
+VILLAGER 4
+'morning, stranger.
+
+EDMUND
+'morning, friend!
+
+PEASANT 3 [NED OR JACK]: 'MORNING, STRANGER.
+EDMUND
+'morning, friend!
+
+PEASANT 3
+(to his companion, [cain or abel])
+Who is that dark stranger?
+
+PEASANT 1 [CAIN OR ABEL]: OH, THAT'LL BE PRINCE EDMUND.
+PERCY
+This way, my Lord. (he puts his cape down over a patch of manure)
+
+EDMUND
+Yes. (avoids walking on Percy's cape; walks around it)
+
+A CRIER STEPS OUT OF A BUILDING, RINGING A HAND BELL.
+
+CRIER
+Bring out your dea - (he dies)
+
+EDMUND
+(to an adolescent boy peasant)
+You, where's Mistress Scott?
+
+PEASANT 4 [NED OR JACK]: YOU JUST PASSED HER. (POINTS TO A CHARRED STAKE
+IN THE GROUND
+EDMUND
+Oh my God! (sees Percy kneeling on the ground, holding some small bones he picked up from near a tiny stake in the ground) And what's that?
+
+PERCY
+The, er, cat, my Lord.
+
+EDMUND
+(calls)
+Does anyone know what happened?
+
+PEASANT 2 [CAIN OR ABEL]: (RAISES HIS ARM) NO, I DON'T!
+PEASANT 4
+Me neither. I was right on the other side of town when we burned her.
+
+PEASANT 2 HITS PEASANT 4 IN THE BACK OF THE HEAD.
+
+PEASANT 2
+Shh!
+
+EDMUND
+You burned her? Why?
+
+PEASANT 2
+(trying to act baffled)
+I don't know.
+
+PEASANT 4
+Well, it was because she was a witch, wasn't it?
+
+PEASANT 2
+Shh!
+
+PEASANT 2 HITS PEASANT 4 IN THE BACK OF THE HEAD.
+
+EDMUND
+You burned Mistress Scott for being a witch? Why?
+
+PEASANT 1 AND PEASANT 3 ARRIVE.
+
+PEASANT 4
+Can't say - it's a secret.
+
+EDMUND
+A secret? (puts his hands on his hips) Do you know who I am?
+
+PEASANT 2
+A stranger.
+
+EDMUND
+Oh yes, that's right. Well, tell me anyway.
+
+PEASANT 2
+No, no! We can't! And I'll tell you why: because if you'd been part of a secret committee to invite the Witchsmeller Pursuivant into town, and he'd already burnt four of your best friends, would you go telling everyone?
+
+EDMUND
+No, I suppose I wouldn't. So, is it the Witchsmeller Pursuivant who burned her?
+
+PEASANT 3
+He's guessed!
+
+PEASANT 1
+He's clever.
+
+BALDRICK
+They don't call him Clever Jake for nothing, you know.
+
+EDMUND
+Well, they don't call me Clever Ja - oh, I see. So what does this Witchsmeller man look like?
+
+PEASANT 1
+No-one knows, my Lord - no-one!
+
+A DARK HOODED FIGURE WITH GLOWING RED EYES FILTERS IN AS PEASANT 3 SPEAKS
+
+PEASANT 3
+He's a master of disguise, and he mostly appears only at night.
+
+TO THE HOODED FIGURE) THAT'S RIGHT, ISN'T IT!
+
+WITCHSMELLER
+(for it is he)
+I believe so. (goes to behind Edmund)
+
+EDMUND
+Ah, right, so he won't be around, now. (Witchsmeller has removed his hood) Well, let me tell you something: If this so-called Witchsmeller burnt Mistress Scott -
+
+PERCY
+...and her pussycat...
+
+EDMUND
+...and her pu - be quiet, Percy. ...then there's something wrong with his nose. And I should know: they don't call me Clever Pete for nothing.
+
+BALDRICK
+(muttering)
+Jake, my Lord.
+
+EDMUND
+What about him?
+
+BALDRICK
+Clever *Jake*, my Lord.
+
+EDMUND
+Where?
+
+BALDRICK
+You are Clever Jake, my Lord.
+
+EDMUND
+Oh yes. (??) They don't call me Clever Pete at all! They call me Clever Jake. And if I were you, and I'd asked the Witchsmeller into town, I'd kick the big-nosed bully straight out again! (to Witchsmeller) What do you say?
+
+WITCHSMELLER
+I think it's worth serious consideration.
+
+EDMUND
+Well, exactly. Take Clever Tom's advice, and send him back to the madhouse he came from. Come on, boys. Put them down, Percy. (hits Percy's hand, causing cat bones to fly everywhere; this upsets Percy) Come on. Mistress Scott is obviously in no state to help us today.
+
+WITCHSMELLER GRINS AS EDMUND AND COMPANY LEAVE
+
+.SCENE 6 - COURTROOM
+IN COURTROOM
+
+WITCHSMELLER
+(has his hands crossed; one hand has `EVIL' written on the fingers; the other hand has `GOOD' written on the fingers) I have two functions: to protect the good (turns up and opens the `GOOD' hand, revealing a white egg), and to crush the evil.
+
+TURNS UP AND OPENS THE `EVIL' HAND, REVEALING A BROWN EGG
+
+WATCH! (HE SQUEEZES THE EGGS; BOTH OF THEM BREAK
+HARRY
+Fascinating! Absolutely fascinating! Erm, actually, you have crushed both eggs, you know.
+
+WITCHSMELLER
+Some that seem good sometimes proveth to be evil.
+
+HE HOLDS UP THE REMAINS OF THE EVIL EGG
+
+BALDRICK ENTERS
+
+BALDRICK
+my Lords; The Duke of Edinburgh.
+
+EDMUND AND PERCY ENTER
+
+HARRY
+Ah, Edmund! Come on in, come on in. The Witchsmeller's arrived.
+
+EDMUND
+Oh yes? Old Bignose is back, is he?
+
+WITCHSMELLER TURNS, RECOGNISING EDMUND'S VOICE. THEY BOTH REALISE THAT THEY WERE THE ONES IN THE VILLAGE. EDMUND IS VERY SURPRISED.
+
+EDMUND
+Oh, hello... I'm delighted to meet you. Why, I'm one of your greatest admirers.
+
+WITCHSMELLER
+"Old Bignose is back"??
+
+EDMUND
+Yes. (points down the hall) Old Bignose is back. He's in a terrible state. I was talking to him just now. He's a great admirer of yours as well.
+
+PERCY
+Who's this?
+
+EDMUND
+Er (motions down the hall again), Old Bignose... (Percy just is confused; Edmund speaks again to Witchsmeller) In fact, I was (??) hearing about your work in (Taunton?). Imagine that - every single person in the village having an affair with the same duck.
+
+WITCHSMELLER
+The Duck of Taunton was a tragic circumstance.
+
+EDMUND
+And I hear you very kindly burned our Mistress Scott for us.
+
+WITCHSMELLER
+Oh yes. (turns to Percy) And her pussycat.
+
+EDMUND
+Ah, but have you found the chief witch yet?
+
+WITCHSMELLER
+I feel I may be very close.
+
+EDMUND
+Ooh, get the kindling ready! Make sure that stake is well done!
+
+HARRY
+Witchsmeller, my dear, if you do happen to come across someone who's a bit - you know, um - witchy, how do you prove him guilty?
+
+WITCHSMELLER
+By trial or by ordeal.
+
+EDMUND
+Ah, the ordeal by water...
+
+WITCHSMELLER
+No, by axe.
+
+EDMUND
+(suspecting something like that)
+Oh!
+
+WITCHSMELLER
+The suspected witch has his head placed upon a block (he pushes Edmund's neck with his sword), and an axe aimed at his neck. If the man is guilty, the axe will bounce off his neck (he bounces his sword against Edmund's neck), so we burn him; if he is not guilty, the axe will simply slice his head off (he slices his sword down; Edmund stands up straight just in time).
+
+EDMUND
+What a very fair test that is.
+
+WITCHSMELLER
+Would you like to take a less violent test yourself, Your Highness, by way of *demon*stration? (he has brought forth a small table)
+
+EDMUND
+How much less violent?
+
+WITCHSMELLER
+I place before the suspect a dagger and crucifix... (he does so)
+
+HARRY
+Oh, how interesting!
+
+WITCHSMELLER
+The suspect is blindfolded, and if he picks up the dagger from the table, he is Satan's bedfellow.
+
+HARRY
+Yes, Edmund, I think you should do it, eh? At least take yourself out of the running, wot!
+
+LORD 2
+I haven't seen your broomstick recently, Your Highness!
+
+HARRY
+(to lord 2)
+Oh, very good, (?)! Very good!
+
+EDMUND
+I'm not so sure about all this, you know... (Witchsmeller puts a bag over his head)
+
+HARRY
+Oh, come on!
+
+EDMUND TAKES ONE FINAL LOOK AT THE DAGGER AND KNIFE ON THE TABLE, THEN REPLACES THE BAG.
+
+WITCHSMELLER
+You will all notice how it has suddenly become much darker.
+
+HE POINTS HIS SWORD TO SOMETHING BEHIND EVERYONE, CAUSING THEM TO TURN; HE SWITCHES THE KNIFE AND CRUCIFIX POSITIONS
+
+CHOOSE!
+EDMUND
+(reaches down confidently and picks up the dagger)
+There we are!
+
+EVERYONE IS SHOCKED
+
+LORD 2
+Prince Edmund's a witch!
+
+HARRY
+How the devil did that happen?
+
+EDMUND REMOVES THE BAG AND SEES WHAT HE IS HOLDING
+
+WITCHSMELLER
+(now carrying a large cross)
+(??), my Lord, as I thought: This is the source of evil in your Kingdom. This is your witch. Behold; Lucifer's brother! B-b-bl-bl-b-b-BURN THE WITCH!
+
+EDMUND
+Yes, er, I'm not quite sure I caught the first part of that...
+
+WITCHSMELLER
+(?????)
+, my Lord, and you will know the truth.
+
+HARRY
+If that's what you recommend.
+
+EDMUND
+But, Harry, you can't let him do this!
+
+ROWAN ATKINSON ACTUALLY FLUBBED THIS LINE, SAYING `HENRY'.
+
+HARRY
+He is very highly thought of, you know.
+
+EDMUND
+But he's a quack!
+
+WITCHSMELLER
+What did you say?
+
+EDMUND
+"Quack"! "Quack"! "Quack"!
+
+WITCHSMELLER
+You see, my Lord, how the Duck of Taunton lives within him!!!
+
+THROWS DUCK FEATHERS AT EDMUND
+
+HARRY
+Yes, I'm afraid so! Let him be tried tomorrow!
+
+EDMUND BURBLES FUTILELY
+
+.SCENE 7 - CASTLE COURTROOM
+EDMUND'S TRIAL, IN THE CASTLE
+
+OFFICER
+Lords and Ladies of England, this court is summoned to adjudge the most heinous of all crimes, that of witchcraft.
+
+THE CROWD SCREAMS; WOMAN 1 FALLS FROM HER SEAT, ONTO THE FLOOR
+
+OFFICER
+Further (???) this day, as the accused is a Prince of the Realm. Step forward, Edmund, Duke of Edinburgh.
+
+THE GUARDS MAKE EDMUND STAND AND TAKE HIS PLACE; THE CROWD GASPS
+
+WOMAN 2
+Look at his hair!
+
+WOMAN 1
+His hair proves it!
+
+OFFICER
+Who will defend the accused...
+
+PERCY STANDS
+
+OFFICER
+...and thus condemn himself to certain burning at the stake as a partner in Satan if the accused is found guilty?
+
+PERCY SITS, ACTING QUITE INTERESTED IN HIS BOOK AND QUILL
+
+BALDRICK
+Lord Percy will defend His Royal Highness. (motions at Percy to stand)
+
+PERCY
+Oh, yes, yes, me, sorry, yes... Hello...
+
+WITCHSMELLER
+(arriving, carrying a bible)
+Witch!
+
+THE CROWD GASPS
+
+WITCHSMELLER
+Witch!!
+
+THE CROWD GASPS
+
+WITCHSMELLER
+(now in front of percy)
+WITCH!!!
+
+THE CROWD CHEERS
+
+WOMAN 2
+Look at his hair!
+
+WOMAN 1
+His hair proves it!
+
+WITCHSMELLER
+(to harry)
+my Lord, will you force us to listen to the pleadings of a man who may be a witch himself?
+
+THE CROWD GASPS
+
+HARRY
+You know, you're absolutely right. Yes, well, that concludes the case for the defence. Thank you, Lord Percy. Let the prosecutor begin.
+
+WITCHSMELLER
+Prince Edmund, are you a Christian?
+
+EDMUND
+Yes, of course I am.
+
+WITCHSMELLER
+Can you say the Lord's Prayer?
+
+EDMUND
+Well, yes - I can say it backwards if you like!
+
+WITCHSMELLER
+CONFESSION!
+
+THE CROWD CHEERS
+
+WITCHSMELLER
+Now, Edmund, I believe you have a pussycat...
+
+EDMUND
+Yes.
+
+WITCHSMELLER
+Ohh!
+
+THE CROWD `OHH'S
+
+WITCHSMELLER
+Its name is Bubbles?
+
+EDMUND
+Right.
+
+WITCHSMELLER
+Yes, or, to give it its full name, Beelzebubbles!!!
+
+THE CROWD SCREAMS; WOMAN 1 FALLS OFF HER SEAT, TO THE FLOOR
+
+WITCHSMELLER
+Do you deny that you were seen, on the Feast of St. Jacob the Turgid, speaking to this little cat Bubbles?
+
+EDMUND
+Well, of course I deny it!
+
+WITCHSMELLER
+Ah, but the chambermaid Mary heard you say, and I quote, "Hello, little Bubbles, would you like some milk?"
+
+EDMUND
+Well, I might have said *that*!
+
+WITCHSMELLER
+Ah!!!
+
+THE CROWD `AH'S
+
+WITCHSMELLER
+And what did you mean by it?
+
+EDMUND
+Well, I meant, would the cat like some milk.
+
+WITCHSMELLER
+Milk? What did you mean by `milk'?
+
+EDMUND
+I meant *milk*! Bloody *milk*!!!
+
+WITCHSMELLER
+BLOODY MILK!!! It was a mixture of milk and blood!
+
+EDMUND
+No, no, just milk!
+
+WITCHSMELLER
+Ah, blood was to come later!
+
+EDMUND
+(pleading)
+There wasn't any blood!
+
+WITCHSMELLER
+SO YOU HAD TO MAKE DO WITH MILK!!!
+
+THE CROWD SCREAMS AND CHEERS; PERCY LEANS BACK IN HIS CHAIR, DEFEATED
+
+WITCHSMELLER
+I (??), my Lord. (??) you have a horse called Black Satin?
+
+EDMUND
+Yes.
+
+WITCHSMELLER
+Yes, and do you confess than on the thirtieth day of
+
+NORRIS TIME?) YOU DID SAY TO THIS HORSE BLACK SATIN, AND I
+
+QUOTE, "SATIN, WOULD YOU LIKE SOME CARROTS?"
+EDMUND
+Well, I might have done - he likes carrots.
+
+WITCHSMELLER
+Carrots?
+
+EDMUND
+(suspicious of the question)
+Yes, carrots...
+
+WITCHSMELLER
+But, ladies and gentlemen, we all know that carrots are the Devil's favourite food!
+
+PERCY
+(stands)
+No! No, we don't. If the Devil likes carrots, why isn't mentioned in the Bible, then? Why doesn't it say, "And He took the Lord up to the top of an high mountain and offered Him a carrot"?
+
+EDMUND
+Yes, why isn't "Thou shalt not eat carrots" in the Ten Commandments?
+
+WITCHSMELLER
+IT IS!
+
+THE CROWD CHEERS
+
+WITCHSMELLER
+(opening his bible)
+The Ten Commandments of (Jeremoth?), in the Appendix to the Apocrypha: "And the Lord said unto the children of (Bedinibott?), `Neither shalt thou eat the fruit of the tree that is known as the Carrot Tree'."
+
+BALDRICK
+Carrots don't grow on trees!
+
+WITCHSMELLER
+Oh really? And how did you get to know so much about carrots, eh?
+
+THE CROWD LAUGHS
+
+WITCHSMELLER
+WITCH!
+
+THE CROWD GASPS
+
+WITCHSMELLER
+(dramatically)
+my Lord, I call my first witness!
+
+THE CROWD CHEERS
+
+.SCENE 8 - COURTROOM, WITNESS STAND
+LATER, THE WITNESS IS ON THE STAND. HE IS EDMUND'S HORSE, BLACK SATIN.
+
+WITCHSMELLER
+Now, Satin, just relax. You're among friends. Good. Now, tell me, in your own words: Did you, Satin, on certain nights last
+
+GARETH'S?) TIDE, INDULGE - ALBEIT, I ACCEPT, IN ALL INNOCENCE
+
+- INFRENZIED, NAKED, AND OBSCENE SATANIC ORGIES WITH YOUR
+MASTER, KNOWN TO YOU AS THE GREAT GRUMBLEDOOK?
+EDMUND
+What?
+
+WITCHSMELLER
+Silence, Grumbledook! Satin, you're not replying. (to Harry) He's not replying, my Lord. Are we to assume this horse has something to hide?
+
+EDMUND
+Either that or he can't talk.
+
+WITCHSMELLER
+A likely story. Black Satin, known in the Hierarchy of Evil as Black Satin the Loquacious, are you or are you not the servant of Satan?
+
+THE CROWD SCREAMS; BLACK SATIN WHINNIES
+
+HARRY
+I'm sorry, I didn't quite catch that. Was that a yea or a nay?
+
+WITCHSMELLER
+It was a neigh, my Lord, but I don't believe a word of it. I call for a recess. He may think he (controls us?), but we have ways of making him talk!
+
+THE CROWD CHEERS
+
+.SCENE 9 - GAOL CELL
+LATER, EDMUND, PERCY AND BALDRICK ARE IN A CELL. THE QUEEN IS OUTSIDE OF IT.
+
+QUEEN
+Well, I suppose this is what comes of being a witch.
+
+EDMUND
+Mother, I'm not a witch!
+
+QUEEN
+Oh, Edmund, you always were a bit of a fibber.
+
+EDMUND
+Mother, I beg of you: use whatever power you have to help me.
+
+QUEEN
+I haven't had any power for years, you know.
+
+EDMUND
+But Father's sick! You must do something, otherwise...
+
+QUEEN
+Otherwise what?
+
+EDMUND
+Well, otherwise, I'll be burnt!
+
+QUEEN
+Ah, yes, this would be a pity.
+
+EDMUND
+Well, thanks.
+
+QUEEN
+I'll see if I can sort out something. (leaves)
+
+PERCY
+my Lord, I had an idea how to get out of this.
+
+EDMUND
+Yes?
+
+PERCY
+Send for all the greatest lawyers in the land, and they could save you!
+
+EDMUND
+Brilliant! Contact them at once.
+
+PERCY
+I've already done it, my Lord! (holds up some pages of paper)
+
+EDMUND
+Oh, Percy, thank you! Are those the letters?
+
+PERCY
+(a bit reluctant)
+Er, yes...
+
+EDMUND
+Read them.
+
+PERCY
+(more reluctant)
+Very well. Erm, this is from Robert Wyatt in Somerset:
+
+READS) "WHAT YOU ASK IS AGAINST REASON AND GOD. I SPIT ON YOU AND YOUR
+
+MASTER, AND LOOK FORWARD TO PASSING WATER OVER BOTH YOUR GRAVES AT A
+LATER DATE."
+EDMUND
+Yes... (looks at another one, held by Baldrick) What does that one say?
+
+BALDRICK
+It's from John Watts.
+
+EDMUND
+Oh, `Stinker' Watts!
+
+BALDRICK
+(reads; although Percy puts forward a hand as though he'd rather it wasn't read) "Dear Percy: I remember being at school with Prince Edmund and yourself, and so was very interested by your letter.
+
+EDMUND
+Yes?
+
+BALDRICK
+"May you both die horribly. Yours, John Watts."
+
+EDMUND
+Oh no, I'm doomed!
+
+BALDRICK
+Wait a moment, my Lord! I have a cunning plan that cannot fail!
+
+EDMUND
+Oh! What is it?
+
+BALDRICK
+Well -
+
+THE GUARDS, SOFT AND ANON, COME INTO THE FOREGROUND
+
+SOFT
+My wife was wondering whether you'd like to come round for dinner tonight.
+
+ANON
+No, thanks.
+
+SOFT
+Why not?
+
+ANON
+Well, the food tastes like manure, and, frankly, I find you both very boring.
+
+SOFT
+Oh, fair enough. How about *next* Thursday, then?
+
+ANON
+Er, yeah, that's lovely, yeah. About half eight?
+
+SOFT
+Yeah, (?), be there.
+
+BALDRICK HAS FINISHED TELLING HIS PLAN
+
+EDMUND
+Brilliant! (laughs, shakes Baldrick's hand) Well done, Baldrick! Very cunning! You may capture the eagle, but you cannot clip its wings!
+
+THE GUARDS CHAT SOME MORE
+
+SOFT
+By the way, how's that eagle of yours?
+
+ANON
+Oh, fine, fine. Mind you, I had a bit of trouble to start with, but, now I've clipped its wings, no problem!
+
+SOFT
+Glad to hear it.
+
+AS THE GUARDS SEPARATE AGAIN, EDMUND GOES TO THE BARS.
+
+EDMUND
+Tomorrow, I shall not be so meek! (laughs in his silly evil way)
+
+.SCENE 10 - COURTROOM
+AT THE TRIAL AGAIN; EVERYONE IS BOOING AND HISSING AND EDMUND AND COMPANY, BUT EDMUND SNEERS BACK, PERCY RASPBERRIES BACK, AND BALDRICK SPITS BACK
+
+WITCHSMELLER
+(holding a page of paper)
+my Lord, unhappily, the horse, blessed Satin the Confessor, who was to have been our first witness today...
+
+HARRY
+Yes?
+
+WITCHSMELLER
+...cannot be with us.
+
+HARRY
+Oh dear.
+
+WITCHSMELLER
+However, before he died -
+
+EDMUND
+You bastard!
+
+WITCHSMELLER
+...he did make this signed confession. I'll read it to you. "I, Black Satin, confess that my former master, Edmund, is the servant of Satan...
+
+THE CROWD GASPS
+
+WITCHSMELLER
+"...and I spoke to him on the matter frequently...
+
+THE CROWD `OOH'S
+
+WITCHSMELLER
+"...over a gallon" - a gallon! - "...a gallon of stableboy's blood"! (he turns the paper to display that, below the letter, there is a horseshoe print and splattered blood on the page)
+
+THE CROWD SCREAMS
+
+WITCHSMELLER
+(??)
+, my Lord, this turgid, horrid, nasty and most evil case draws to an end. I call my last witness!
+
+THE CROWD CHEERS
+
+EDMUND
+Oh yes, and what is it: a cow? a talkative badger? an easily bribed ant?
+
+WITCHSMELLER
+I call Jane Firkettle!
+
+THE CROWD CHEERS AS THE OLD WOMAN TAKES THE STAND
+
+WITCHSMELLER
+Now, Mrs. Firkettle, can you see that man standing over there?
+
+JANE FIRKETTLE
+Which?
+
+WITCHSMELLER
+(as though she said `witch')
+That's him...
+
+JANE FIRKETTLE
+'course I recognise him! (waves cutely at Edmund and kisses the air)
+
+EDMUND
+She's seen me on a coin.
+
+WITCHSMELLER
+And have you or have you not committed sins of the flesh with him?
+
+JANE FIRKETTLE
+I have...
+
+EDMUND
+You must be joking!
+
+JANE FIRKETTLE
+...to my deepest shame.
+
+EDMUND
+And mine! I mean, look at her!
+
+WITCHSMELLER
+Can you describe these foul deeds?
+
+JANE FIRKETTLE
+After we had just kissed once, he transformed into a wild animal!
+
+THE CROWD GASPS
+
+EDMUND
+Or perhaps I do remember you...
+
+WITCHSMELLER
+Anything else?
+
+JANE FIRKETTLE
+Yes, my Lord. Three months later, I was great with child.
+
+EDMUND
+Oh, for God's sake...
+
+WITCHSMELLER
+You bore him a son.
+
+JANE FIRKETTLE
+I did - my little Johnny!
+
+WITCHSMELLER
+Can you see this son of Satan anywhere in this court?
+
+THE CROWD LOOKS ABOUT AT EACH OTHER - ONE OF THEM IS A MAN BRIGHT RED WITH A POINTED BLACK BEARD AND HORNS; WITCHSMELLER HOLDS A WHITE
+
+POODLE IN FIRKETTLE'S LINE OF SIGHT.
+JANE FIRKETTLE
+(points)
+Yes, that's him!
+
+WITCHSMELLER
+I give you John Grumbledook!!! (holds the poodle up high)
+
+THE CROWD SCREAMS
+
+LORD 1
+His hair gives him away!
+
+EDMUND
+Oh, come on - he doesn't look the slightest bit like me.
+
+WITCHSMELLER
+my Lord, we have three proofs of witchcraft: a cat that drinks blood, a horse that talks, and a man who propogates poodles!!!
+
+THE CROWD MURMURS EXCITEDLY AS WITCHSMELLER FALLS TO THE FLOOR IN HIS PASSION.
+
+WITCHSMELLER
+These men must burn! These men must burn!
+
+HARRY TURNS TO THE OTHER MEMBERS OF THE TRIBUNAL, NODDING; THE CROWD, LED BY THE OFFICER, CHANTS "BURN!" THEN HARRY SEES THE
+
+OFFICER GETTING INTO THE CROWD'S EXCITEMENT AND LOOKS AT HIM A
+BIT STERNLY, AND MOUTHS SOMETHING [I CAN'T FIGURE OUT WHAT].
+OFFICER
+Silence for the Prince of Wales.
+
+HARRY
+(stands)
+The verdict of this court is that the accused are found guilty of witchcraft.
+
+THE CROWD CHEERS
+
+HARRY
+The maximum penalty that the law allows is that you be burned to death.
+
+THE CROWD CHEERS; EDMUND AND COMPANY ARE CONSPICUOUSLY NOT WORRIED
+
+HARRY
+However, in view of your previous good background, I am disposed to be lenient.
+
+THE CROWD BOOS
+
+HARRY
+Therefore, I sentence you to be burned alive.
+
+THE CROWD CHEERS; EDMUND IS A BIT SURPRISED THAT THAT'S LENIENT
+
+HARRY
+Do you have anything to say?
+
+PERCY
+(cocky)
+Well, yes, actually, I'd quite like to say -
+
+EDMUND
+Shut up, Percy!
+
+HARRY
+And you, Grumbledook?
+
+EDMUND
+Yes: NOW!
+
+EDMUND AND COMPANY JUMP; THE CROWD IS AGAPE; EDMUND AND COMPANY LAND OUTSIDE THE THRONE ROOM
+
+EDMUND
+Brilliant, Baldrick! How you managed that, I'll never know.
+
+THEY'RE A BIT DISORIENTED AS TO WHERE TO GO. BALDRICK STARTS DOWN THE HALL, BUT PERCY POINTS TO THE DOOR ACROSS THE ANTEROOM
+
+PERCY
+Quick, here!
+
+THE RUN THROUGH THE DOOR, INTO THE THRONE ROOM - BUT THE CAMERA VIEW REMAINS IN THE ANTEROOM. THE KING IS HEARD YELLING AND SLASHING
+
+WITH HIS SWORD. THE GUARDS APPEAR IN THE ANTEROOM JUST AS BALDRICK,
+PERCY AND EDMUND RUSH OUT OF THE THRONE ROOM. BEHIND THEM, KING HAS
+HIS SWORD DRAWN.
+KING
+You Turkish pigs! (goes back inside)
+
+EDMUND
+Percy...
+
+PERCY
+Sorry.
+
+.SCENE 11 - CASTLE GROUNDS
+OUTSIDE THE CASTLE, THE STAKE IS BEING PREPARED. A SIGN READS: "PUBLIC EXECUTION / BY BURNING / FRIDAY AUGUST 11 / INDOORS IF WET"
+
+.SCENE 12 - GAOL CELL
+BACK IN THE GAOL CELL; EDMUND AND COMPANY ARE BALD, EACH ALSO WEARING A BALL- AND-CHAIN. BALDRICK TOUCHES EDMUND, WITH A PLAN; EDMUND RUSHES TO THE BARS TO TALK TO THE GUARDS, WHO FIND WHAT HE SAYS VERY BORING, EVEN LAUGHABLE
+
+EDMUND
+Look, erm, you two, you wouldn't perhaps consider, for a pretty hefty reward, perhaps letting us -
+
+SOFT
+...escape...
+
+EDMUND
+...by dressing up as washer women... \ >
+
+SOFT AND ANON
+...washer women... /
+
+EDMUND
+...and carrying us out in three large wicker laundry baskets? \ >
+
+SOFT AND ANON
+...three large wicker laundry baskets... /
+
+EDMUND
+No, I suppose not. (goes back into the cell)
+
+SOFT
+(to anon)
+Here comes the wife.
+
+THE GUARDS STAND TO ATTENTION. ANON OPENS THE CELL DOOR FOR EDMUND'S WIFE - PRINCESS LEIA, A CHILD OF ABOUT SIX YEARS - AND HIS MOTHER,
+
+THE QUEEN.
+LEIA
+Hello, Edmund.
+
+EDMUND
+Hello, dear...
+
+LEIA
+(giggles)
+You look funny!
+
+EDMUND
+Yes - I've had all my hair cut off.
+
+LEIA
+Oh yes, that's it.
+
+EDMUND
+Look, there's no news of a reprieve, is there?
+
+LEIA
+Oh, no - everyone's really looking forward to it. Hello, boys.
+
+PERCY AND BALDRICK
+Good morning, Your Majesty...
+
+LEIA
+I have to go to my room, which isn't fair, but, in fact... (steps forward, leans closer to them)
+
+EDMUND, PERCY AND BALDRICK: (EXCITED) YES?
+LEIA
+I think I might even get a better view from the window!
+
+EDMUND
+(disappointed, naturally)
+Oh, great...
+
+LEIA
+Well, I think I better be going. (turns to leave, but Queen mouths to her, "Don't forget (something)," so she turns back) Oh yes - your mummy asked me to give you this. (holds out a bag)
+
+EDMUND
+(excited again, eagerly tries to take out what's inside)
+Oh great! What is it; a knife? a file? a small bucket of water?
+
+LEIA
+No, silly! It's a dolly.
+
+EDMUND
+(finally pulls it out of the bag; looks at it; is once more disappointed) So it is. Yes it is. Great, great. It's just what we needed.
+
+LEIA
+Goodbye, Edmund. (she and Queen begin to walk out)
+
+EDMUND
+Goodbye, dear. (surprised that his mother isn't saying a last goodbye) Mother!
+
+QUEEN
+Yes? Oh - bye bye, dear.
+
+.SCENE 13 - CASTLE GROUNDS
+LATER, OUTSIDE; WITCHSMELLER IS CARRYING THE LARGE CROSS, CHANTING "BURN THE WITCH!" TO EXCITE THE CROWD AS EDMUND, PERCY AND BALDRICK ARE CARRIED IN ON WOODEN RACKS BEHIND HIM; WITCHSMELLER STANDS BY THE WAITING KINDLING, WHERE HARRY IS STANDING, WHILE THE TRIO IS PUT AGAINST THE STAKE
+
+HARRY
+I suppose, really, this must be one of the most difficult parts of the job for you.
+
+WITCHSMELLER
+(disinterested)
+Yes.
+
+HARRY
+And for the witch, as well.
+
+WITCHSMELLER
+Of course. (takes the torch out of the kindling)
+
+THE CROWD CHEERS
+
+BALDRICK
+my Lord, I have a cunning plan.
+
+EDMUND
+Oh, fuck off, Baldrick! I think I might be able to stall him.
+
+WITCHSMELLER
+Well, Grumbledook, your time has come. Do you wish to confess?
+
+EDMUND
+No.
+
+WITCHSMELLER
+Very well. (bends down to start the fire)
+
+EDMUND
+Er, no, sorry - yes! Yes, I do, in fact!
+
+WITCHSMELLER
+CONFESSION!!
+
+THE CROWD CHEERS
+
+EDMUND
+I should like to confess, in front of God and this - rather small - crowd, that I have, occasionally, done things wrong.
+
+WITCHSMELLER
+Be more specific.
+
+EDMUND
+Er, well, I have erred and strayed like a lost ox -
+
+WITCHSMELLER
+Sheep!
+
+EDMUND
+er, sheep; I have (accoveted?) my father's adultery...
+
+WITCHSMELLER
+Get on with it!
+
+EDMUND
+I have not honoured my neighbour's ass...
+
+WITCHSMELLER
+Oh, light the fires!!!
+
+EDMUND
+I'm a witch! I'm a witch!
+
+PERCY
+Me too! Me too!
+
+THE CROWD CHEERS
+
+.SCENE 14 - PYRE
+LATER, THE FIRE IS BLAZING; THE CROWD IS CHANTING "BURN! BURN! BURN!"
+
+EDMUND
+Oh, damn - I'm not even comfortable. (he drops the doll into the fire; it is of a hooded figure with bright red eyes carrying a large cross)
+
+WITCHSMELLER
+(suddenly dropping the torch)
+Agh! How fast this heat travels!
+
+SHIELDS HIMSELF FROM THE FIRE WITH HIS CLOAK
+
+HARRY
+Yes, it is a touch warm, isn't it.
+
+THE DOLL IS BEGINNING TO SMOKE, AS IS WITCHSMELLER
+
+WITCHSMELLER
+I feel as if I am on fire!
+
+HARRY
+I know - I'm rather regretting my choice of undergarments, as well.
+
+WITCHSMELLER'S CROSS SUDDENLY CATCHES FIRE
+
+WITCHSMELLER
+I'm burning! I'm burning! I'm burning!
+
+THE DOLL CATCHES AFLAME, AS DOES WITCHSMELLER
+
+HARRY
+Yes, but I expect you're jolly glad of that cloak in the winter.
+
+WITCHSMELLER STAGGERS AROUND, ON FIRE
+
+HARRY
+(finally noticing)
+Good lord!
+
+WITCHSMELLER SCREAMS AS HE'S BURNED TO DEATH. THE FLAMES AROUND EDMUND, PERCY AND BALDRICK GO IN REVERSE, THEN THEIR BONDS BREAK.
+
+EDMUND
+Well done, Baldrick!
+
+PERCY
+Yes, that was a close shave. (he runs his hand across his shaven head) Thank you, Baldrick.
+
+BALDRICK SHRUGS, BAFFLED
+
+.SCENE 15 - CASTLE ANTEROOM
+IN THE CASTLE, THE KING ENTERS THE ANTEROOM FEELING FINE. HE STRETCHES AND RESTS HIS SWORD ON HIS SHOULDER. QUEEN IS DOING SOME KNITTING; LEIA WATCHES WHAT'S GOING ON OUTSIDE
+
+KING
+'morning, my love.
+
+QUEEN
+Ah, 'morning, dear.
+
+KING
+(chuckles happily)
+'morning, Princess.
+
+LEIA
+Good morning.
+
+KING
+What's going on out there?
+
+LEIA
+Well, Uncle Harry was going to burn Edmund alive, when (???) came along -
+
+QUEEN
+Darling, shh shh shh. (to King) Nothing, my dear - it's all sorted out now.
+
+KING
+Oh, good, good...
+
+QUEEN WINKS AND TWITCHES HER NOSE. SPARKLES FLY OUT OF HER EYES. LEIA LOOKS ON IN SURPRISE. THE BLACK ADDER LOGO COMES FROM HER
+
+MOUTH AS THE CLOSING THEME BEGINS.
+
+/*
+Cast in Order of Witchiness
+The Great Grumbledook . . . . . . Rowan Atkinson
+The Witchsmeller Pursuivant . . . Frank Finlay
+The Witch Queen . . . . . . . . . Elspet Gray
+Percy, A Witch . . . . . . . . . Tim McInnerny
+Baldrick, A Witch . . . . . . . . Tony Robinson
+Ross, A Lord . . . . . . . . . . Richard Murdoch
+Angus, A Lord . . . . . . . . . . Valentine Dyall
+Fife, A Lord . . . . . . . . . . Peter Schofield
+Soft, A Guard . . . . . . . . . . Stephen Frost
+Anon, A Guard . . . . . . . . . . Mark Arden
+Daft Ned, A Peasant . . . . . . . Perry Benson
+Dim Cain, A Peasant . . . . . . . Bert Parnaby
+Dumb Abel, A Peasant . . . . . . Roy Evans
+Dopey Jack, A Peasant . . . . . . Forbes Collins
+Officer, An Officer . . . . . . . Patrick Duncan
+Jane Firkettle . . . . . . . . . Barbara Miller
+Princess Leia . . . . . . . . . . Natasha King
+Piers, A Yeoman . . . . . . . . . Howard Lew Lewis
+Mrs. Field, A Goodwife . . . . . Sarah Thomas
+Mrs. Tyler, A Goodwife . . . . . Louise Gold
+Richard IV, A King . . . . . . . Brian Blessed
+Stuntman . . . . . . . . . . . . Gareth Milne
+Written by Richard Curtis and Rowan Atkinson
+With additional dialogue by William Shakespeare
+A BBC TV Production in association with The Seven Network, Australia
+*/
+
+.SCENE 16 - CASTLE GATE - NIGHT
+THAT NIGHT, EDMUND, PERCY AND BALDRICK WALK THROUGH THE CASTLE GATE, STILL BALD
+
+PERCY
+I said he shouldn't have burnt that cat!
+
+EDMUND THWAPS HIM ON THE CHEEK
+
+> MADE IN GLORIOUS TELEVISION (C) BBC MCMLXXXIII <
