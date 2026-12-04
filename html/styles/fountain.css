@@ -70,6 +70,67 @@ and box-sizing/responsive guardrails for narrow viewports.
   display: block;
 }
 
+.centered {
+  text-align: center;
+}
+
+.lyrics {
+  font-style: italic;
+}
+
+.synopsis,
+.section {
+  margin: 1rem 0;
+  font-style: italic;
+  opacity: 0.8;
+}
+
+.dual-dialogue {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1rem 0;
+}
+
+.dual-column {
+  min-width: 0;
+}
+
+.boneyard {
+  margin: 1rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid currentColor;
+}
+
+.boneyard summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.boneyard pre {
+  overflow-x: auto;
+  white-space: pre-wrap;
+  font: inherit;
+}
+
+.page-break {
+  margin: 2rem 0;
+  border: 0;
+  border-top: 1px dashed currentColor;
+}
+
+.transcript-formats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.transcript-formats button {
+  font: inherit;
+  cursor: pointer;
+}
+
 @media (max-width: 600px) {
   .character,
   .parenthetical,
@@ -84,5 +145,10 @@ and box-sizing/responsive guardrails for narrow viewports.
 
   .parenthetical {
     padding-left: 1rem;
+  }
+
+  .dual-dialogue {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
   }
 }

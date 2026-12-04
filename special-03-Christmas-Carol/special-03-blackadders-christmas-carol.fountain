@@ -7,2554 +7,1965 @@ Credit: produced by
 Author: John Lloyd
 Credit: music by
 Author: Howard Goodall
-Source: BBC Television (reported; production credit not checked against supplied recording)
-Notes: Speech-recognition first pass from supplied local recording; speaker cues, wording, action, scenes, version and credits remain unverified.
-    First television transmission: 23 December 1988 (BBC One; reported)
-    Recording date: Not established for the supplied copy
+Source: BBC One original broadcast
+Notes: UNOFFICIAL SOURCE-ASSEMBLED TRANSCRIPTION
+    Original air date: 23 December 1988 (BBC One London, 21:30)
     Local recording: special-03-Christmas-Carol/S00E02 - Blackadder's Christmas Carol.mkv
+    SubSource SRT: special-03-Christmas-Carol/archived-originals/online/Blackadder.S00E02.Blackadder's.Christmas.Carol.1080i.FLAC.2.0.AVC.REMUX-FraMeSToR.srt
+    Blackadder Hall HTML: special-03-Christmas-Carol/archived-originals/online/blackadder-hall-christmas-carol-20190531.html
+    Addic7ed SRT: special-03-Christmas-Carol/archived-originals/online/addic7ed-96707.srt
+    Local subtitle OCR JSONL: special-03-Christmas-Carol/archived-originals/special-03-blackadders-christmas-carol-subtitles.jsonl
 
 /*
 BLACKADDER TRANSCRIPTION SET - SPECIAL 03
 ITEM: Blackadder's Christmas Carol
 SET VERSION: 1.2
-FILE REV: 0.1
-DATE: 1 December 2026
-STYLE GUIDE: docs/fountain-style-guide.md (version 2.0)
-STATUS: FIRST PASS; ASR TEXT, SPEAKERS AND STRUCTURE NOT VERIFIED.
+FILE REV: 0.2
+DATE: 3 December 2026
+STYLE GUIDE: docs/fountain-style-guide.md (version 2.1)
+STATUS: SOURCE-ASSEMBLED; NOT HUMAN-EDITED OR RECORDING-VERIFIED; UNCUT COMPOSITE WITH R2 VARIANTS NOTED.
 */
 
-= The kindest man in England, Ebenezer Blackadder, receives visions from the Spirit of Christmas of his ancestors and descendants. The lessons reverse the usual Christmas conversion: Ebenezer concludes that kindness leads to hardship and that selfishness is the route to power.
+= Ebenezer Blackadder, the kindest man in England, receives visions of his ancestors and descendants. Their examples persuade him that kindness leads to hardship and selfishness to power.
 
 /*
-TRANSCRIPTION NOTES - 1 DECEMBER 2026
-- Body is a local automatic speech-recognition draft (Whisper tiny), not a human-checked transcript.
-- VOICE UNASSIGNED is a temporary cue for each recognized segment; it does not identify a performer or character.
-- Recognition may omit, repeat, or mishear words, especially names, music, sung lines, and comic voices.
-- Scene divisions, action, opening/closing titles, and end credits have not been reconstructed.
-- Writers, director, music and airdate are source-reported and not checked against the surviving title sequence.
-- The accompanying cast reference records reported cast only; no cast member has been mapped to these cues.
+TRANSCRIPTION NOTES - 3 DECEMBER 2026
+- STATUS: salopst authorised best-supported web-source assembly as an acceptable purity-break. This draft is not human-edited or recording-verified. The original ASR-only draft is preserved at special-03-Christmas-Carol/archived-originals/special-03-blackadders-christmas-carol-asr.fountain.
+- OFFICIAL METADATA: BBC Programmes episode https://www.bbc.co.uk/programmes/b00gfzhq and original version https://www.bbc.co.uk/programmes/b000ryqn support the title, writers, director, producer, principal cast and original transmission. The archived BBC Genome/Radio Times listing https://web.archive.org/web/20250224113620id_/https://genome.ch.bbc.co.uk/5c154fde986f67669bf2a780053dfbd7 corroborates 23 December 1988 at 21:30 on BBC One London.
+- MUSIC CREDIT LIMITATION: Howard Goodall is corroborated by British Comedy Guide (https://www.comedy.co.uk/tv/blackadder/episodes/1988/2/) and the archived Blackadder Hall credit list, but is absent from the BBC episode/version credit fields. No reliable production copyright wording or year was established, so no production copyright is asserted.
+- DIALOGUE ASSEMBLY: The SubSource SRT has 848 valid sequential cues and supplies the best-supported online dialogue source, including the uncut dog/Easter sentences and closing vocal. Archived Blackadder Hall supplies the speaker/action scaffold and uncut fan transcript. Addic7ed supplies a 727-cue R2 PAL comparison and omits the two dog/Easter sentences. These are unofficial assembly sources, not recording verification.
+- LOCAL OCR COMPARISON: The local subtitle OCR JSONL has 727 events, 0 empty events and 691 events at >=0.90 confidence. It corroborates selected readings and scattered closing credits; it is not a complete screen-credit or human recording review.
+- VERSION: The BBC original version is 43:16; the local edited R2 MKV is 43:24.4. The uncut dog/Easter sentences are retained with inline Variant 1. This file is an uncut composite with R2 variants noted.
+- UNRESOLVED: Minor speaker assignments and readings remain in the inline variant notes, including ORPHAN [1 OR 2?]. Closing credits are archived and not screen-verified; see the closing-credits boneyard. No BFI evidence was used because the available Collections Search response contained no readable episode record.
 */
 
 /*
 DRAMATIS PERSONAE
-VOICE UNASSIGNED: Recognized speech segment; speaker and performer not identified.
+Performer identifications follow BBC Programmes and the supplied cast reference; closing screen credits remain unverified. Base cues below subsume continuation and off-screen extensions for the same character.
+NARRATOR (V.O.): Narrator; performer unverified
+SINGERS (V.O.): Opening and closing vocalists (Sally-Anne Marsh, Costandia Costi, Natalie Cramer and Lydia Cumber; archived credit, screen-unverified)
+EBENEZER: Ebenezer Blackadder (Rowan Atkinson)
+BALDRICK: Baldrick in the Victorian, Elizabethan and Regency scenes; Grand Admiral Baldrick in the alternate future (Tony Robinson)
+VICTORIA: Queen Victoria (Miriam Margolyes)
+ALBERT: Prince Albert (Jim Broadbent)
+VICTORIA AND ALBERT: Queen Victoria and Prince Albert (Miriam Margolyes and Jim Broadbent; combined cue)
+MRS SCRATCHIT: Mrs Scratchit (Pauline Melville)
+BOY: Urchin / boy (Martino Lazzeri; BBC Programmes role metadata)
+MILLICENT: Millicent (Nicola Bryant)
+BEADLE: Beadle (Denis Lill)
+SPIRIT: Spirit of Christmas (Robbie Coltrane)
+EDMUND: Elizabethan and Regency Edmund Blackadder (Rowan Atkinson)
+ELIZABETH: Queen Elizabeth I (Miranda Richardson)
+MELCHETT: Lord Melchett (Stephen Fry)
+NURSIE: Nursie (Patsy Byrne)
+PRINCE: Prince Regent (Hugh Laurie)
+NELSON: Lord Horatio Nelson (Philip Pope)
+GRANNY: Crone / old granny collecting for charity (Barbara Miller; BBC Programmes role metadata)
+HUSBANDS TUTTI: Lord Frondo, Prince Pigmot and Bernard (Stephen Fry, Hugh Laurie and Patsy Byrne; combined cue)
+ASPHYXIA: Queen Asphyxia XIX (Miranda Richardson)
+BLACKADDER: Grand Admiral Blackadder in the first future / Baldrick's slave in the alternate future (Rowan Atkinson)
+FRONDO: Lord Frondo (Stephen Fry)
+PIGMOT: Prince Pigmot (Hugh Laurie)
+BERNARD: Bernard, one of Asphyxia's husbands (Patsy Byrne)
+BEADLE AND ORPHANS: Beadle with the Enormous Orphans (Denis Lill with David Barber, Erkan Mustafa and David Nunn; combined cue)
+ORPHAN 3: Enormous Orphan; individual performer unverified
+ORPHAN [1 OR 2?]: Enormous Orphan; speaker and individual performer unverified
+RALPH: Ralph (Ramsay Gilderdale)
 */
 
-.SCENE 1 - LOCATIONS AND TIMES TO BE VERIFIED
+.SCENE 1 - DUMPLING LANE, VICTORIAN LONDON
 
-VOICE UNASSIGNED
-In the reign of Good Queen Vitt, their stood in dumpling lane in Old London town, the
+A MAN MERRILY ENJOYS SOME CAROLLERS AND APPEARS TO STEAL FROM THEIR DONATION BIN. A BOY WANDERS THROUGH THE STREETS, PICKING POCKETS.
 
-VOICE UNASSIGNED
-moustache of one Ibanizer blackout, the kindest and loveliest man in all England.
+SINGERS (V.O.)
+~Blackadder, Blackadder...
 
-VOICE UNASSIGNED
+NARRATOR (V.O.)
+In the reign of good Queen Vic, there stood in Dumpling Lane in Old London Town, the moustache shop of one Ebenezer Blackadder, the kindest and loveliest man in all England.
+
+> Rowan Atkinson as BLACKADDER <
+
+SINGERS (V.O.)
+~He's kind and generous to the sick
+
+> Tony Robinson as BALDRICK <
+
+SINGERS (CONT'D)
+~He'd never spread a nasty rumour
+
+> BLACKADDER'S CHRISTMAS CAROL <
+
+SINGERS (CONT'D)
+~He never gets on people's wick
+
+> by RICHARD CURTIS AND BEN ELTON <
+
+SINGERS (CONT'D)
+~And doesn't laugh at toilet humour
+
+> with STEPHEN FRY  HUGH LAURIE <
+
+SINGERS (CONT'D)
+~Blackadder, Blackadder
+
+> MIRANDA RICHARDSON  ROBBIE COLTRANE <
+
+SINGERS (CONT'D)
+~He's sickeningly good
+
+> JIM BROADBENT  MIRIAM MARGOLYES <
+
+SINGERS (CONT'D)
+~Blackadder, Blackadder
+~As nice as Christmas pud
+
+.SCENE 2 - EBENEZER'S MOUSTACHE SHOP, DUMPLING LANE - CHRISTMAS EVE
+
+BALDRICK DUSTS A MOUSTACHE ON A STAND.
+
+EBENEZER (O.S.)
+Humbug! Humbug!
+
+EBENEZER ENTERS WITH A BAG OF SWEETS AND THE CHRISTMAS PRESENTS.
+
+EBENEZER
+Humbug, Mr Baldrick?
+
+BALDRICK
+Oh, thank you very much.
+
+EBENEZER
 Well, I've got all the presents.
 
-VOICE UNASSIGNED
-And I've only finished the Christmas cards.
+BALDRICK
+And I've nearly finished the Christmas cards.
 
-VOICE UNASSIGNED
-Oh, splendid.
+EBENEZER
+Oh, splendid, let me see.
+"A very messy Christmas."
+I'm sorry, Mr Baldrick, shouldn't that be "merry"?
 
-VOICE UNASSIGNED
-Let me see.
+BALDRICK
+"A merry messy Christmas?"
+All right, but the main thing is that it should be messy... Messy cake, soggy pudding, great big wet kisses under the mistletoe.
 
-VOICE UNASSIGNED
-A very messy Christmas.
+EBENEZER
+Yes. I fear, Mr Baldrick, that the only way you're likely to get a big wet kiss at Christmas or indeed, any other time is to make a pass at a water closet.
+Be that as it may... "A merry messy Christmas."
+"Christmas" has an "H" in it.
 
-VOICE UNASSIGNED
-I'm sorry, Mr. Bouldrich, and that'd be Mary.
+BALDRICK
+Oh.
 
-VOICE UNASSIGNED
-A merry messy Christmas.
+EBENEZER
+And an "R".
+Also an "I" and an "S", also a "T", an "M", an "A" and another "S".
+Oh, and you've missed out the "C" at the beginning.
+Congratulations, Mr Baldrick! Something of a triumph. I think you must be the first person ever to spell "Christmas" without getting any of the letters right at all.
 
-VOICE UNASSIGNED
-All right, but the main thing is that it should be messy, messy cake, soggy pudding, great big
+BALDRICK
+Well, I was a bit rushed. I've been helping out with the workhouse nativity play.
 
-VOICE UNASSIGNED
-wet kisses under the mistletoe.
+EBENEZER
+Oh, of course! How did it go?
 
-VOICE UNASSIGNED
-Yes, I am, Mr. Bouldrich, that the only way you're likely to get a big wet kiss, and
+BALDRICK
+Well, not very well. At the last moment, the baby playing Jesus died.
 
-VOICE UNASSIGNED
-Christmas, indeed, at any other time, is to make a positive water closet.
+EBENEZER
+Oh, dear, this high infant mortality rate's a real devil when it comes to staging quality children's theatre. What did you do?
 
-VOICE UNASSIGNED
-Three that as it may.
-
-VOICE UNASSIGNED
-A merry messy Christmas.
-
-VOICE UNASSIGNED
-Christmas has an ancient, it's a ballerick.
-
-VOICE UNASSIGNED
-And an R. Also an I, and an S. Also a T and M and A. And another S.
-
-VOICE UNASSIGNED
-Oh, and you've missed out the seed at the beginning.
-
-VOICE UNASSIGNED
-Congratulations, Mr. Bouldrich.
-
-VOICE UNASSIGNED
-Something I've had tried, I think you must be the first person ever to spell Christmas without
-
-VOICE UNASSIGNED
-getting any of the letters right at all.
-
-VOICE UNASSIGNED
-What all is a bit rough?
-
-VOICE UNASSIGNED
-I've been helping out with the work-ass nativity play.
-
-VOICE UNASSIGNED
-Of course, how did it go?
-
-VOICE UNASSIGNED
-Well, not very well. At the last moment, the baby plan Jesus died.
-
-VOICE UNASSIGNED
-Oh, dear, this high infant mortality rate, a real devil when it comes to stating
-
-VOICE UNASSIGNED
-while it's he children's theatre.
-
-VOICE UNASSIGNED
-What did you do?
-
-VOICE UNASSIGNED
+BALDRICK
 Got another Jesus.
 
-VOICE UNASSIGNED
+EBENEZER
 Oh, thank goodness. And his name?
 
-VOICE UNASSIGNED
+BALDRICK
 Spot.
-
-VOICE UNASSIGNED
 There weren't any more children, so we had to settle for a dog instead.
 
-VOICE UNASSIGNED
-That's so, dear.
+EBENEZER
+Oh, dear... I'm not convinced that Christianity would have established its firm grip over the hearts and minds of mankind if all Jesus had ever said was "Woof."
 
-VOICE UNASSIGNED
-And not convinced that Christianity would have established its firm grip over the hearts,
+BALDRICK
+Well, it went all right till the shepherds came on. See, we hadn't been able to get any real sheep, so we had to stick some wool...
 
-VOICE UNASSIGNED
-minds of mankind, therefore Jesus had ever said, was woof.
+EBENEZER
+On some other dogs.
 
-VOICE UNASSIGNED
-Well, it went all right to the ship it's came on.
+BALDRICK
+Yeah, and the moment Jesus got a whiff of them, he's away.
+While the angel's singing "Peace on Earth, goodwill to mankind", Jesus scampers across and tries to get one of the sheep to give him a piggyback ride!
 
-VOICE UNASSIGNED
-See, we haven't been out again, real sheep, so we had to stick some wool on some other dogs.
+EBENEZER
+Scarcely appropriate behaviour for the son of God, Mr Baldrick. Weren't the children upset?
 
-VOICE UNASSIGNED
-Yeah, and the moment Jesus got a whiff of, he's alive.
+BALDRICK
+No, they loved it. They want us to do another one at Easter. They want to see us nail up the dog.[[VARIANT 1 - 3 December 2026: Uncut source lines are retained from archived Blackadder Hall and SubSource but are absent from the local R2 subtitle track; Addic7ed likewise omits them. No emendation.]]
 
-VOICE UNASSIGNED
-While the angel singing peace on earth could wield a mankind, Jesus scampers across and tries to get one of the sheep to give him a piggyback ride.
+EBENEZER
+Ah, the playful young scamps, eh? Still, what a lovely thought it is. At this moment all over the country, from the highest to the lowest, through those charming plump folk somewhere in the middle, everyone is enjoying Christmas.
 
-VOICE UNASSIGNED
-Scastly appropriate behaviour for the son of God, Mr. Bobby.
+.SCENE 3 - BUCKINGHAM PALACE - CHRISTMAS EVE
 
-VOICE UNASSIGNED
-Were the children upset?
+RULE BRITANNIA PLAYS. VICTORIA ENTERS, FOLLOWED BY A BUTLER, AND APPROACHES ALBERT, WHO IS WRAPPING A PRESENT.
 
-VOICE UNASSIGNED
-No, I loved it.
+VICTORIA
+What are you doing, Albert?
 
-VOICE UNASSIGNED
-Ah, the plavoyang scampsy.
+ALBERT
+Nothing.
 
-VOICE UNASSIGNED
-Still, I don't love these shortedies.
+VICTORIA
+Oh, yes, you are, you naughty German sausage! Tell me what you're doing.
 
-VOICE UNASSIGNED
-At this very moment, all over the country, from the highest to the lowest through those charming plump folks somewhere in the middle.
+ALBERT
+I just said I'm not doing anything!
+Really, woman, when you're busy ruling India, you don't tell me what you are doing. So why should I tell you what I am doing when I am busy wrapping up this cushion for your surprise Christmas present?
+Damn![[VARIANT 2 - 3 December 2026: SubSource and Blackadder Hall read "Damn!"; Addic7ed and the local R2 OCR render Albert's accented exclamation as "Dem!". SubSource reading retained; no recording verification.]]
+Now I have only two surprise presents for you.
 
-VOICE UNASSIGNED
-Everyone is enjoying Christmas.
+VICTORIA
+Oh, dear Alby, don't worry, I don't mind.
 
-VOICE UNASSIGNED
-What are you doing now, that?
+ALBERT
+I do. I love surprises. Christmas without surprises is like the nuts without the nutcracker.
 
-VOICE UNASSIGNED
-Nothing?
+ALBERT RUSHES TO THE TREE AND UNWRAPS SOMETHING.
 
-VOICE UNASSIGNED
-Oh, yes, you are. You naughty, German sausage.
+ALBERT
+Which is why I have bought you this surprise nutcracker... Damn! Damn!
 
-VOICE UNASSIGNED
-Tell me what you're doing.
+VICTORIA
+Darling Bobo, don't worry. Besides, haven't you forgotten something?
 
-VOICE UNASSIGNED
-I just said, I'm not doing anything really, woman.
-
-VOICE UNASSIGNED
-When you're busy hooling in there, you don't tell me what you're doing.
-
-VOICE UNASSIGNED
-So why should I tell you what I am doing?
-
-VOICE UNASSIGNED
-When I'm busy, I think of this cushion for your surprise Christmas present.
-
-VOICE UNASSIGNED
-Then I have only two surprise presents for you.
-
-VOICE UNASSIGNED
-Do you know what I did, Mike?
-
-VOICE UNASSIGNED
-I do. I love surprise.
-
-VOICE UNASSIGNED
-Christmas without surprise.
-
-VOICE UNASSIGNED
-See, not without the nut head.
-
-VOICE UNASSIGNED
-Did you buy? I have bought you this surprise nut head of...
-
-VOICE UNASSIGNED
-Damn! Damn!
-
-VOICE UNASSIGNED
-Darling, bel bel, dude. Why? Besides, haven't you forgotten something?
-
-VOICE UNASSIGNED
+ALBERT
 What?
 
-VOICE UNASSIGNED
+VICTORIA
 Our traditional Christmas adventure.
 
-VOICE UNASSIGNED
-Oh, yes, of course, the traditional Christmas adventure has arrived.
+ALBERT
+Oh, yes, of course, the traditional Christmas adventure!
 
-VOICE UNASSIGNED
+VICTORIA AND ALBERT
+Huzzah!
+
+ALBERT
 What traditional Christmas adventure?
 
-VOICE UNASSIGNED
-I'm city soldier. You know when we disguise ourselves as common folk
+VICTORIA
+You silly soldier! You know, when we disguise ourselves as common folk and go out amongst the people to reward the virtuous and the good.
 
-VOICE UNASSIGNED
-and go out amongst the people to reward the virtuous and the good.
+ALBERT
+Oh, yes, of course, Dummkopf, how could I forget!
+Das ist nicht ausgezeichnet!
+For it is for precisely such an outing as this that I have bought you my finest surprise present.
 
-VOICE UNASSIGNED
-Oh, yes, of course, don't come.
+VICTORIA
+Oh!
 
-VOICE UNASSIGNED
-How far I forget that it's lit outside like this.
+ALBERT
+This muff, which I'm going to give you tomorrow... Damn! Damn! Damn!
 
-VOICE UNASSIGNED
-But it is precisely such an outing of this,
+ALBERT FALLS TO HIS KNEES; VICTORIA PUSHES HIS FACE INTO HER BOSOM.
 
-VOICE UNASSIGNED
-because I have bought you my finest surprise present.
+.SCENE 4 - EBENEZER'S MOUSTACHE SHOP AND BACK ROOM - CHRISTMAS EVE
 
-VOICE UNASSIGNED
-This month, which I'm going to give you tomorrow.
+EBENEZER AND BALDRICK HAVE LAID OUT THEIR CHRISTMAS TREATS.
 
-VOICE UNASSIGNED
-Damn!
+EBENEZER
+Ah! Excellent! Excellent! What a splendid spread! Nuts, turkey, and presents. What more could a man desire at Christmas?
 
-VOICE UNASSIGNED
-Excellent, excellent. What a splendid spread.
+BALDRICK
+Well, a tree.
 
-VOICE UNASSIGNED
-Not Turkey and Presence. What more had a man desire at Christmas?
+EBENEZER
+Oh! Of course, I quite forgot. I dropped in on Mr Thicktwistle's Garden Emporium[[VARIANT 3 - 3 December 2026: Blackadder Hall reads "Mr Thicketwistle's"; SubSource, Addic7ed and local R2 OCR read "Mr Thicktwistle's". Subtitle reading retained; no recording verification.]] and I think you'll agree, got quite a bargain on this special Christmas twig.
 
-VOICE UNASSIGNED
-Well, a tree, though, of course. I quite forgot.
+BALDRICK
+It's a bit of a tiddler, ain't it?
 
-VOICE UNASSIGNED
-I dropped in on Mr. Thickfusl's garden in Porium.
+EBENEZER
+Yes, but size isn't important, my friend. It's not what you've got, it's where you stick it.
+Besides, look, we've got a whole year's profits to spend on fun and larks!
 
-VOICE UNASSIGNED
-And I think you'll agree, got quite a bargain.
+BALDRICK
+How much is it?
 
-VOICE UNASSIGNED
-On this special Christmas twig.
+EBENEZER
+Seventeen pounds and a penny.
 
-VOICE UNASSIGNED
-It's a bit of a titular, Iint it.
+BALDRICK
+It'd be a lot more if you didn't give away so much money to the poor.
 
-VOICE UNASSIGNED
-Yes, but size isn't important, my friend.
-
-VOICE UNASSIGNED
-It's not what you've got. It's where you stick it.
-
-VOICE UNASSIGNED
-It's nice. Look, we've got a whole year's profits to spend on fun and lux.
-
-VOICE UNASSIGNED
-How much is it? 17 pounds and a penny.
-
-VOICE UNASSIGNED
-It'll be a lot more if you didn't give away so much money to the poor.
-
-VOICE UNASSIGNED
+EBENEZER
 Well, yes, but in the feeling good ledger of life, we are rich indeed.
 
-VOICE UNASSIGNED
-Yeah, I just wish we weren't doing so well in the bit short of Presence
+BALDRICK
+Yeah, I just wish we weren't doing so well in the "bit-short-of-pressies-and-feeling-a-gullible-prat" ledger.
 
-VOICE UNASSIGNED
-and feeling a galleable crack ledger.
+THE DOORBELL RINGS.
 
-VOICE UNASSIGNED
-Well, less my tentos. Who got that be on this cold night?
+EBENEZER
+Well, bless my 10 toes, who could that be on this cold night?
 
-VOICE UNASSIGNED
-Ah, Mr. Scratchett, greetings to you on this merry-y y'all tidy.
+BALDRICK OPENS THE DOOR. MRS SCRATCHIT ENTERS WITH A BASKET.
 
-VOICE UNASSIGNED
-Oh, Mr. Blackheader!
+EBENEZER
+Ah, Mrs Scratchit! Greetings to you on this merry Yuletide Eve.
 
-VOICE UNASSIGNED
-I cannot be very, when we are so poor, we should have nothing to eat on Christmas Day.
+MRS SCRATCHIT
+Oh, Mr Blackadder! How can I be merry when we are so poor? We shall have nothing to eat on Christmas Day. Except what Grandfather can scrape from under his big toenails.
+No goose for Tiny Tom this year!
 
-VOICE UNASSIGNED
-Except what grandfather can scrape from under his big toenail.
+EBENEZER
+Mrs Scratchit, Tiny Tom is 15 stone and built like a brick privy. If he eats any more heartily, he will turn into a pie shop.
 
-VOICE UNASSIGNED
-No, Mr. Scratchett, tiny, tiny tombish!
+MRS SCRATCHIT BAWLS.
 
-VOICE UNASSIGNED
-Mr. Scratchett, tiny, tomis 15 stone and got black and brick privy.
+EBENEZER
+Oh, pardon me, but, look, look, there must be something we can do... Ah, that box of matches in your basket is just the thing I need. How much did they cost?
 
-VOICE UNASSIGNED
-We'll be eating more heartily, he will turn into a pie shop.
+MRS SCRATCHIT
+A quid a match.
 
-VOICE UNASSIGNED
-I think we'll look. Look, there must be something we can do.
+EBENEZER
+Mrs Scratchit, I suspect that to be a lie of sorts. Oh, but it's Christmas Eve, so, here, take £10.
 
-VOICE UNASSIGNED
-Ah, that box of matches in your basket is just the thing I need.
+MRS SCRATCHIT
+So you don't want all the matches, then? There's 17 of them.
 
-VOICE UNASSIGNED
-How much did they cost? A quid and match.
+EBENEZER
+Mrs Scratchit, you have the body of a weak woman, but the mind of a criminal genius. Here, £17 pounds, then.
 
-VOICE UNASSIGNED
-This is Scratchett, I suspect that to be a lie of sorts.
+MRS SCRATCHIT
+Lovely!
 
-VOICE UNASSIGNED
-Oh, but it's Christmas Eve, so here. Take ten pounds.
+EBENEZER
+And my best wishes to your massive offspring!
 
-VOICE UNASSIGNED
-So you don't want all the matches then.
+MRS SCRATCHIT LEAVES.
 
-VOICE UNASSIGNED
-It's 17 of them.
+BALDRICK
+So we had £17 and a penny, and we give Mrs Scratchit £17, so that leaves...
 
-VOICE UNASSIGNED
-Mr. Scratchett, you have the body of a weak woman, but the mind of a criminal genius.
+EBENEZER
+Yes, come on, Mr Baldrick, seventeen pounds and a penny, minus £17 leaves...
 
-VOICE UNASSIGNED
-Here, a 17 pound.
+BALDRICK
+Thirty-eight pounds, eight shillings and four pence.
 
-VOICE UNASSIGNED
-Now, play!
+EBENEZER
+Not bad, Mr Baldrick. The answer is, in fact, a splendid shining penny.
 
-VOICE UNASSIGNED
-And my best wish is to your massive offspring.
+A BOY ENTERS.
 
-VOICE UNASSIGNED
-So, we had 17 pound an a penny, and we give Mrs. Scratchett 17 pounds.
+BOY
+Merry Christmas Eve, Mr Slackbladder... I mean, Blackadder.
 
-VOICE UNASSIGNED
-So, that leaves, yes, come on, Mr. Bolder.
+EBENEZER
+And to you, young urchin.
 
-VOICE UNASSIGNED
-17 pounds an a penny, minus 17 pounds, leaves.
+BOY
+A penny for Christmas cheer, sucker... I mean, sir.
 
-VOICE UNASSIGNED
-38 pounds, I assume.
+EBENEZER
+Erm, well...
 
-VOICE UNASSIGNED
-Not bad, Mr. Bolder. The answer is in fact a splendid shining penny.
+THE BOY FAKES A TANTRUM.
 
-VOICE UNASSIGNED
-No, because we'll see if Mrs. Slatlada, I mean black outer.
+EBENEZER
+Well, certainly, here.
 
-VOICE UNASSIGNED
-And to you, young-eaching.
+EBENEZER TOSSES HIM THE PENNY; THE BOY CATCHES IT AND RUNS OFF.
 
-VOICE UNASSIGNED
-A penny for this, Mrs. Chies, I guess. I mean, sir.
+EBENEZER
+Er, going to buy some cake and pie for yourself and your silver-haired mother?
 
-VOICE UNASSIGNED
-Well, certainly here.
+BOY
+Nah, sod that! I'm off to the gin shop.
 
-VOICE UNASSIGNED
-I'll get the by some cake and pie for yourself and your silver head, mother.
+EBENEZER
+They grow up so fast these days, bless them.
+Oh, well, another year without profit. Still, it is Christmas. And let us remember, Mr Baldrick, that be we as stony as a biblical execution, it is still the season of good cheer and we have all our Christmas treats. Nuts, turkey and presents.
 
-VOICE UNASSIGNED
-That's so bad, I'm off the ginger.
+A GHASTLY HIGH-PITCHED CACKLE PIERCES THE AIR.
 
-VOICE UNASSIGNED
-Shit, they grow up so fast these days, Mrs.
+EBENEZER
+Oh, and my god-daughter, Millicent. Er, secure the ornaments, Mr Baldrick, and let her in.
+So we put all our presents under our little tree. A scarf for me, a pair of gloves for Mr Baldrick and a hat for Millicent.
 
-VOICE UNASSIGNED
-Oh, well, another year without profit. Still, it is Christmas.
+EBENEZER PUTS ON EARMUFFS. MILLICENT ENTERS CACKLING; BALDRICK FOLLOWS WITH HANDKERCHIEFS STUFFED IN HIS EARS.
 
-VOICE UNASSIGNED
-And let us remember, Mr. Bolder, that be we as stony as the biblical execution.
+EBENEZER
+Ah, Millicent! To what do I owe this excellent pleasure?
 
-VOICE UNASSIGNED
-It is still the season of Good Chair and we have all our Christmas treats.
+MILLICENT
+Oh, I just thought I'd pop round, you know, just on the off chance. Well, you know, Christmas is a time traditionally connected with presents.
 
-VOICE UNASSIGNED
-Nuts, turkey, and presents.
+EBENEZER
+Ah, it is indeed. And look, a lovely hat for my dear god-daughter.
 
-VOICE UNASSIGNED
-Oh, and my God, daughter, Melissa.
+MILLICENT
+Oh, thanks. Oh, and look! A scarf and a pair of gloves to match! That's not bad, I suppose.
 
-VOICE UNASSIGNED
-That's a purely ornaments, Boris.
+MILLICENT CACKLES.
 
-VOICE UNASSIGNED
-So, we could put all our presents under our little tree.
+EBENEZER
+Yes, jolly good.
 
-VOICE UNASSIGNED
-A scarf for me, a pair of gloves, Mr. Boris, and a hat for me.
+MILLICENT
+I'm sorry I can't stop. I thought perhaps I might come back tomorrow at lunchtime...
 
-VOICE UNASSIGNED
-Ah, Melissa, to talk to I owe this excellent pleasure.
+EBENEZER
+Oh, what a splendid idea!
 
-VOICE UNASSIGNED
-Yes, though, I pop round, you know. Just on the off-chads.
+MILLICENT
+It'll just be little me and my teensy boyfriend, so cook a couple of extra turkeys. Thanks for all the pressies.
 
-VOICE UNASSIGNED
-Well, you know, Christmas is the time to Disney connected with presents.
+BALDRICK
+Why don't you take the flipping tree?
 
-VOICE UNASSIGNED
-Hey, it is indeed, and look, a lovely hat for my dear Goddaw.
+MILLICENT
+Oh, you are sweet!
 
-VOICE UNASSIGNED
-Oh, thanks. Oh, and the young, a scarf and a pair of gloves to match.
+SHE TAKES THE TREE AND CACKLES AS SHE LEAVES.
 
-VOICE UNASSIGNED
-There's no bad, I suppose.
-
-VOICE UNASSIGNED
-There's jolly good.
-
-VOICE UNASSIGNED
-I'm sorry, I can't stop. I thought perhaps I might come back tomorrow at lunch time.
-
-VOICE UNASSIGNED
-Oh, what a splendid idea.
-
-VOICE UNASSIGNED
-This will just be little me and my teensy boyfriend.
-
-VOICE UNASSIGNED
-So, go to the couple of extra turkeys and thanks for all the presenties.
-
-VOICE UNASSIGNED
-What are you taking the flipping train?
-
-VOICE UNASSIGNED
-Oh, you lost me!
-
-VOICE UNASSIGNED
+MILLICENT
 Bye!
 
-VOICE UNASSIGNED
-My, what a jolly young girl.
+EBENEZER
+Bye. My, what a jolly young girl!
 
-VOICE UNASSIGNED
-Pretty she nicked all the presents?
+BALDRICK
+Yeah, pity she nicked all the presents.
 
-VOICE UNASSIGNED
-Yes, but I thought you and I had been quite spoiled enough with the turkey
+EBENEZER
+Yes, but I thought you and I would be quite spoilt enough with the turkey and this mountain of nuts we have.
 
-VOICE UNASSIGNED
-and this mountain of nuts we have.
+THE DOORBELL RINGS.
 
-VOICE UNASSIGNED
-Oh, well, he'll my tenzerines.
+EBENEZER
+Well, peel my tangerines, this is a night!
 
-VOICE UNASSIGNED
-This is...
+BEADLE ENTERS WITH THREE ENORMOUS ORPHANS.
 
-VOICE UNASSIGNED
-That's...
+BEADLE
+Back!
 
-VOICE UNASSIGNED
-Wow, people.
+EBENEZER
+Ah, Beadle. Charmed, honoured and lovelied in every possible way.
 
-VOICE UNASSIGNED
-Charmed on it and lovely it in every possible way.
+BEADLE
+Get back!
+Felicitous compliments of the gorging season to you, sir. Peace on Earth and fat tums to all men!
 
-VOICE UNASSIGNED
-Get, perhaps.
+EBENEZER
+Indeed, indeed! And what of your little orphan charges?
 
-VOICE UNASSIGNED
-Felicitous compliments of the gorgeous season to you, sir.
+BEADLE
+Well, I don't think I charges them enough as a matter of fact. Luckily you're here to cover up the shortfall, Mr Blackadder. They're looking forward to coming tomorrow. Perhaps, bringing a little surprise for you.
 
-VOICE UNASSIGNED
-Beats on earth and fat tummies to all men.
+EBENEZER
+Oh, surely not another totally unexpected rendition of... "God Rest Ye Merry Mr Blackadder?"
 
-VOICE UNASSIGNED
-How they need indeed.
+BEADLE
+Not for me to say, sir. All I can say is that it's Christmas as usual, except sadly we've managed to polish off all our nuts before the big day.
 
-VOICE UNASSIGNED
-And what have your little orphan charges?
+EBENEZER
+Oh, well, what luck! As fate would have it, we have some. Here, help yourselves.
 
-VOICE UNASSIGNED
-Well, I don't think our charges are enough for some other effects.
+BEADLE
+No, sir! No, sir, I couldn't take them from you! Absolutely not!
+Is this all, is it?
 
-VOICE UNASSIGNED
-Luckily you're here to cover up the shortfall, Mr. Blackheader.
-
-VOICE UNASSIGNED
-They're looking forward to coming tomorrow, perhaps bringing in a little surprise for you.
-
-VOICE UNASSIGNED
-Oh, we surely not another totally unexpected rendition of God-resty Mary, Mr. Blackheader.
-
-VOICE UNASSIGNED
-Not for me to say, sir. All I can say is it's Christmas as usual.
-
-VOICE UNASSIGNED
-Except sadly we've managed to polish off all our nuts people the big day.
-
-VOICE UNASSIGNED
-Oh, well, what luck has fate would have it. We have some. Here, help yourselves.
-
-VOICE UNASSIGNED
-They know, sir. I couldn't take them from you. Absolutely not. It's a song, is it?
-
-VOICE UNASSIGNED
-Well, it's a song, is it? Well, it'll have to do it. See you tomorrow.
-
-VOICE UNASSIGNED
-Well, what a jolly fellow. You'll lack a fat get to me.
-
-VOICE UNASSIGNED
-Yes, Mr. Goldley, but you mustn't judge people from out of a appearances.
-
-VOICE UNASSIGNED
-Strip away the outer layers of a fat get and inside. You'll probably find a thingy.
-
-VOICE UNASSIGNED
-Those orphans were a bit fat too.
-
-VOICE UNASSIGNED
-Well, there's some truth there. Certainly when I go and visit them, I do tend to remove all sharp objects
-
-VOICE UNASSIGNED
-for fear of bursting one of them and getting... getting shower and two dozen semi-digested pies.
-
-VOICE UNASSIGNED
-Oh, well, what office? As long as they're happy.
-
-VOICE UNASSIGNED
-At least we've still got our turkey and who knows? Christmas is a time for miracles.
-
-VOICE UNASSIGNED
-So maybe if we screw up our eyes really tight and pray to the big pink pixie in the sky,
-
-VOICE UNASSIGNED
-someone will come and reward us. Come on.
-
-VOICE UNASSIGNED
-There, it is a list of goldfish.
-
-VOICE UNASSIGNED
-See, well, based my steaming pudding.
-
-VOICE UNASSIGNED
-Ah, good evening, sir, a valour. Good evening.
-
-VOICE UNASSIGNED
-We have come here on a mission to reward the virtuous, this Christmas Eve.
-
-VOICE UNASSIGNED
-Good heavens.
-
-VOICE UNASSIGNED
-And we have heard many stories of your kindness and generosity.
-
-VOICE UNASSIGNED
-Oh, well, what try is... so pleased. Yes.
-
-VOICE UNASSIGNED
-Give us ten pounds for the virtuous old lady next door.
-
-VOICE UNASSIGNED
-Well, we'd love to oblige, but I'm afraid we haven't got anything to give.
-
-VOICE UNASSIGNED
-Surely you must have something, what about a goose?
-
-VOICE UNASSIGNED
-We have it. Well...
-
-VOICE UNASSIGNED
-We've only got a turkey, see?
-
-VOICE UNASSIGNED
-Oh, that sounds ideal.
-
-VOICE UNASSIGNED
-Well, there's a bit of lack. Mr. Bolder, fetch the turkey.
-
-VOICE UNASSIGNED
-I detect from your accent, sir, that you are not from round here.
-
-VOICE UNASSIGNED
-Oh, nine.
-
-VOICE UNASSIGNED
-I am from Glasgow.
-
-VOICE UNASSIGNED
-I find city. I love the gobbles.
-
-VOICE UNASSIGNED
-Oh, yes. The gobbles I love them too. I love them a couple lots of fun.
-
-VOICE UNASSIGNED
-Bye, buddy.
-
-VOICE UNASSIGNED
-Very well, down indeed. Good evening.
-
-VOICE UNASSIGNED
-Good evening.
-
-VOICE UNASSIGNED
-And if I bump into Mr. and Mrs. Gober, I give them your cards.
-
-VOICE UNASSIGNED
-Oh, dear, Mr. Bolder, you look as though I didn't for a bit of a thin Christmas.
-
-VOICE UNASSIGNED
-Don't you worry, Mr. Beat? Well, Maggie, my sock-up, so central, come down the chimney.
-
-VOICE UNASSIGNED
-Mr. Bolder, I guarantee that if there's one thing liable to stop Santa coming down the chimney,
-
-VOICE UNASSIGNED
-it's your sock waiting for me at the end of it.
-
-VOICE UNASSIGNED
-Well, if I don't, I might sock out, I won't turn to fill it.
-
-VOICE UNASSIGNED
-Mr. Bolder, if you do hang your sock out, Santa will be dead before he gets with an hour's of it.
-
-VOICE UNASSIGNED
-Don't you have any other socks?
-
-VOICE UNASSIGNED
-I've got one other.
-
-VOICE UNASSIGNED
-Oh, don't worry about an idea, fellow. Take one of mine from the linen cupboard.
-
-VOICE UNASSIGNED
-I'm off to bed. There's nothing else to stay up for.
-
-VOICE UNASSIGNED
-Good night, Mr. Bolder.
-
-VOICE UNASSIGNED
-No, no. Oh, by the way, I forgot to mention, when you were out there,
-
-VOICE UNASSIGNED
-there was enormous, ghostly creature coming here saying,
-
-VOICE UNASSIGNED
-beware, but tonight you shall receive a strange and terrible visitation.
-
-VOICE UNASSIGNED
-I just thought I'd mention it.
-
-VOICE UNASSIGNED
-You come through the wall, said it's peace, and then it's solid off.
-
-VOICE UNASSIGNED
-Oh, fine. Good night, Mr. Bolder.
-
-VOICE UNASSIGNED
-No, no.
-
-VOICE UNASSIGNED
-Oh, no.
-
-VOICE UNASSIGNED
-Can I help?
-
-VOICE UNASSIGNED
-No thanks, no. No, no.
-
-VOICE UNASSIGNED
-Just popped into say hello.
-
-VOICE UNASSIGNED
-Split us at Christmas, how'd you do?
-
-VOICE UNASSIGNED
-Just doing my usual rounds, you know, we've been a haunting.
-
-VOICE UNASSIGNED
-Getting miles or us to change the evil ways.
-
-VOICE UNASSIGNED
-But you're obviously such a good chap that we don't need for any of that nonsense.
-
-VOICE UNASSIGNED
-So I'll just say cheery by.
-
-VOICE UNASSIGNED
-Cheery by.
-
-VOICE UNASSIGNED
-Can I get you a cup of tea or anything?
-
-VOICE UNASSIGNED
-You wouldn't have anything or we'd be more medicinal.
-
-VOICE UNASSIGNED
-Oh, I see. Oh, I've only got some of nurse Macreedy's surgical bruise lotion.
-
-VOICE UNASSIGNED
-I think we're the best at this house.
-
-VOICE UNASSIGNED
-Delicious.
-
-VOICE UNASSIGNED
-Well, it's a nice change from all these skin flinching,
-
-VOICE UNASSIGNED
-and all fell across the road.
-
-VOICE UNASSIGNED
-Bags of money.
-
-VOICE UNASSIGNED
-I've got them trying to cut down and is sheeting bills by using his John Thomas's draft excluded.
-
-VOICE UNASSIGNED
-Yeah. Oh, people today.
-
-VOICE UNASSIGNED
-Tell me, how'd you get them to change their ways?
-
-VOICE UNASSIGNED
-Well, it's all visions these days.
-
-VOICE UNASSIGNED
-We're used to use black and white line drawings, but the visions are more than fit.
-
-VOICE UNASSIGNED
-What sort of thing?
-
-VOICE UNASSIGNED
-Well, it depends really.
-
-VOICE UNASSIGNED
-There's some people that's just a glimpse of their behavior at school behind the penny-farlding shades.
-
-VOICE UNASSIGNED
-There's some other people, well, we just show them how rotten their ancestors were.
-
-VOICE UNASSIGNED
-Of course with your ancestors, it would have to be the full one our ten vision with a break and ice cream.
-
-VOICE UNASSIGNED
-Oh dear, that bad with it.
-
-VOICE UNASSIGNED
-How did nobody tell you?
-
-VOICE UNASSIGNED
-Stink us to a man.
-
-VOICE UNASSIGNED
-What, perhaps you'd like to see?
-
-VOICE UNASSIGNED
-Oh, my Lord, give it a little pull.
-
-VOICE UNASSIGNED
-You know you want to?
-
-VOICE UNASSIGNED
-You have a so exciting.
-
-VOICE UNASSIGNED
-Oh, God.
-
-VOICE UNASSIGNED
-Yes, terrifying.
-
-VOICE UNASSIGNED
-I look, there's a surprise present for you inside.
-
-VOICE UNASSIGNED
-It's a novelty death warrant, and you give it to a friend.
-
-VOICE UNASSIGNED
-That's what I'm always wanting.
-
-VOICE UNASSIGNED
-You got anything for me?
-
-VOICE UNASSIGNED
-Oh, it's nothing, really.
-
-VOICE UNASSIGNED
-Oh, sir.
-
-VOICE UNASSIGNED
-No, it's really nothing.
-
-VOICE UNASSIGNED
-I have nothing.
-
-VOICE UNASSIGNED
-I've been on my cash on this damn thing for the queen.
-
-VOICE UNASSIGNED
-You better bloody life it, you'd rub enough hints.
-
-VOICE UNASSIGNED
-That woman's that had as subtlers of rhinoceros horn up the backside.
-
-VOICE UNASSIGNED
-Good morning, I'm Edithsie.
-
-VOICE UNASSIGNED
-Chris, what's the game?
-
-VOICE UNASSIGNED
-What joy?
-
-VOICE UNASSIGNED
-Don't you just love it?
-
-VOICE UNASSIGNED
-No, I hate it.
-
-VOICE UNASSIGNED
-In fact, I've just abolished it.
-
-VOICE UNASSIGNED
-I'm sorry.
-
-VOICE UNASSIGNED
-I love block-up the chinies, burn all the crackers,
-
-VOICE UNASSIGNED
-and kill anyone I see carrying a present.
-
-VOICE UNASSIGNED
-Yeah.
-
-VOICE UNASSIGNED
-What's that, Edmund?
-
-VOICE UNASSIGNED
-This...
-
-VOICE UNASSIGNED
-It's a window.
-
-VOICE UNASSIGNED
-Yes, but you seem to have one here, so sorry, sir.
-
-VOICE UNASSIGNED
-Wow.
-
-VOICE UNASSIGNED
-So much for that.
-
-VOICE UNASSIGNED
-Oh!
-
-VOICE UNASSIGNED
-Oh!
-
-VOICE UNASSIGNED
-Melt it.
-
-VOICE UNASSIGNED
-Greetings.
-
-VOICE UNASSIGNED
-I trusted Chris must bring you its traditional mix of good food
-
-VOICE UNASSIGNED
-and violent stomach cram.
-
-VOICE UNASSIGNED
-And compliments of the season to you, back at it.
-
-VOICE UNASSIGNED
-May the youaltide logs slip from your fire and burn your has done.
-
-VOICE UNASSIGNED
-And I'm glad I saw you.
-
-VOICE UNASSIGNED
-I feel it only fed one you that the queen has banned the Christmas.
-
-VOICE UNASSIGNED
-So I wouldn't get a represent this, yeah?
-
-VOICE UNASSIGNED
-Oh, I'm indicted to you for that advice, back at her,
-
-VOICE UNASSIGNED
-and I shall of course follow it to the netter.
-
-VOICE UNASSIGNED
-The day I get my brain replaced by a cauliflower.
-
-VOICE UNASSIGNED
-Got him with my subtle plan.
-
-VOICE UNASSIGNED
-What call see any subtle plan?
-
-VOICE UNASSIGNED
-More like you wouldn't see a subtle plan of it
-
-VOICE UNASSIGNED
-painted itself purple and dance naked on top of a harpsichord,
-
-VOICE UNASSIGNED
-and dancing in subtle plans are here again.
-
-VOICE UNASSIGNED
-It's what we call a double bluff.
-
-VOICE UNASSIGNED
-Melt it will undoubtedly do the opposite of what I tell him.
-
-VOICE UNASSIGNED
-Go get an enormous present, give it to the queen, and then...
-
-VOICE UNASSIGNED
-What? What will turn into a dark?
-
-VOICE UNASSIGNED
-Pity about this stinky wink.
-
-VOICE UNASSIGNED
-You're as used to love this time of year.
-
-VOICE UNASSIGNED
-Oh, darling.
-
-VOICE UNASSIGNED
-You think a little men's pie and a glass of wine out for father Christmas?
-
-VOICE UNASSIGNED
-And then scoffing it, because I was a princess
-
-VOICE UNASSIGNED
-and it would I bloody well-lined.
-
-VOICE UNASSIGNED
-I'm wondering if your father's wife would last till boxing day
-
-VOICE UNASSIGNED
-without having her head cut off.
-
-VOICE UNASSIGNED
-We knew if he gave her a hat. She'd probably be alright.
-
-VOICE UNASSIGNED
-Happy days.
-
-VOICE UNASSIGNED
+EBENEZER
 Yes.
 
-VOICE UNASSIGNED
-Maybe it was a little rash.
+BEADLE
+Well, it'll have to do, then. See you tomorrow.
 
-VOICE UNASSIGNED
-Oh, boys, welcome back.
+BEADLE GIVES THE BOWL TO THE ORPHANS AND LEAVES WITH THEM, LAUGHING.
 
-VOICE UNASSIGNED
-Oh, you bitnatured.
+EBENEZER
+Well, what a jolly fellow!
 
-VOICE UNASSIGNED
-What if you go turn to your candidate?
+BALDRICK
+Looked like a fat git to me.
 
-VOICE UNASSIGNED
-It's not that important to you, did it?
+EBENEZER
+Well, yes, Mr Baldrick, but you mustn't judge people from outward appearances. Strip away the outer layers of a fat git, and inside, you'll probably find a...
 
-VOICE UNASSIGNED
-You're present, Majesty.
+BALDRICK
+A thin git.
+Sir, those orphans were a bit fat, too.
 
-VOICE UNASSIGNED
-But of course. You're so pinfully transparent, Brad get a down.
+EBENEZER
+Well, there's some truth there. Certainly, when I go and visit them, I do tend to remove all sharp objects for fear of bursting one of them and getting showered in two dozen semi-digested pies. But what of it? As long as they're happy.
 
-VOICE UNASSIGNED
-How mine?
+BALDRICK
+Well, at least we've still got our turkey. And who knows, Christmas is a time for miracles, so, maybe, if we screw up our eyes really tight and pray to the big pink pixie in the sky, someone will come and reward us. Come on.
 
-VOICE UNASSIGNED
-Oh, that's so far by your presence.
+EBENEZER
+Oh! Dear, innocent Mr Baldrick.
 
-VOICE UNASSIGNED
-You've never been taught to a against Christmas,
+AFTER A SHORT PAUSE, THE DOORBELL RINGS.
 
-VOICE UNASSIGNED
-but I'm completely guilty about it again.
+BALDRICK
+See!
 
-VOICE UNASSIGNED
-In fact, I'd like to marry you.
+EBENEZER
+Well, baste my steaming puddings!
 
-VOICE UNASSIGNED
-If you are to the other tractors are giant slug.
+BALDRICK OPENS THE DOOR TO THE BADLY DISGUISED VICTORIA AND ALBERT. SENTIMENTAL MUSIC PLAYS.
 
-VOICE UNASSIGNED
-No, I'm pretty much married to that.
+EBENEZER
+Ah, good evening, sir and madam.
 
-VOICE UNASSIGNED
-But anyway, to reward you, I'm going to give you lots of presents.
+VICTORIA
+Good evening. We have come here on a mission to reward the virtuous this Christmas Eve.
 
-VOICE UNASSIGNED
-I'm pretty also.
+EBENEZER
+Good heavens!
 
-VOICE UNASSIGNED
-Well, when is her, Majesty?
+ALBERT
+And we have heard many stories of your kindness and generosity.
 
-VOICE UNASSIGNED
-Do you have a can?
+EBENEZER
+Oh, well, one tries.
 
-VOICE UNASSIGNED
+VICTORIA
+So please...
+
+EBENEZER
+Yes?
+
+THE MUSIC STOPS SUDDENLY.
+
+VICTORIA
+Give us £10 for the virtuous old lady next door.
+
+EBENEZER
+Ah, well, we'd love to oblige, but I'm afraid we haven't got anything to give.
+
+ALBERT
+Surely you must have something... What about a goose?
+
+VICTORIA
+Oh, Albert!
+
+BALDRICK
+Well... We've only got a turkey, see.
+
+VICTORIA
+Oh, that sounds ideal.
+
+BALDRICK
+Aw...
+
+EBENEZER
+Well, there's a bit of luck! Mr Baldrick, fetch the turkey.
+
+BALDRICK FETCHES THE TURKEY.
+
+EBENEZER
+Uh, I detect from your accent, sir, that you are not from round here.
+
+ALBERT
+Ah... Nein.
+I am from Glasgow.
+
+EBENEZER
+Ah, a fine city. I love the Gorbals.
+
+ALBERT
+Ah, yes, the Gorbals, I love them, too. A lovely couple, lots of fun.
+
+BALDRICK
+Bye-bye, birdy.
+
+VICTORIA
+Very well done indeed. Good evening.
+
+EBENEZER
+Good evening.
+
+ALBERT
+And if I bump into Mr and Mrs Gorbal, I give them your regards.
+
+VICTORIA AND ALBERT LEAVE WITH THE TURKEY.
+
+.SCENE 5 - EBENEZER'S BACK ROOM - CHRISTMAS EVE
+
+A MOURNFUL, UNACCOMPANIED VIOLIN PLAYS THE BLACKADDER THEME AS BALDRICK HANGS HIS SOCK FROM THE FIREPLACE.
+
+EBENEZER
+Oh, dear, Mr Baldrick, it looks as though we're in for a bit of a thin Christmas...
+
+BALDRICK
+Don't you worry, Mr B, I'm hanging my sock up so Santa will come down the chimney.
+
+EBENEZER
+Mr Baldrick, I guarantee that if there's one thing liable to stop Santa coming down the chimney, it's your sock waiting for him at the end of it.
+
+BALDRICK
+Well, if I don't hang my sock out, how will Santa fill it?
+
+EBENEZER
+Mr Baldrick, if you do hang your sock out, Santa will be dead before he gets within 100 yards of it! Don't you have any other socks?
+
+BALDRICK
+I got one other.
+
+EBENEZER
+Oh, don't worry about it, my dear fellow. Take one of mine from the linen cupboard. I'm off to bed. There's nothing else to stay up for. Goodnight, Mr Baldrick.
+
+BALDRICK
+Night night.
+Oh, by the way, I forgot to mention, when you were out there, there was this enormous ghostly creature come in here saying, "Beware, for tonight you shall receive a strange and terrible visitation."
+I just thought I'd mention it.
+It come through the wall, and said its piece, and then it sodded off.
+
+EBENEZER
+Oh, fine. Goodnight, Mr Baldrick.
+
+BALDRICK
+Night night.
+
+EBENEZER LEAVES FOR HIS BEDROOM; BALDRICK SETTLES DOWN TO SLEEP IN THE CHAIR.
+
+.SCENE 6 - EBENEZER'S BEDROOM - NIGHT
+
+GHOSTLY WAILING WAKES EBENEZER. THE DOOR FALLS INWARD, ADMITTING STEAM, GREEN LIGHT AND A LARGE BEARDED SPIRIT.
+
+SPIRIT
+Whoo! Whoo!
+Whoo. Whoo.
+Whoo.
+
+THE SPIRIT LAUGHS DEEPLY AND MAKES INCREASINGLY SILLY GESTURES.
+
+EBENEZER
+Can I help?
+
+SPIRIT
+No, thanks. No. No, no. I just popped in to say "hello". Spirit of Christmas, how do you do?
+Just doing my usual rounds, you know, a wee bit of haunting, getting misers to change their evil ways. But you're obviously such a good chap, there'll be no need for any of that nonsense, so I'll just say "cheery-bye". Cheery-bye!
+
+THE SPIRIT TURNS TO LEAVE.
+
+EBENEZER
+Well, can I get you a cup of tea or anything?
+
+SPIRIT
+You wouldn't have anything a wee bit more, er, medicinal...?[[VARIANT 4 - 3 December 2026: Blackadder Hall reads "a wee bit more, er, medicinal"; SubSource reads "a bit of more medicinal"; Addic7ed and local R2 OCR read "a bit more...medicinal". Hall's fuller reading is retained alongside this record; no recording verification.]]
+
+EBENEZER
+Oh, I see. Oh, I've only got some of Nurse MacReady's surgical bruise lotion.[[VARIANT 5 - 3 December 2026: Blackadder Hall reads "Nurse McCready's"; SubSource reads "MacReady's"; Addic7ed and local R2 OCR read "Macready's". SubSource spelling retained; no recording verification.]]
+
+SPIRIT
+Oh, nothing but the best at this house, eh?
+
+THE SPIRIT EAGERLY OPENS THE BOTTLE, SITS AND DRINKS.
+
+SPIRIT
+Huh. Mmm.
+Delicious.
+Well, this is a nice change from all those skinflints. You know that old fellow across the road? Bags of money. I caught him trying to cut down on his heating bills by using his John Thomas as a draught excluder.
+
+EBENEZER
+Oh, dear... old people today, eh? Tell me: How do you get them to change their ways?
+
+SPIRIT
+Well, it's all visions these days. We used to use black-and-white line drawings, but the visions are more effective.
+
+EBENEZER
+Well, what sort of thing?
+
+SPIRIT
+Well, it depends, really. With some people, it's just a glimpse of their behaviour at school behind the penny-farthing sheds... Er, some other people, well, we just show them how rotten their ancestors were. Of course, with your ancestors, it would have to be the full one-hour-ten vision with a break and ice creams.
+
+EBENEZER
+Oh, dear. That bad, were they?
+
+SPIRIT
+Uh, did nobody tell you? Stinkers to a man. Oh, perhaps you'd like to see...
+
+THE SPIRIT WAVES HIS FREE HAND AND TWIDDLES HIS TONGUE.
+
+SPIRIT
+Whoo!
+
+.SCENE 7 - ELIZABETHAN ENGLAND - CHRISTMAS
+
+OUTSIDE THE THRONE ROOM, BALDRICK OFFERS A CHRISTMAS CRACKER TO A BORED EDMUND.
+
+BALDRICK
+Go on, my Lord. Give it a little pull. You know you want to. It'll be ever so exciting.
+
+EDMUND
+Oh, God!
+
+EDMUND PULLS THE CRACKER; IT EMITS ONLY A LITTLE SQUEAK.
+
+EDMUND
+Yes, terrifying.
+
+BALDRICK
+And look. There's a surprise present for you inside. It's a novelty death warrant and you give it to a friend.
+
+EDMUND
+Oh, just what I've always wanted.
+
+BALDRICK
+Have you got anything for me?
+
+EDMUND
+Oh, it's nothing really.
+
+BALDRICK
+Oh, sir.
+
+EDMUND
+No, it's really nothing. I haven't got you anything. I spent all my cash on this damn thing for the Queen. She better bloody like it. She dropped enough hints. Cor, that woman's about as subtle as a rhinoceros horn up the backside.
+Door!
+
+EDMUND CARRIES A CURTAINED PORTRAIT INTO THE THRONE ROOM, WHERE ELIZABETH AND NURSIE ARE TEARING APART PAPER CHAINS.
+
+EDMUND
+Good morning, Your Majesty. Christmas again, eh? What joy! Don't you just love it?
+
+ELIZABETH
+No, I hate it. In fact, I've just abolished it.
+
+EDMUND
+I'm sorry?
+
+ELIZABETH
+I'm going to block up the chimneys, burn all the crackers and kill anyone I see carrying a present.
+
+EDMUND
+Oh!
+
+ELIZABETH
+What's that, Edmund?
+
+EDMUND
+This? It's a window.
+
+ELIZABETH
+A window.
+
+EDMUND
+Yes. But you seem to have one here, so sorry to disturb you.
+
+ELIZABETH
+Oh.
+
+EDMUND LEAVES ELIZABETH BAFFLED AND HANDS THE PORTRAIT TO BALDRICK OUTSIDE.
+
+EDMUND
+Well, so much for that.
+
+EDMUND PUNCHES THE QUEEN'S FACE IN THE PORTRAIT; HIS HAND GOES THROUGH THE CANVAS AND HITS BALDRICK.
+
+BALDRICK
+Ow!
+
+MELCHETT APPROACHES.
+
+EDMUND
+Ah, Melchett. Greetings! I trust that Christmas brings you its traditional mix of good food and violent stomach cramp.
+
+MELCHETT
+And compliments of the season to you, Blackadder. May the yuletide log slip from your fire and burn your house down.
+
+EDMUND
+I'm glad I saw you. I feel it only fair to warn you, that the Queen has banned Christmas, so I wouldn't get her a present this year.
+
+MELCHETT
+Oh, I'm indebted to you for that advice, Blackadder, and I shall of course follow it to the letter. The day I get my brain replaced by a cauliflower.
+
+MELCHETT LEAVES.
+
+EDMUND
+Ha! Got him with my subtle plan.
+
+BALDRICK
+I can't see any subtle plan.
+
+EDMUND
+Baldrick, you wouldn't see a subtle plan if it painted itself purple and danced naked on top of a harpsichord singing "Subtle plans are here again."
+It's what we call a double-bluff. Melchett will undoubtedly do the opposite of what I tell him, go and get an enormous present, give it to the Queen, and then...
+
+EDMUND RUNS A FINGER ACROSS HIS THROAT AND MAKES A QUACKING NOISE.
+
+BALDRICK
+What? He'll turn into a duck?
+
+EDMUND
+Yes.
+
+IN THE THRONE ROOM, ELIZABETH FONDLES A CHRISTMAS PUDDING.
+
+NURSIE
+Pity about this, Tinky Wink. You always used to love this time of year.
+
+ELIZABETH
+I know. Leaving a little mince pie and a glass of wine out for Father Christmas, and then scoffing it because I was a princess and could do what I bloody well liked.
+
+NURSIE
+And wondering if your father's wife would last till Boxing Day without having her head cut off.
+
+ELIZABETH
+We knew if he gave her a hat, she'd probably be all right.
+
+NURSIE
+Happy days!
+
+ELIZABETH
+Yes. Maybe I was a little rash.
+
+EDMUND AND MELCHETT ENTER AND BOW.
+
+ELIZABETH
+Oh, boys, welcome back! But, Melchett, what have you got under your coat? It's not a present, is it?
+
+MELCHETT
+A present, Majesty? But of course!
+
+MELCHETT REVEALS A CROWN.
+
+MELCHETT
+(to Edmund)
+You're so painfully transparent, Blackadder.
+
+EDMUND
+Am I?
+
+ELIZABETH
+Oh! That's fab! I love presents.
+You know, for a moment, I took against Christmas, but I'm completely dippy about it again. In fact, I'd like to marry you. If you weren't as unattractive as a giant slug.
+
+MELCHETT
+Oh, pish, Majesty!
+
+ELIZABETH
+But anyway, to reward you, I'm going to give you lots of presents. Um, fancy a castle?
+
+MELCHETT
+Well, Windsor, Majesty?
+
+ELIZABETH
+Title?
+
+MELCHETT
+Duke of Kent?
+
+ELIZABETH
 Anything else?
 
-VOICE UNASSIGNED
-Well, a devilish, saucy wife would be found.
+MELCHETT
+Well, a devilish saucy wife would be fun.
 
-VOICE UNASSIGNED
-Lady Jane, Potter.
+ELIZABETH
+Lady Jane Pottle.
 
-VOICE UNASSIGNED
-Oh, yummy.
+MELCHETT
+Oh, yummy!
 
-VOICE UNASSIGNED
-I think she's black hatter-skill at the moment,
+ELIZABETH
+I think she's Blackadder's girl at the moment, but that doesn't matter, does it, Blacky?
 
-VOICE UNASSIGNED
-but that doesn't matter, does it black me?
+EDMUND
+No, of course not, Ma'am. And perhaps Lord Melchett would like to whip me naked through the streets of Aberdeen?
 
-VOICE UNASSIGNED
-No, of course not, mum.
+MELCHETT
+Oh, I don't think we need to go that far, Blackadder.
 
-VOICE UNASSIGNED
-And perhaps Lord Melchett would like to whip me naked
+EDMUND
+Oh, too kind.
 
-VOICE UNASSIGNED
-through the streets of Aberdeen.
+MELCHETT
+No, Aylesbury's quite far enough.
 
-VOICE UNASSIGNED
-I don't think we need to go that far, Black Edder.
+ELIZABETH
+Super. Well done, Melchy. And now, Blackadder, what have you got me?
 
-VOICE UNASSIGNED
-Oh, two kind.
+EDMUND
+Erm...
 
-VOICE UNASSIGNED
-No.
+ELIZABETH
+I want a pressie! Give me something nice and shiny. And if you don't, I've got something nice and shiny for you, and it's called an axe!
 
-VOICE UNASSIGNED
-Ails, breeze, quite far enough.
+EDMUND
+Erm, well...
 
-VOICE UNASSIGNED
-Oh, but well done, Melchett.
+ELIZABETH
+Right, that's it! Any last requests, Blackadder, before I chop your block off and put it on top of the crimble tree?
 
-VOICE UNASSIGNED
-I know.
+EDMUND SEARCHES HIS PERSON AND FINDS THE NOVELTY DEATH WARRANT.
 
-VOICE UNASSIGNED
-Black hatter, what have you got me?
+EDMUND
+Erm, well, there is one, actually, Ma'am. You know how much I've always been a great admirer of you both. I was wondering if I could just have your autographs, um, to keep me company during the final tragic, lonely hours.
 
-VOICE UNASSIGNED
-I want your present!
+ELIZABETH
+Oh, all right.
 
-VOICE UNASSIGNED
-Give me something nice and shiny.
+ELIZABETH SIGNS.
 
-VOICE UNASSIGNED
-And if you don't, I've got something nice and shiny for you,
+EDMUND
+Thank you, Ma'am. And Lord Melchett. Just there. Thank you.
 
-VOICE UNASSIGNED
-and it's called an axe.
+MELCHETT SIGNS.
 
-VOICE UNASSIGNED
-I will.
-
-VOICE UNASSIGNED
-Right!
-
-VOICE UNASSIGNED
-That's it.
-
-VOICE UNASSIGNED
-And in the last, you crisp black hatter before I chop your block off
-
-VOICE UNASSIGNED
-and put it on top of the crimbo trip.
-
-VOICE UNASSIGNED
-Well, there is one, actually, mum.
-
-VOICE UNASSIGNED
-You know how much I've always been a great admirer of you both.
-
-VOICE UNASSIGNED
-I was wondering if I could just have your autographs.
-
-VOICE UNASSIGNED
-To keep me company during the final, tragic, lonely hours.
-
-VOICE UNASSIGNED
-Thank you, mum.
-
-VOICE UNASSIGNED
-And momentous.
-
-VOICE UNASSIGNED
-Just there.
-
-VOICE UNASSIGNED
-Thank you.
-
-VOICE UNASSIGNED
+EDMUND
 Oh, dear me!
 
-VOICE UNASSIGNED
-What's this?
+ELIZABETH
+What is it?
 
-VOICE UNASSIGNED
-Why this piece of paper that your majesty has just signed turns out to be
+EDMUND
+Why, this piece of paper that Your Majesty has just signed turns out to be some sort of death warrant.
 
-VOICE UNASSIGNED
-some sort of death warrant?
+ELIZABETH
+Oops! And I can't go back on it without destroying the whole basis of the British Constitution.
 
-VOICE UNASSIGNED
-Oops!
-
-VOICE UNASSIGNED
-And I can't go back on it without destroying the harbour.
-
-VOICE UNASSIGNED
-This is of the British Constitution.
-
-VOICE UNASSIGNED
+EDMUND
 I fear not.
 
-VOICE UNASSIGNED
-It's where a name on it.
+ELIZABETH
+Oh, is there a name on it?
 
-VOICE UNASSIGNED
-Well, yes, there is, actually.
+EDMUND
+Well, yes, there is actually, it says "Lord..." Oh, I can't read this terrible childish writing. Ah, "Lord Melchett." Lord Melchett, that's it.
 
-VOICE UNASSIGNED
-It says Lord, I can't read this terrible childish writing.
+MELCHETT
+Ma'am, Ma'am, Ma'am. It's a trick! You've been tricked.
 
-VOICE UNASSIGNED
-No, no, milk chip.
+ELIZABETH
+Oh, good! Christmas is a time for tricks and japes and larks of all kinds. Tell you what, Blackadder, that's so brilliant. I'll execute Melchett instead.
 
-VOICE UNASSIGNED
-Love milk, it that's it.
+EDMUND
+You're very kind, Ma'am.
 
-VOICE UNASSIGNED
-Now, now, now, now, now it's a trick you've been tricked.
+NURSIE LAUGHS MANIACALLY AT MELCHETT.
 
-VOICE UNASSIGNED
-Oh, God.
+ELIZABETH
+And I suppose that means that everything of Lord Melchett's becomes yours.
 
-VOICE UNASSIGNED
-This is a time for tricks and jakes and blocks and all kinds.
-
-VOICE UNASSIGNED
-Tell you what, black hatter.
-
-VOICE UNASSIGNED
-That's so brilliant.
-
-VOICE UNASSIGNED
-I'll execute melted instead.
-
-VOICE UNASSIGNED
-Here we go.
-
-VOICE UNASSIGNED
-I suppose that means that everything of Lord Narchitz becomes yours.
-
-VOICE UNASSIGNED
+EDMUND
 I suppose it does.
 
-VOICE UNASSIGNED
-Very good, so much fun.
+EDMUND SNAPS HIS FINGERS; MELCHETT SURRENDERS THE CROWN, WHICH EDMUND PRESENTS TO ELIZABETH.
 
-VOICE UNASSIGNED
-Good.
+EDMUND
+Merry Christmas, Ma'am.
 
-VOICE UNASSIGNED
-No.
+.SCENE 8 - EBENEZER'S BEDROOM - NIGHT
 
-VOICE UNASSIGNED
-Horrible.
+EBENEZER
+Good Lord!
 
-VOICE UNASSIGNED
-What a pig!
+SPIRIT
+Horrible, eh? What a pig!
 
-VOICE UNASSIGNED
-Yes, Lord.
+EBENEZER
+Yes, but clearly quite a clever, charming pig. But, no, as you say, his behaviour, disgraceful.
 
-VOICE UNASSIGNED
-Very quite clever, charming pig.
+SPIRIT
+Ah, you're a great improvement on them all. You're a good boy.
 
-VOICE UNASSIGNED
-But now, as you say, his behaviour is disgraceful.
+EBENEZER
+Them? Are there more?
 
-VOICE UNASSIGNED
-Ah, you're a great improvement in the mall.
+SPIRIT
+Oh, yes. Have a shufty at this.[[VARIANT 6 - 3 December 2026: Blackadder Hall spells the word "shufti"; SubSource, Addic7ed and local R2 OCR read "shufty". Subtitle reading retained; no recording verification.]]
 
-VOICE UNASSIGNED
-Yet I good buy.
+THE SPIRIT WAVES HIS ARM AND CONJURES ANOTHER VISION WITH A "WHOO!"
 
-VOICE UNASSIGNED
-Then, other mall?
+.SCENE 9 - PRINCE REGENT'S QUARTERS, REGENCY ENGLAND
 
-VOICE UNASSIGNED
-Oh, yes.
+OBOE MUSIC PLAYS. EDMUND AND BALDRICK ENTER THE VESTIBULE OUTSIDE THE PRINCE REGENT'S QUARTERS. EDMUND CARRIES A RED SACK.
 
-VOICE UNASSIGNED
-How about a shoff dear, this?
+EDMUND
+Right, Balders.[[VARIANT 7 - 3 December 2026: Blackadder Hall, Addic7ed and DVD-subtitle OCR read "Balders"; SubSource has "Baldus". The better-supported "Balders" is used.]]
 
-VOICE UNASSIGNED
-Right, holders.
+HE PUTS THE SACK ON A CHAIR.
 
-VOICE UNASSIGNED
-I'm sick of getting no presence in the Prince region getting the lot.
+EDMUND
+I'm sick of getting no presents and the Prince Regent getting the lot. So this is the plan. We play our traditional game of charades, and when he gets bored and asks for a story, you come out here, stick the dress and the hat on, and then knock on the door. I'll take it from there. Got it?
 
-VOICE UNASSIGNED
-So, this is the plan.
+BALDRICK
+Got it.
 
-VOICE UNASSIGNED
-We play our traditional game of Shiraz.
-
-VOICE UNASSIGNED
-When he gets bored and asks for a story, you come out here.
-
-VOICE UNASSIGNED
-Stick the dress in the hat on.
-
-VOICE UNASSIGNED
-And then knock on the door. I'll take it from there. Got it?
-
-VOICE UNASSIGNED
-Got it?
-
-VOICE UNASSIGNED
+EDMUND
 Yes, well, you certainly will get it if you mess this up.
 
-VOICE UNASSIGNED
-Welcome, lad.
+INSIDE, PRINCE GEORGE TRIES TO WAKE LORD HORATIO NELSON, WHO SITS IN A CHAIR HOLDING A DRINK IN HIS LEFT, AND ONLY, HAND. AN EYEPATCH COVERS HIS LEFT EYE. EDMUND AND BALDRICK ENTER.
 
-VOICE UNASSIGNED
-This is the stuff, a Christmas cherry and charade
+PRINCE
+Ah, hurrah! Welcome, lads! This is the stuff, eh? Christmas sherry and charades with honest, manly fellows. I mean, for heaven's sake, what can I do with a girl that I can't do with you, eh?
 
-VOICE UNASSIGNED
-with honest, manly fellows.
+EDMUND
+I cannot conceive, sir.
 
-VOICE UNASSIGNED
-I mean, for him, it's like, what can I do with the girl
+PRINCE
+Yes, well, there's that, I suppose. Now, who's first up for the game? I'd ask old Horatio here, but he's out of it, I'm afraid. So it's, er, what, it's the little monkey fellow first, is it?
 
-VOICE UNASSIGNED
-that I can't do with you, eh?
-
-VOICE UNASSIGNED
-I cannot conceive.
-
-VOICE UNASSIGNED
-It's been a doubt.
-
-VOICE UNASSIGNED
-Who's first up in the game?
-
-VOICE UNASSIGNED
-I'd ask old Horatio, here, but he's out of him, afraid.
-
-VOICE UNASSIGNED
-So, it's a little monkey fellow, first is it?
-
-VOICE UNASSIGNED
+EDMUND
 It is indeed.
 
-VOICE UNASSIGNED
-Excellent. Oh, I'd love charades.
+PRINCE
+Oh, excellent. Oh, I love charades.
 
-VOICE UNASSIGNED
-Okay.
+EDMUND
+Okay. Off you go, Baldrick.
 
-VOICE UNASSIGNED
-Off you go, Bollock.
+BALDRICK STEPS IN FRONT OF THEM AND OPENS HIS ARMS LIKE A BOOK.
 
-VOICE UNASSIGNED
-It's a book?
+EDMUND
+It's a book.
 
-VOICE UNASSIGNED
-Well, Mr. Bay, I'll do something you get it, eh?
+BALDRICK
+Well done, Mr B. I didn't think you'd get it that quickly.
 
-VOICE UNASSIGNED
-Yes, I've got a love, it's damn clever.
+PRINCE
+Yes, I must say that was damn clever.
 
-VOICE UNASSIGNED
-Yes, another great Christmas tradition,
+EDMUND
+Yes. Another great Christmas tradition. Explaining the rules eight times to the Thicky Twins. The round hasn't in fact started yet. It's got to be a specific book. For instance, if it was the Bible, then I'd go like that to indicate that there are two syllables in it.
 
-VOICE UNASSIGNED
-explaining the rules eight times to the thickie twins,
+PRINCE
+Two what?
 
-VOICE UNASSIGNED
-the round hasn't even actually started yet.
-
-VOICE UNASSIGNED
-It's got to be a specific book.
-
-VOICE UNASSIGNED
-For instance, if it was the Bible, then I'd go like that
-
-VOICE UNASSIGNED
-to indicate that there were two syllables in it.
-
-VOICE UNASSIGNED
-And two what?
-
-VOICE UNASSIGNED
+EDMUND
 Two syllables.
 
-VOICE UNASSIGNED
-Two syllables?
+PRINCE
+"Two silly bulls"? I don't think so, Blackadder, not in the Bible. I can remember a fatted calf, but, as I recall, that was quite a sensible animal. Ah-ha, ya, is it, erm... Er, Noah's Ark? With the two pigs, two ants and two silly bulls...
 
-VOICE UNASSIGNED
-Yeah, no, no, no, no, no, no, no, no.
+EDMUND
+Two syll-a-bles.
 
-VOICE UNASSIGNED
-I can remember a fatigued calf, but as I recall,
-
-VOICE UNASSIGNED
-that was quite a sensible animal.
-
-VOICE UNASSIGNED
-Oh, hi, yeah.
-
-VOICE UNASSIGNED
-Is it done, eh, Noah's arc, with the two pigs, two ants,
-
-VOICE UNASSIGNED
-and two silly balls?
-
-VOICE UNASSIGNED
-It is done.
-
-VOICE UNASSIGNED
-Two syllables.
-
-VOICE UNASSIGNED
+PRINCE
 What?
 
-VOICE UNASSIGNED
-Look, we're getting confused.
+EDMUND
+Look, we're getting confused. Let's start again, shall we?
 
-VOICE UNASSIGNED
-Let's start again, shall we?
+PRINCE
+No, let's not, Blackadder. I think the whole game's getting a bit syll-a, to be honest. How about a Christmas story, instead?
 
-VOICE UNASSIGNED
-No, let's not.
+EDMUND
+Oh, what a good idea, sir. I'll just get rid of the servant, shall I? There's a limit to how long the smell of roasting chestnuts can blot out the aroma of Baldrick's trousers.
 
-VOICE UNASSIGNED
-Like, I don't think the whole game's getting a bit
+HE SHOWS BALDRICK OUT.
 
-VOICE UNASSIGNED
-to be honest.
+EDMUND
+(muttering to Baldrick)
+Don't forget the dress and the hat, Baldrick.
 
-VOICE UNASSIGNED
-Well, I'd just be a story instead.
+HE RETURNS TO THE PRINCE.
 
-VOICE UNASSIGNED
-No, what a good idea, sir.
+EDMUND
+Sir, shall I begin the Christmas story?
 
-VOICE UNASSIGNED
-I'll just get rid of the servant.
+PRINCE
+Absolutely. As long as it's not that terribly depressing one about the chap who gets born on Christmas Day, shoots his mouth off about everything under the sun, and then comes a cropper with a couple of rum coves on top of a hill in Johnny Arab land.
 
-VOICE UNASSIGNED
-Shall I? There's a limit to how long the smell of roasting
+EDMUND
+You mean, Jesus?
 
-VOICE UNASSIGNED
-chistnuts can block out the aroma of ball-dryx trousers.
+PRINCE
+Yes, that's the fellow. Keep him out of it. He always spoils the X-mas atmos.
 
-VOICE UNASSIGNED
-Don't forget the dress and the hat.
+EDMUND
+Certainly, sir. Instead, I shall tell you a story about...
 
-VOICE UNASSIGNED
-Hold it.
+NELSON WAKES.
 
-VOICE UNASSIGNED
-So, shall I begin the Christmas story?
+NELSON
+Ah! Oh, my God, I've gone blind! Blind!
 
-VOICE UNASSIGNED
-Absolutely.
+EDMUND MOVES NELSON'S EYEPATCH TO HIS RIGHT EYE.
 
-VOICE UNASSIGNED
-As long as it's not that terribly depressing
+NELSON
+Oh, that's better.
 
-VOICE UNASSIGNED
-what about the chap who gets ball on Christmas day,
+HE FALLS BACK TO SLEEP.
 
-VOICE UNASSIGNED
-shoots his mouth off about everything under the sun,
-
-VOICE UNASSIGNED
-and then comes a crop up with a couple of rum coves
-
-VOICE UNASSIGNED
-on top of a hailing, Johnny Arab Learn.
-
-VOICE UNASSIGNED
-You mean Jesus?
-
-VOICE UNASSIGNED
-Yeah, it's actually a little bit of a keep you out of it.
-
-VOICE UNASSIGNED
-You always spoil the X-Mosatmos.
-
-VOICE UNASSIGNED
-So, is it?
-
-VOICE UNASSIGNED
-Instead, I shall tell you a story.
-
-VOICE UNASSIGNED
-No, but I've got.
-
-VOICE UNASSIGNED
-I've got blind.
-
-VOICE UNASSIGNED
-Blind!
-
-VOICE UNASSIGNED
+EDMUND
 As I was saying, this is a story about a handsome young prince.
 
-VOICE UNASSIGNED
-Oh, now, this is more like it.
+PRINCE
+Ah, now, this is more like it. What? Good looking, lovely hair perched on top of his head like an exceptionally attractive loaf of bread?
 
-VOICE UNASSIGNED
-What?
-
-VOICE UNASSIGNED
-Good looking, lovely hair,
-
-VOICE UNASSIGNED
-putched on top of his head like an exceptionally attractive
-
-VOICE UNASSIGNED
-loop of bread.
-
-VOICE UNASSIGNED
+EDMUND
 Exactly.
 
-VOICE UNASSIGNED
-Yeah.
+PRINCE
+Yeah. I can imagine him. Excellent fellow.
 
-VOICE UNASSIGNED
-Like an imaginative?
+EDMUND
+Well, it's a tale about him and a sad, lonely old granny, who's dying of cold on a cruel Christmas night.
 
-VOICE UNASSIGNED
-Excellent fellow.
+PRINCE
+Not a comedy, then?
 
-VOICE UNASSIGNED
-Well, it's a tale about him and a sad, lonely old granny,
+EDMUND
+No, sir. And when she thought that all was lost, and that she would die on Christmas night and be swept up on the Boxing Day morning, mistaken for a huge dirty handkerchief...
 
-VOICE UNASSIGNED
-who's dying of cold on a cruel Christmas night.
+THE PRINCE CRIES INTO HIS HANDKERCHIEF.
 
-VOICE UNASSIGNED
-Not a comedy then.
+EDMUND
+Then she knocked on the door of a handsome young prince named George, who gave her all his massive collection of Christmas presents, and she lived happily ever after.
 
-VOICE UNASSIGNED
-Yeah.
+PRINCE
+Oh, by Satan's sausage, Bladder, what a fine tale! I'm... I'm quite moved to tears, don't you know.
 
-VOICE UNASSIGNED
-And when she thought that all was lost
-
-VOICE UNASSIGNED
-and that she would die on Christmas night
-
-VOICE UNASSIGNED
-and be swept up on the boxing day morning
-
-VOICE UNASSIGNED
-mistaken for a huge dirty hankachief.
-
-VOICE UNASSIGNED
-Then she knocked on the door of a handsome young prince,
-
-VOICE UNASSIGNED
-named George,
-
-VOICE UNASSIGNED
-who gave her all his massive collection of Christmas presents.
-
-VOICE UNASSIGNED
-And she lived happily ever after.
-
-VOICE UNASSIGNED
-Oh, my Satan's sausage, but I want to find tale.
-
-VOICE UNASSIGNED
-I'm quite moved to tears, don't you know?
-
-VOICE UNASSIGNED
+EDMUND
 Oh, good.
 
-VOICE UNASSIGNED
+THE DOORBELL RINGS.
+
+EDMUND
 I wonder who that could be.
 
-VOICE UNASSIGNED
-We're called Dark, cruel Christmas night.
+PRINCE
+On a cold, dark, cruel Christmas night, tricky one. Could be a robin.
 
-VOICE UNASSIGNED
-Could you one?
+EDMUND MOVES TO THE DOOR.
 
-VOICE UNASSIGNED
-What would you be Robin?
+EDMUND
+Why, sir, rather coincidentally, it is a sad, lonely old granny who's dying of cold. Shall I fling her from your door, sir, saying that there is no room in our Christmas for a sad, virtuous, silver-haired, old, elderly angel like her?
 
-VOICE UNASSIGNED
-Why, sir?
+PRINCE
+No, Blackadder, you swine, bring her in!
 
-VOICE UNASSIGNED
-Rather coincidentally, it is a sad, lonely old granny,
+THE DOORS OPEN. A CART-PUSHING FIGURE IN RED OLD WOMAN'S CLOTHES BARGES IN AND STARTS TAKING THE PRESENTS FROM THE TABLE.
 
-VOICE UNASSIGNED
-who's dying of cold.
+EDMUND
+Here we are. The trolley's a nice touch, Baldrick.[[VARIANT 8 - 3 December 2026: Blackadder Hall leaves this as "[??????], Baldrick." SubSource supplies "The trolley's a nice touch, Baldrick."; Addic7ed and DVD-subtitle OCR support the wording but omit "Baldrick".]]
 
-VOICE UNASSIGNED
-Shall I fling her from your door, sir?
+PRINCE
+Take all you want, Granny. You've found Georgy-Porgy, a handsome prince.
 
-VOICE UNASSIGNED
-Saying that there is no room in our Christmas
+GRANNY
+Thank you, sir.[[VARIANT 9 - 3 December 2026: The cue follows Blackadder Hall's "Granny"; BBC Programmes labels the role "Crone" and identifies Barbara Miller. Hall's speculative performer note is not treated as a screen credit.]]
 
-VOICE UNASSIGNED
-for a sad, virtuous silver-head old elderly angel like her?
+EDMUND
+Shall I show her to the door, sir, make sure she doesn't steal the silver on the way out?
 
-VOICE UNASSIGNED
-No, black hat, are you swine?
+PRINCE
+No, no. Tell her to take it.
 
-VOICE UNASSIGNED
-Bring her in!
+EDMUND
+Oh, you're very generous, sir.
 
-VOICE UNASSIGNED
-Here we go.
+HE BOWS AND CLOSES THE DOOR, THEN TURNS TO FIND THE VESTIBULE EMPTY.
 
-VOICE UNASSIGNED
-I thought she was touched on it.
+EDMUND
+Excellent, excellent, Baldrick, a triumph. Baldrick? Baldrick?
 
-VOICE UNASSIGNED
-Take all your want, granny.
+BALDRICK ENTERS WEARING WHITE OLD WOMAN'S CLOTHES.
 
-VOICE UNASSIGNED
-You're a found, Georgie Porgie.
+BALDRICK
+Sorry, Mr B. I was just showing a sweet old granny to the door. Are we ready yet, sir?
 
-VOICE UNASSIGNED
-You're handsome, prince.
-
-VOICE UNASSIGNED
-Thank you, sir.
-
-VOICE UNASSIGNED
-Shall I show her to the door?
-
-VOICE UNASSIGNED
-Let me show she doesn't steal the silver on the way out.
-
-VOICE UNASSIGNED
-No, no, tell us to take it.
-
-VOICE UNASSIGNED
-You're very generous.
-
-VOICE UNASSIGNED
-Excellent, excellent, bolder, can try them.
-
-VOICE UNASSIGNED
-Bull Rick?
-
-VOICE UNASSIGNED
-Bull Rick?
-
-VOICE UNASSIGNED
-Sorry, Mr. B.
-
-VOICE UNASSIGNED
-I was just showing a sweet old granny to the door.
-
-VOICE UNASSIGNED
-Are we ready, yes, sir?
-
-VOICE UNASSIGNED
+EDMUND
 What?
 
-VOICE UNASSIGNED
-Well, I asked the door, and it was this sweet old granny
+BALDRICK
+Well, I answered the door and it was this sweet, old granny collecting for charity. So I let her in.
 
-VOICE UNASSIGNED
-collection for charity, so I'll let her in.
+EDMUND
+Ah.
 
-VOICE UNASSIGNED
-Ah, I've been wrong, Mr. B.
+BALDRICK
+Something wrong, Mr B?
 
-VOICE UNASSIGNED
-And now I don't worry, I should have known not a trust and manner
+EDMUND
+No, don't worry. I should have known not to trust a man with the mental agility of a rabbit dropping.
 
-VOICE UNASSIGNED
-with the mental agility of a rabbit dropping.
+BALDRICK
+Sorry, Mr B.
 
-VOICE UNASSIGNED
-Sorry, Mr. B.
+EDMUND
+No, it's perfectly all right. It's not your fault.
 
-VOICE UNASSIGNED
-Now, as perfectly alright, it's not your fault.
+HE PUNCHES BALDRICK IN THE FACE. BALDRICK FALLS OVER.
 
-VOICE UNASSIGNED
-Oh!
+BALDRICK
+Ow!
 
-VOICE UNASSIGNED
-I'm still...
+EDMUND
+Still, I fear for a frail, elderly woman laden with valuables, travelling through the inadequately lit streets of London.
 
-VOICE UNASSIGNED
-I fear for a frail elderly woman
+BALDRICK GETS BACK ON HIS FEET.
 
-VOICE UNASSIGNED
-laden with valuables travelling through the inadequately
-
-VOICE UNASSIGNED
-lit streets of London.
-
-VOICE UNASSIGNED
+BALDRICK
 Yes, she's not safe, sir.
 
-VOICE UNASSIGNED
+EDMUND
 Well, not from me, certainly.
 
-VOICE UNASSIGNED
-Very amusing.
+HE PUNCHES BALDRICK IN THE FACE AND EXITS.
 
-VOICE UNASSIGNED
-And what we...
+BALDRICK
+Ow!
 
-VOICE UNASSIGNED
-The wigs, very amusing wigs.
+.SCENE 10 - EBENEZER'S BEDROOM - NIGHT
 
-VOICE UNASSIGNED
-But he's behaviour, as you say, disgraceful.
+SPIRIT IS LYING BESIDE EBENEZER.
 
-VOICE UNASSIGNED
-But he actually got the presence.
+EBENEZER
+Very amusing!
 
-VOICE UNASSIGNED
-Yes, yes.
+SPIRIT
+In what way?
 
-VOICE UNASSIGNED
+EBENEZER
+Uh, the wigs. Very amusing wigs. But his behaviour, as you say, disgraceful. But... But he actually got the presents.
+
+SPIRIT
+Yes. Yes.
+
+EBENEZER
 So there is actually something to be made out of being bad.
 
-VOICE UNASSIGNED
-Technically, technically, yes.
+SPIRIT
+Er, technically... Technically yes, yes. Yes. But that's not the point, is it? It's the soul, the soul.
 
-VOICE UNASSIGNED
-Yes, yes, yes, but that's not a point, is it?
+EBENEZER
+As a matter of interest, what would happen in the future if I was bad?
 
-VOICE UNASSIGNED
-It's a soul, a soul.
+SPIRIT
+Erm... Heavens! Is that the time? I really must be off.
 
-VOICE UNASSIGNED
-As a matter of interest,
+SPIRIT STANDS, BUT EBENEZER GRABS HIS ARM.
 
-VOICE UNASSIGNED
-what would happen in the future if I was bad?
+EBENEZER
+I'd love to see Christmas Future.
 
-VOICE UNASSIGNED
-Um, Evans, is that the time I really must be off?
+SPIRIT
+No, no, no, it's terribly melodramatic.
 
-VOICE UNASSIGNED
-I'm not a secret, was future.
+EBENEZER
+Look, just show it, please.
 
-VOICE UNASSIGNED
-No, no, no, no, no.
+SPIRIT
+All right. Whoo.
 
-VOICE UNASSIGNED
-It's generally melodramatic.
+HE WIGGLES HIS FINGERS RELUCTANTLY.
 
-VOICE UNASSIGNED
-No, just show it, please.
+.SCENE 11 - QUEEN ASPHYXIA'S THRONE AREA, DISTANT FUTURE
 
-VOICE UNASSIGNED
-Alright.
+SYNTHESIZER MUSIC PLAYS. QUEEN ASPHYXIA XIX SITS IN HER THRONE AREA AS HER THREE HUSBANDS, LORD FRONDO, PRINCE PIGMOT AND BERNARD, MATERIALISE. BERNARD IS A HEAD WITH A HUGE LIFE-SUPPORT SYSTEM.
 
-VOICE UNASSIGNED
-Hey, we're the Shakespeare Supreme History of the Universe.
+HUSBANDS TUTTI
+Hail, Queen Asphyxia, Supreme Mistress of the Universe.
 
-VOICE UNASSIGNED
-And hail to you, my triple husband, Lloyd.
+ASPHYXIA
+And hail to you, my triple husbandoid. I summon you here to group greet our swift Imperial Navies home. Approach, Grand Admiral of the Dark Segment and Lord of the High-slung Bottoms of Zob.
 
-VOICE UNASSIGNED
-I summon you here to group greet our swift imperial navy's home.
+GRAND ADMIRAL BLACKADDER WALKS FORWARD, CARRYING HIS SPACE HELMET.
 
-VOICE UNASSIGNED
-Approach, plant admiral of the dark, sacred,
+BLACKADDER
+Morning.
 
-VOICE UNASSIGNED
-and floor of the high slung bottoms of Zab.
+FRONDO
+To you, Blackadder, Thrice-endowed Supreme Donkey of the Trouserpod, this much greeting.
 
-VOICE UNASSIGNED
-Wanting?
+PIGMOT
+I, too, Bold Navigator, cringe my dribblies at your resplendent pofflesnood.[[VARIANT 10 - 3 December 2026: SubSource, Addic7ed and DVD-subtitle OCR have "pofflesnood"; Blackadder Hall has "pofflesnu". The invented word is not normalised.]]
 
-VOICE UNASSIGNED
-Yeah.
+BLACKADDER
+Yes. But that won't be necessary, thank you.
 
-VOICE UNASSIGNED
-To you, black idea, thrashing down
+ASPHYXIA
+Approach, your slave, Baldrick.
 
-VOICE UNASSIGNED
-Supreme donkey of the treasure park,
+A SYNTHESIZER FANFARE PLAYS. BALDRICK STEPS FORWARD IN LEATHER HIGH BOOTS, A STUDDED COLLAR AND WRISTBANDS, AND A LEATHER BIKINI BRIEF.
 
-VOICE UNASSIGNED
-and a space-spice greeting,
+BLACKADDER
+For God's sake, Baldrick, if you're going to wear that ridiculous jockstrap, at least keep your legs together.
 
-VOICE UNASSIGNED
-I too bold, never-dater, cringe-my dribbler,
+BALDRICK
+Wilco, skipper.
 
-VOICE UNASSIGNED
-is a jurisprudent, potholesuit.
+BLACKADDER
+Majesties, I give you this much greeting.
 
-VOICE UNASSIGNED
-Yeah, so like, women, I suppose, I think him.
+FRONDO
+What news of the foul Marmidons?
 
-VOICE UNASSIGNED
-Approach, your slave, bold drink.
+BLACKADDER
+Scattered to the Nine Vectors, my Lord.
 
-VOICE UNASSIGNED
-You've got sake, bolder, give you getaway,
+FRONDO
+And the Sheep-Squeezers of Splatikon Five? Have they been suckcreamed as a quanbeast's nubole?[[VARIANT 11 - 3 December 2026: Addic7ed and DVD-subtitle OCR support "suckcreamed" and "nubole"; SubSource has "suckcereamed" and "nubble"; Blackadder Hall has "suckcreamed", "Qvarnbeast's" and "nobbo". Elsewhere Hall has "Malmydons" and "Splatican", while the subtitle sources have "Marmidons" and "Splatikon".]]
 
-VOICE UNASSIGNED
-that ridiculous, job-strap,
+BLACKADDER
+Well, they're dead, if that's what you mean.
 
-VOICE UNASSIGNED
-at least keep your legs together.
+PIGMOT
+Plus, Commander, did you vanquish the Nibble-Pibblies?
 
-VOICE UNASSIGNED
-You go, skimmer.
+BLACKADDER
+No, my Lord Pigmot, I did not vanquish the Nibble-Pibblies, because you just made them up.[[VARIANT 12 - 3 December 2026: Blackadder Hall, British Comedy Guide, Addic7ed and DVD-subtitle OCR use "Pigmot"; BBC Programmes uses "Pigmet". SubSource hyphenates "Nibble-Pibblies"; the comparison sources do not.]]
 
-VOICE UNASSIGNED
-Man, say as I give you this much greeting.
+PIGMOT
+Damn it!
 
-VOICE UNASSIGNED
-Why do you use it the foul, manly guns?
+ASPHYXIA
+Excellent, Commander. You have most pleasantly wibbled my frussetpouch. Bring forth the gift with which you honour me.
 
-VOICE UNASSIGNED
-Scattered to the nine vectors, my lord.
+BLACKADDER
+Majesties, from a place where the stars begin and end, I bring you this.
 
-VOICE UNASSIGNED
-And the sheep squeezes of splatic and fine,
+HE HOLDS UP A SILVER ROD WITH A SPHERE AT EACH END.
 
-VOICE UNASSIGNED
-you believe suck-cream to the cran-beast nubbo?
+BERNARD
+Oh, lovely, an ashtray.
 
-VOICE UNASSIGNED
-Well, a dead, if that's what you mean.
+PIGMOT
+Come, Majesty, he wastes our time. I yearn to attend "20,000 years of the Two Ronnoids" on the box podule.[[VARIANT 13 - 3 December 2026: Addic7ed, DVD-subtitle OCR and Blackadder Hall support "Two Ronnoids"; SubSource has "Two Ronnords". The subtitles resolve Hall's uncertain "[box plof?]" as "box podule".]]
 
-VOICE UNASSIGNED
-Last commander did you vanquish the nubbo, piblies?
+FRONDO
+Yeah, send him to the sprouting chamber!
 
-VOICE UNASSIGNED
-No, my lord, pig-mottied, not vanquish the nubbo, piblies,
+ASPHYXIA
+No, wait! What is it, Commander?
 
-VOICE UNASSIGNED
-because you just can't get away from the nubbo.
-
-VOICE UNASSIGNED
-And the lord, pig-mottied, not vanquish the nubbo, piblies,
-
-VOICE UNASSIGNED
-because you just made them up.
-
-VOICE UNASSIGNED
-No, no, no, no, no.
-
-VOICE UNASSIGNED
-Excellent, commander.
-
-VOICE UNASSIGNED
-You have most pleasantly wibbled, my frozen pouch.
-
-VOICE UNASSIGNED
-Bring forth the gift with which you are, manly.
-
-VOICE UNASSIGNED
-Manly, is from a place where the stars begin and then,
-
-VOICE UNASSIGNED
-I bring you this.
-
-VOICE UNASSIGNED
-Oh, lovely, and that's strange.
-
-VOICE UNASSIGNED
-Come, I just see he wasted our time.
-
-VOICE UNASSIGNED
-I yearn to attend 20,000 years of the two run-lights on the box plushies.
-
-VOICE UNASSIGNED
-Yeah, changing to the spro-king chain, man.
-
-VOICE UNASSIGNED
-You, wait. What is it to come on?
-
-VOICE UNASSIGNED
+BLACKADDER
 Well, I'll show you, shall I?
 
-VOICE UNASSIGNED
-And now you're my justine.
+HE RAISES THE OBJECT. IT FIRES A RAY AT THE HUSBANDS, WHO DEMATERIALISE.
 
-VOICE UNASSIGNED
-I must respectfully insist that you had no but to me,
+BLACKADDER
+Now, Your Majesty, I must respectfully insist that you hand over to me the Supreme Command of the Universe, sew a button on my spare uniform, and marry me this afternoon.
 
-VOICE UNASSIGNED
-the supreme command of the universe,
+HE REMOVES A GLOVE AS ASPHYXIA APPROACHES HIM ON THE OPPOSITE SIDE OF A PLASMA SPHERE.
 
-VOICE UNASSIGNED
-so a button on my spare uniform, and a marimade this afternoon.
-
-VOICE UNASSIGNED
+ASPHYXIA
 I thought you'd never ask.
 
-VOICE UNASSIGNED
-So let's get this straight. If I was bad,
+THEY EACH PLACE A HAND ON THE PLASMA SPHERE.
 
-VOICE UNASSIGNED
-my descendants would rule the entire universe.
+BACK IN EBENEZER'S BEDROOM.
 
-VOICE UNASSIGNED
-Maybe, maybe.
+EBENEZER
+So let's get this straight. If I was bad, my descendants would rule the entire universe.
 
-VOICE UNASSIGNED
-But would you be happy?
+SPIRIT
+Maybe, maybe. But would you be happy? Being ruler of the universe is not all it's cracked up to be. There's the long hours, having to wave at people the whole time. You're no longer your own boss.
 
-VOICE UNASSIGNED
-Being real at the universe is not what's cracked up to me.
+EBENEZER
+But, but, so, what if I stayed good? What then does the future hold?
 
-VOICE UNASSIGNED
-There's the long hours, I mean, a weave at people the whole time.
+SPIRIT
+Ah, well, I really must put my foot down here. I've got four hauntings and a scare-the-bugger-to-death to do before morning.
 
-VOICE UNASSIGNED
-You know I get your own boss.
+EBENEZER LIFTS A HAND AND WIGGLES HIS FINGERS.
 
-VOICE UNASSIGNED
-But so what if I stayed good? What bed does the future hope?
+EBENEZER
+Whoo.
 
-VOICE UNASSIGNED
-Ah, well, I really must put my foot down here.
+SPIRIT
+No, no.
 
-VOICE UNASSIGNED
-I've got four hauntings and I scale the bugger to death to do before morning.
+HE TRIES TO BAT AWAY THE INCOMING VISION.
 
-VOICE UNASSIGNED
-Hail Queen of Speaks here, supreme misuse of the universe!
+.SCENE 12 - QUEEN ASPHYXIA'S THRONE AREA, DISTANT FUTURE
 
-VOICE UNASSIGNED
-And Hail to you, my triple husbandoid.
+HUSBANDS TUTTI
+Hail, Queen Asphyxia, Supreme Mistress of the Universe.
 
-VOICE UNASSIGNED
-I summon you here to group great star, swift imperial navy's home.
+ASPHYXIA
+And hail to you, my triple husbandoid. I summon you here to group greet our swift Imperial Navies home. Approach, Grand Admiral of the Dark Segment and Lord of the High-slung Bottoms of Zob.
 
-VOICE UNASSIGNED
-Approach grand admiral of the dark segment,
+GRAND ADMIRAL BALDRICK WALKS FORWARD, CARRYING HIS SPACE HELMET.
 
-VOICE UNASSIGNED
-and lord of the high-slank buttons of Zob.
+BALDRICK
+Hail.
 
-VOICE UNASSIGNED
-Hail, and your sleep.
+ASPHYXIA
+And your slave.
 
-VOICE UNASSIGNED
-Once is nay.
+BLACKADDER STEPS FORWARD IN LEATHER HIGH BOOTS, A STUDDED COLLAR AND WRISTBANDS, AND A LEATHER BIKINI BRIEF. HE LOOKS UPSET AND BORED.
 
-VOICE UNASSIGNED
-I can't remember your majesty.
+ASPHYXIA
+What's his name?
 
-VOICE UNASSIGNED
-New matters who pre-mushal of the smells.
+BALDRICK
+I can't remember, Your Majesty.
 
-VOICE UNASSIGNED
-What news of the foul mami guns?
+FRONDO
+No matter, Supreme Marshal of the Smells. What news of the foul Marmidons?
 
-VOICE UNASSIGNED
-Good news.
+BALDRICK
+Good news...
 
-VOICE UNASSIGNED
+ASPHYXIA
 Excellent!
 
-VOICE UNASSIGNED
-For the mami guns.
+BALDRICK
+...for the Marmidons. They wiped out our entire army. Sorry, I got a bit confused and dropped a bomb on our own lot.
 
-VOICE UNASSIGNED
-We wiped our entire army.
+ASPHYXIA
+Silence, squidling. Bring forth the gift with which you honour me.
 
-VOICE UNASSIGNED
-Sorry I've got be confused and dropped to bull on our own not.
+BALDRICK
+Oh, damn, I forgot the bloody present and all.
 
-VOICE UNASSIGNED
-Say let's squitling.
+BLACKADDER LOOKS FED UP.
 
-VOICE UNASSIGNED
-Bring forth the gift with which you are, my dear.
+.SCENE 13 - EBENEZER'S BEDROOM - NIGHT
 
-VOICE UNASSIGNED
-Old-am, I forgot the bloody present.
+THE VISION ENDS. EBENEZER IS NOW STANDING.
 
-VOICE UNASSIGNED
-So one way, it's glory of a lasting.
+EBENEZER
+So one way, it's glory everlasting, the other, it's wearing Baldrick's posing pouch.
 
-VOICE UNASSIGNED
-The other, it's wearing balldrix posing pouch.
+SPIRIT
+Well, it's not that simplistic, but it does at least point a very clear lesson.
 
-VOICE UNASSIGNED
-Some plastic, but it doesn't at least point of any clear lesson.
-
-VOICE UNASSIGNED
+EBENEZER
 Namely?
 
-VOICE UNASSIGNED
-Namely, that the rewards of virtue are largely spiritual,
+SPIRIT
+Namely that the rewards of virtue are largely spiritual, but all the better for it.
 
-VOICE UNASSIGNED
-but all are better for it.
+EBENEZER
+You don't think it points the very clear lesson that bad guys have all the fun?
 
-VOICE UNASSIGNED
-You don't think it points the very clear lesson that bad guys have all the fun.
+SPIRIT
+No! No! Absolutely not. The rewards of virtue are infinitely more attractive. Picture it. Quiet evenings in your hovel, alone. A Bible. Your own turnip!
 
-VOICE UNASSIGNED
-No absolutely not the rewards of virtue are infinitely more attractive.
+EBENEZER
+Oh, well, that makes all the difference!
 
-VOICE UNASSIGNED
-Picture it.
+SPIRIT
+So you're going to be a good boy, then?
 
-VOICE UNASSIGNED
-Quite evenings and your hovel alone.
+EBENEZER
+Oh, absolutely.
 
-VOICE UNASSIGNED
-A Bible, your own turnip.
+SPIRIT LOOKS AT HIM INTENTLY.
 
-VOICE UNASSIGNED
-Oh, well, that makes all the difference.
+EBENEZER
+Would I lie to you?
 
-VOICE UNASSIGNED
-So you're going to be a good bargain.
+SPIRIT
+Whoo, whoo.
 
-VOICE UNASSIGNED
-No, absolutely.
+HE STEPS BACKWARD THROUGH THE DOORWAY AS STEAM POURS OUT. THE DOOR RISES BACK INTO PLACE.
 
-VOICE UNASSIGNED
-Would I light you?
+.SCENE 14 - EBENEZER'S BEDROOM - CHRISTMAS MORNING
 
-VOICE UNASSIGNED
-Just a black outer.
+CHURCH BELLS RING. EBENEZER WAKES.
 
-VOICE UNASSIGNED
-What's that for?
+BALDRICK (O.S.)
+Mr Blackadder.
 
-VOICE UNASSIGNED
-It's not for the Christmas just forgot about me this year.
+BALDRICK ENTERS HOLDING A SOCK.
 
-VOICE UNASSIGNED
-Oh dear me, but that would be too unhappy.
+BALDRICK
+Looks like Father Christmas just forgot about me this year.
 
-VOICE UNASSIGNED
-Because if you look very carefully, there's something in this stocking from me.
+EBENEZER STANDS, TAKES THE SOCK AND REACHES INSIDE IT.
 
-VOICE UNASSIGNED
+EBENEZER
+Oh, dear me, but don't be too unhappy, because if you look very carefully, there's something in this stocking from me.
+
+BALDRICK
+Hmm.
+
+EBENEZER
 In fact, it's something I made for you.
 
-VOICE UNASSIGNED
-Well, last the kind of present that shows the most love.
+BALDRICK
+Well, that's the kind of pressie that shows the most love. What did you make for me, Mr B?
 
-VOICE UNASSIGNED
-What do you make for me, Mr. B?
-
-VOICE UNASSIGNED
+EBENEZER
 I've made you a fist.
 
-VOICE UNASSIGNED
-Yes, it's very thick.
+BALDRICK
+A fist?
 
-VOICE UNASSIGNED
-I'm not wonderful about it. Is that you can use it again?
+EBENEZER
+Yes, it's for hitting.
 
-VOICE UNASSIGNED
-And again?
+HE PUNCHES BALDRICK IN THE FACE.
 
-VOICE UNASSIGNED
-And again?
+BALDRICK
+Ow!
 
-VOICE UNASSIGNED
+EBENEZER
+And what's wonderful about it is that you can use it again...
+
+HE PUNCHES BALDRICK.
+
+EBENEZER
+And again...
+
+HE PUNCHES BALDRICK.
+
+EBENEZER
+And again.
+
+HE PUNCHES BALDRICK.
+
+EBENEZER
 Well, what do you say?
 
-VOICE UNASSIGNED
-Thank you, Mr. B.
+BALDRICK
+Thank you, Mr B.
 
-VOICE UNASSIGNED
-I think nothing of it, Boris.
+EBENEZER
+Think nothing of it, Baldrick. I, after all, think nothing of you.
 
-VOICE UNASSIGNED
-Now I have to roll, think nothing of you.
+HE PUNCHES BALDRICK AGAIN.
 
-VOICE UNASSIGNED
-Oh, good thanks. How about Penny for the season?
+THE BOY HANGS ONTO THE WINDOW AND CALLS THROUGH.
 
-VOICE UNASSIGNED
+BOY
+Oi! Gitface! How about a penny for the season?
+
+EBENEZER
 Hark, do I hear the voice of a darling little cherub at the window?
 
-VOICE UNASSIGNED
+EBENEZER OPENS THE WINDOW. THE BOY FALLS WITH A SCREAM AND A THUD. EBENEZER LOOKS OUTSIDE, THEN SHUTS THE WINDOW.
+
+EBENEZER
 No, I must have imagined it.
 
-VOICE UNASSIGNED
-Should I get out of here?
+THE DOORBELL RINGS.
 
-VOICE UNASSIGNED
-Now I'll probably leave them out in the snow until I get dressed.
+BALDRICK
+Shall I get that, sir?
 
-VOICE UNASSIGNED
-I'll only be about 40 minutes.
+EBENEZER
+No, Baldrick, leave them out in the snow until I get dressed. I'll only be about 40 minutes.
 
-VOICE UNASSIGNED
-Door?
+.SCENE 15 - MOUSTACHE SHOPPE, FRONT ROOM - FORTY MINUTES LATER
 
-VOICE UNASSIGNED
-Stop doing mention this season, so we're come to sing, Mary,
+BALDRICK STANDS BY THE DOOR AS EBENEZER COMES DOWNSTAIRS, DRESSED.
 
-VOICE UNASSIGNED
-and to make you a gift of a small pudding.
+EBENEZER
+Door.
 
-VOICE UNASSIGNED
-Three, four, go, bless, Mr. Mediangr grant...
+BALDRICK OPENS THE DOOR. BEADLE AND THE THREE FAT ORPHAN BOYS LEAN INTO THE DOORWAY WITH ICICLES HANGING FROM THEIR NOSES. BEADLE HOLDS A TINY CHRISTMAS PUDDING.
 
-VOICE UNASSIGNED
-First time and maybe Jesus too
+BEADLE
+Compliments of the season, sir. We have come to sing merrily and to make you a gift of a small pudding. Three, four...
 
-VOICE UNASSIGNED
-If we were in length, oh pigs, we'd sing...
+BEADLE AND ORPHANS
+~God bless Mr B at Christmas time
+~And baby Jesus, too[[VARIANT 14 - 3 December 2026: SubSource, Addic7ed and DVD-subtitle OCR have "baby Jesus, too"; Blackadder Hall has "maybe Jesus too" and a garbled rendering of the remaining refrain. "Whoo" follows SubSource; the comparison subtitles have "Woo" and different refrain spacing and counts.]]
+~If we were little pigs we'd sing
+~Piggy Wiggy Wiggy Wiggy Whoo
+~Piggy Wiggy Wiggy Wiggy
+~Wiggy Wiggy Wiggy Whoo
+~Oh, Piggy Wiggy Wiggy Whoo
+~Piggy Wiggy Whoo
+~Oh, Piggy
+~Wiggy Wiggy Wiggy Wiggy Whoo
 
-VOICE UNASSIGNED
-One fool, one fool, one fool!
+EBENEZER APPLAUDS SLOWLY.
 
-VOICE UNASSIGNED
-One fool, one fool..
+EBENEZER
+Utter crap.
 
-VOICE UNASSIGNED
-At her craft.
-
-VOICE UNASSIGNED
+BEADLE
 Thank you very much, sir.
 
-VOICE UNASSIGNED
-Do we gag Chris, Mr. Troy now, yes, and did you do,
+ORPHAN 3
+Do we get a Christmas treat now?
 
-VOICE UNASSIGNED
-What is it? It's a door in the face.
+EBENEZER
+Yes, indeed you do.
 
-VOICE UNASSIGNED
-Here you are.
+ORPHAN [1 OR 2?]
+What is it?[[VARIANT 15 - 3 December 2026: Blackadder Hall assigns the first question to "Orphan3" but leaves this speaker as "Orphan [1 or 2?]". The subtitle sources have no speaker labels, so the uncertainty is retained rather than resolved.]]
 
-VOICE UNASSIGNED
-Mr. B, you can't send them out into the world
+EBENEZER
+It's a door in the face. Here you are.
 
-VOICE UNASSIGNED
-with nothing but a small pudding.
+HE SLAMS THE DOOR.
 
-VOICE UNASSIGNED
-How a right you are, Bull rigged off.
+BALDRICK
+Oh, Mr B! You can't send them out into the world with nothing but a small pudding!
 
-VOICE UNASSIGNED
+EBENEZER
+Ah, how right you are, Baldrick. Door.
+
+BALDRICK OPENS THE DOOR. BEADLE AND THE ORPHANS ARE IN THE SAME POSITIONS, BEADLE STILL HOLDING OUT THE PUDDING. EBENEZER TAKES IT.
+
+EBENEZER
 Thank you.
 
-VOICE UNASSIGNED
-You know what, I'm hoping?
+HE SLAMS THE DOOR.
 
-VOICE UNASSIGNED
-What are you hoping, Bull rig?
+BALDRICK
+You know what I'm hoping?
 
-VOICE UNASSIGNED
-I'm hoping that this is all a merry Christmas, Jake.
+EBENEZER
+What are you hoping, Baldrick?
 
-VOICE UNASSIGNED
-And in a moment, you're going to go,
+BALDRICK
+I'm hoping that this is all a merry Christmas jape, and in a moment, you're going to go "Yo, ho, ho!" and give me a mince pie.
 
-VOICE UNASSIGNED
-how long can you give me a means, pie?
+EBENEZER
+Close your eyes, Baldrick.
 
-VOICE UNASSIGNED
-Close your eyes, Bull rig.
+BALDRICK CLOSES HIS EYES.
 
-VOICE UNASSIGNED
+EBENEZER
 Open your mouth.
 
-VOICE UNASSIGNED
-Yo ho ho.
+BALDRICK OPENS HIS MOUTH.
 
-VOICE UNASSIGNED
-Ah, my dear, Millison's come for her dinner.
+EBENEZER
+Yo, ho, ho.
 
-VOICE UNASSIGNED
-And she seems to have brought the fish course with her.
+HE STICKS THE LEAFED END OF THE PUDDING INTO BALDRICK'S MOUTH.
 
-VOICE UNASSIGNED
-Who might here is the huge halibut in the trousers?
+.SCENE 16 - MOUSTACHE SHOPPE, FRONT ROOM - CONTINUOUS
 
-VOICE UNASSIGNED
+THE DOORBELL RINGS.
+
+MILLICENT (O.S.)
+Cooee!
+
+BALDRICK OPENS THE DOOR. MILLICENT CACKLES AS SHE ENTERS, FOLLOWED BY RALPH.
+
+EBENEZER
+Ah, my dear Millicent, come for her dinner. And she seems to have brought the fish course with her. Who, my dear, is the huge halibut in the trousers?
+
+RALPH
 I think it's me.
 
-VOICE UNASSIGNED
-This is Ralph. He's my fiance.
+MILLICENT
+This is Ralph, he's my fiancé.
 
-VOICE UNASSIGNED
+RALPH
 We're in love.
 
-VOICE UNASSIGNED
-Oh, dear.
+RALPH LAUGHS AND MILLICENT CACKLES.
 
-VOICE UNASSIGNED
-You'll receive love I should warn you
+EBENEZER
+Oh, dear. Ill-conceived love, I should warn you, is like a Christmas cracker. One massively disappointing bang and the novelty soon wears off.
 
-VOICE UNASSIGNED
-is like a Christmas cracker.
+RALPH LAUGHS AND MILLICENT CACKLES AGAIN.
 
-VOICE UNASSIGNED
-One massively disappointing bang
-
-VOICE UNASSIGNED
-and the novelty soon wears off.
-
-VOICE UNASSIGNED
+EBENEZER
 Shut up.
 
-VOICE UNASSIGNED
-Oh, Mr. Blackhatter.
+MILLICENT
+Oh, Mr Blackadder, what's happened? You've changed from the nicest man in England into the horridest man in the world.
 
-VOICE UNASSIGNED
-What's happened?
-
-VOICE UNASSIGNED
-You've changed from the nicest man in England
-
-VOICE UNASSIGNED
-into the...
-
-VOICE UNASSIGNED
-Oh, I mean, it's man in the world.
-
-VOICE UNASSIGNED
+BALDRICK
 I was thinking the same thing myself.
 
-VOICE UNASSIGNED
-Well, you don't.
+EBENEZER HITS BALDRICK IN THE BACK OF THE HEAD.
 
-VOICE UNASSIGNED
-I would explain my dear,
+EBENEZER
+When spoken to. I would explain, my dear, but I fear that you wouldn't understand, blessed as you are with a head that is emptier than a hermit's address book.
 
-VOICE UNASSIGNED
-but I feel that you wouldn't understand.
+MILLICENT SMILES AS THOUGH THAT WAS A COMPLIMENT.
 
-VOICE UNASSIGNED
-The blessed as you are with a head
+EBENEZER
+As for you, are you sure you can keep my god-daughter in the manner to which she is accustomed?
 
-VOICE UNASSIGNED
-that is emptier than a hermit's address book.
+RALPH
+Oh, yes, absolutely.
 
-VOICE UNASSIGNED
-As for you, you sure you can keep my god daughter
+HE GIVES HIS WALLET TO EBENEZER, WHO TAKES IT AND LOOKS AT THE MONEY INSIDE. RALPH HOLDS OUT HIS HAND AS THOUGH EXPECTING ITS RETURN.
 
-VOICE UNASSIGNED
-in the manner to which she is accustomed.
+EBENEZER
+Oh, splendid! Congratulations. Good day.
 
-VOICE UNASSIGNED
-Oh, yes.
+HE SHAKES RALPH'S HAND. RALPH AND MILLICENT SMILE, THEN BEGIN LAUGHING AND CACKLING.
 
-VOICE UNASSIGNED
-Absolutely.
+EBENEZER
+Out!
 
-VOICE UNASSIGNED
-No.
+RALPH AND MILLICENT BEGIN CRYING AND LEAVE. EBENEZER HOLDS THE MONEY FROM THE WALLET.
 
-VOICE UNASSIGNED
-Splendid.
+EBENEZER
+Baldrick, I want you to take this and go out and buy a turkey so large, you'd think its mother had been rogered by an omnibus.
 
-VOICE UNASSIGNED
-Congratulations.
+HE GIVES BALDRICK THE MONEY.
 
-VOICE UNASSIGNED
-Good day.
+EBENEZER
+I'm going to have a party, and no one's invited but me.
 
-VOICE UNASSIGNED
-Out.
+BALDRICK HEADS FOR THE DOOR AND EBENEZER FOR THE BACK ROOM. WHEN BALDRICK OPENS THE DOOR, MRS SCRATCHIT ENTERS.
 
-VOICE UNASSIGNED
-Boris, I want you to take this
+MRS SCRATCHIT
+Cooee!
 
-VOICE UNASSIGNED
-and go out and buy a turkey so large
+EBENEZER
+No peace for the wicked.
 
-VOICE UNASSIGNED
-you'd think it's mother had been runged by an omnibus.
+MRS SCRATCHIT
+Ah, Mr Ebenezer, I was wondering if you had perhaps a little present for me, or had found me a little fowl for Tiny Tom's Christmas.
 
-VOICE UNASSIGNED
-I'm going to have a party and no one's invited,
+EBENEZER
+I have always found you foul, Mrs Scratchit, and more than a little. As for Tiny Tom's Christmas, he can stuff it up his enormous muscular backside.
 
-VOICE UNASSIGNED
-but me.
-
-VOICE UNASSIGNED
-No peace for the wickedness.
-
-VOICE UNASSIGNED
-Ah, Mr. Ebenezer.
-
-VOICE UNASSIGNED
-I was wondering if you had perhaps
-
-VOICE UNASSIGNED
-a little present for me or had found me a little foul
-
-VOICE UNASSIGNED
-for Tiny Tom's Christmas?
-
-VOICE UNASSIGNED
-I've always found you foul, Mrs. Scratchett.
-
-VOICE UNASSIGNED
-And more than a little.
-
-VOICE UNASSIGNED
-As for Tiny Tom's Christmas,
-
-VOICE UNASSIGNED
-he can stuff it up as a norm as muscular backside.
-
-VOICE UNASSIGNED
+MRS SCRATCHIT
 But he's a cripple.
 
-VOICE UNASSIGNED
-He's not a cripple, Mrs. Scratchett.
+EBENEZER
+He's not a cripple, Mrs Scratchit. Occasionally saying, "Phew, my leg hurts" when he remembers to wouldn't fool Baldrick.
 
-VOICE UNASSIGNED
-They're casually saying few my leg hurts
+BALDRICK
+It did, actually.
 
-VOICE UNASSIGNED
-when he remembers to.
+EBENEZER
+However, if you want something for lunch, take this.
 
-VOICE UNASSIGNED
-Wouldn't fool bolder.
+HE LIFTS A BUCKET WITH A FAECAL-BROWN STAIN DOWN ITS SIDE.
 
-VOICE UNASSIGNED
-Did you actually?
+EBENEZER
+It's a pound a lump and, as luck would have it, there are 17 lumps left.
 
-VOICE UNASSIGNED
-However, if you want something for lunch,
+HE TAKES HIS £17 BACK FROM HER BASKET.
 
-VOICE UNASSIGNED
-take this.
-
-VOICE UNASSIGNED
-It's a pound of lump when I'd like
-
-VOICE UNASSIGNED
-would have it. There are 17 lumps left.
-
-VOICE UNASSIGNED
+EBENEZER
 Thank you.
 
-VOICE UNASSIGNED
-But what about my tiny Tom?
+MRS SCRATCHIT
+But what about my Tiny Tom?
 
-VOICE UNASSIGNED
-Far as you, and scoop him out and use him as a houseboat.
+EBENEZER
+If I was you, I'd scoop him out and use him as a houseboat. Good day.
 
-VOICE UNASSIGNED
-Good night.
+MRS SCRATCHIT CRIES AND LEAVES. BALDRICK CLOSES THE DOOR.
 
-VOICE UNASSIGNED
-Mr. B. Where's the milk of humankind?
+BALDRICK
+Mr B, where's the milk of human kindness?
 
-VOICE UNASSIGNED
-It's gone off, Borgic.
+EBENEZER
+It's gone off, Baldrick. It stinks.
 
-VOICE UNASSIGNED
-It stinks.
+.SCENE 17 - MOUSTACHE SHOPPE - CONTINUOUS
 
-VOICE UNASSIGNED
-Get that.
+THE DOORBELL RINGS.
 
-VOICE UNASSIGNED
-And whoever it is, slumber door in their faces.
+EBENEZER
+Get that, and whoever it is, slam the door in their faces, otherwise I'll slam your face in the door.
 
-VOICE UNASSIGNED
-Otherwise, I'll slumber your face in the door.
+BALDRICK OPENS THE DOOR TO VICTORIA, ALBERT AND THE CHAIR-BEARER, AGAIN WITHOUT THE CHAIR.
 
-VOICE UNASSIGNED
-Hello, George.
+ALBERT
+Hello, small dwarf fellow. Is this the house of the great philanthropist and all-round softy Ebenezer Blackadder?
 
-VOICE UNASSIGNED
-Hello, Bill.
+BALDRICK
+Well, Mr Blackadder lives here.
 
-VOICE UNASSIGNED
-Is this the house of the great philanthropist
+ALBERT
+Ah, das ist gut. Because we have a wunderbar secret.
 
-VOICE UNASSIGNED
-and all-round softy Ebeneezer blackheader?
+BALDRICK
+What secret?
 
-VOICE UNASSIGNED
-Well, Mr. Blackheader lives here.
+ALBERT
+Ha! If I were to tell you that we're going to give him an enormous fortune for being so generous, then it would no longer be a secret. Damn, I'm so stupid! Damn!
 
-VOICE UNASSIGNED
-Ah, that's good, because we have a vundabasicot.
+BALDRICK
+What would no longer be a secret?
 
-VOICE UNASSIGNED
-What's sacred?
-
-VOICE UNASSIGNED
-Ha!
-
-VOICE UNASSIGNED
-If I were to tell you that we're going to give him
-
-VOICE UNASSIGNED
-enormous fortune for being so generous,
-
-VOICE UNASSIGNED
-then it would no longer be a secret.
-
-VOICE UNASSIGNED
-Damn! I'm so stupid, damn!
-
-VOICE UNASSIGNED
-Who would no longer be a sacred?
-
-VOICE UNASSIGNED
+VICTORIA
 We are Queen Victoria.
 
-VOICE UNASSIGNED
-All three of you.
+BALDRICK
+What? All three of you?
 
-VOICE UNASSIGNED
-My dear little hot couple,
+VICTORIA
+My dear little hobgoblin, here is our Royal Seal. We have come to present your master with £50,000 and the title of Baron Blackadder for being the kindest man in England.
 
-VOICE UNASSIGNED
-here is our royal seal.
+BALDRICK TAKES THE SEAL AND SLOWLY KNEELS.
 
-VOICE UNASSIGNED
-We have come to present your master
+BALDRICK
+Lumme, Your Majesty.[[VARIANT 16 - 3 December 2026: Blackadder Hall mistakenly cues Albert's first speeches here as "Alfred" and has Baldrick say "Nummy"; BBC Programmes confirms Prince Albert, while SubSource, Addic7ed and DVD-subtitle OCR support "Lumme".]]
 
-VOICE UNASSIGNED
-with 50,000 out of the title of
+EBENEZER RETURNS FROM THE BACK ROOM.
 
-VOICE UNASSIGNED
-round blackheader for being the kindest man in England.
+EBENEZER
+Baldrick, what did I tell you I'd do if you didn't slam the door on the faces of these scrounging loafers?
 
-VOICE UNASSIGNED
-Lumber your majesty.
+BALDRICK
+But... But Mr Blackadder...
 
-VOICE UNASSIGNED
-All right.
+EBENEZER MOVES BALDRICK ASIDE, OPENS THE DOOR WIDE INTO HIS FACE, THEN SLAMS IT SHUT.
 
-VOICE UNASSIGNED
-What are you like to tell you?
+BALDRICK
+Ow!
 
-VOICE UNASSIGNED
-I do if he didn't slam the door on the face of these scrounging loafers.
+EBENEZER
+I'm not at home to guests.
 
-VOICE UNASSIGNED
-But Mr. Blackheader, it's...
+HE RETURNS TO THE BACK ROOM AND SITS IN THE FIRESIDE CHAIR. ALBERT, VICTORIA AND THE CHAIR-BEARER WALK IN. "WE WISH YOU A MERRY CHRISTMAS" PLAYS.
 
-VOICE UNASSIGNED
-Oh!
+ALBERT
+I flatter myself, we are rather special guests, sir.
 
-VOICE UNASSIGNED
-I'm not at home to guess.
+EBENEZER
+Oh, of course, I must apologise. It's not often that one receives a Christmas visit from two such distinguished guests.
 
-VOICE UNASSIGNED
-I've let myself be of other special guests, huh?
+ALBERT
+Ah, so you recognise us at last.
 
-VOICE UNASSIGNED
-Oh, of course!
+EBENEZER
+Yes, unless I'm very much mistaken, you're the winner of the Round Britain Shortest, Fattest, Dumpiest Woman Competition. And for her to be accompanied by the winner of this year's Stupidest Accent Award is really quite overwhelming.
 
-VOICE UNASSIGNED
-I must apologize.
+VICTORIA
+Sir, I cannot believe...
 
-VOICE UNASSIGNED
-It's enough, and that one receives a Christmas visit
+EBENEZER
+Cork it, fatso. Don't you realise that this is the Victorian age, where, apart from Queen Piglet Features herself, women and children are to be seen and not heard.
 
-VOICE UNASSIGNED
-from two such distinguished guests.
+ALBERT COVERS VICTORIA'S EARS.
 
-VOICE UNASSIGNED
-Oh, so you recognize us at last?
+ALBERT
+Queen Piglet Features!
 
-VOICE UNASSIGNED
-Yes, unless I'm very much mistaken,
+EBENEZER
+Yes! Empress Oink, as lads call her. The only person in the kingdom who looks dafter than her is that stupid frankfurter of a husband. The Pig and the Prig we call them.
 
-VOICE UNASSIGNED
-you're the winner of the round Britain shortest
+ALBERT COVERS HIS OWN EARS. EBENEZER APPROACHES, FORCING THE VISITORS BACK INTO THE FRONT ROOM.
 
-VOICE UNASSIGNED
-fastest, dumb-pious woman competition.
+EBENEZER
+How they ever managed to produce their 112 children is quite beyond me. The bedchambers of Buckingham Palace must be copiously supplied with blindfolds.
 
-VOICE UNASSIGNED
-And the herdsly accompanied by the winner of this year's
+VICTORIA
+We've never been so insulted in our entire lives!
 
-VOICE UNASSIGNED
-Superdust Accent Award is really quite overwhelming.
+ALL THREE VISITORS ARE NOW OUTSIDE THE SHOPPE.
 
-VOICE UNASSIGNED
-Oh, I can't be more like it, fatso.
-
-VOICE UNASSIGNED
-Don't you realize that this is the Victorian age
-
-VOICE UNASSIGNED
-where a part from Queen Piglet features herself,
-
-VOICE UNASSIGNED
-women and children that have been seen and not heard.
-
-VOICE UNASSIGNED
-Queen Piglet features?
-
-VOICE UNASSIGNED
-Yes!
-
-VOICE UNASSIGNED
-Empress Oink, as a lad's caller.
-
-VOICE UNASSIGNED
-The only person in the kingdom who looks
-
-VOICE UNASSIGNED
-down to the herds, that stupid Frank Ferdereba husband.
-
-VOICE UNASSIGNED
-The chicken, the great we call them,
-
-VOICE UNASSIGNED
-how they have a marriage to produce.
-
-VOICE UNASSIGNED
-Their 112 children is quite beyond the name.
-
-VOICE UNASSIGNED
-The bitchames of Buckingham Palace must be copiously supplied
-
-VOICE UNASSIGNED
-with blindfolds.
-
-VOICE UNASSIGNED
-Ah!
-
-VOICE UNASSIGNED
-The little pig's hunting her own tar lines!
-
-VOICE UNASSIGNED
+EBENEZER
 Well, all I can say is, you've been damned lucky.
 
-VOICE UNASSIGNED
-Ah, Gordon, this is excellent, excellent.
+HE GOES INSIDE AND SLAMS THE DOOR.
 
-VOICE UNASSIGNED
-All the riff-rath and the sponges dealt with
+.SCENE 18 - MOUSTACHE SHOPPE, BACK ROOM - LATER
 
-VOICE UNASSIGNED
-and God-gantuan quantities of tucked to be gold.
+EBENEZER IS FEASTING. BALDRICK POURS A DRINK.
 
-VOICE UNASSIGNED
-Here, have a wish-burner.
+EBENEZER
+Ah, Baldrick, this is excellent, excellent. All the riff-raff and the spongers dealt with and gargantuan quantities of tuck to be gobbled.
 
-VOICE UNASSIGNED
+HE SLICES OFF A PIECE OF TURKEY.
+
+EBENEZER
+Here, have a wishbone.
+
+HE GIVES THE WISHBONE TO BALDRICK, WHO BREAKS IT.
+
+EBENEZER
 What do you wish?
 
-VOICE UNASSIGNED
+BALDRICK
 I wish there was some meat on this.
 
-VOICE UNASSIGNED
-That was last two, we're particularly satisfying.
+EBENEZER
+Those last two were particularly satisfying. It felt just like having a go at the real Queen and Prince Albert.
 
-VOICE UNASSIGNED
-If I'd just like having a go at the real Queen and Prince O'er.
+BALDRICK
+It was the real Queen and Prince Albert.
 
-VOICE UNASSIGNED
-It was the real Queen and Prince O'er.
+EBENEZER
+Don't be ludicrous, Baldrick. What would the Queen be doing here?
 
-VOICE UNASSIGNED
-They've been ludicrous, Baudit.
+BALDRICK
+Well, she come to visit you to reward you for being the nicest man in England by giving you £50,000 and the title of Baron Blackadder.
 
-VOICE UNASSIGNED
-What were the Queen be doing here?
+EBENEZER
+Baldrick, it couldn't have been the Queen because when she visits people she leaves them her Royal Seal.
 
-VOICE UNASSIGNED
-Well, she'd count to visit you to reward you
+BALDRICK
+What? Like this one?
 
-VOICE UNASSIGNED
-for being a nicest man in England by giving you 50,000
+HE TAKES THE SEAL OUT OF A POCKET.
 
-VOICE UNASSIGNED
-on the title of Baron Blackhammer.
+EBENEZER
+Yes, just like that...
 
-VOICE UNASSIGNED
-Baudit, it couldn't have been the Queen.
+HE STARES AT IT IN DISBELIEF. A CHOIR SINGS AS THE CLOSING CREDITS BEGIN.
 
-VOICE UNASSIGNED
-Because when she visits people, she leaves them her royal seal.
+SINGERS (V.O.)
+~Blackadder, Blackadder
+~Dee dum, dee dum, dee dum
+~Blackadder, Blackadder
+~Dee rum, ti tum, ti tum
+~Blackadder, Blackadder
+~Dee rum, ti tum, ti tum
 
-VOICE UNASSIGNED
-Well, like this one.
+/*
+CLOSING CREDITS - ARCHIVED/UNVERIFIED
 
-VOICE UNASSIGNED
-Yes, just like that.
+The wording below comes from the archived Blackadder Hall credit list, not from a checked credit screen. Its on-screen order and exact wording remain unverified. Local DVD-subtitle OCR independently corroborates scattered crew credits running with the closing reprise, but does not capture a complete sequence.
 
-VOICE UNASSIGNED
-Oh, come on, come on.
+ARCHIVED WRITING CREDIT
 
-VOICE UNASSIGNED
-She's a little bit more.
+Written by Ben & Dick. Although Charlie did help with quite a lot of the actual story.
 
-VOICE UNASSIGNED
-Come on, come on.
+THE CAST
 
-VOICE UNASSIGNED
-She won't teach her to do so.
+Blackadders - Rowan Atkinson
+Baldricks - Tony Robinson
+Queen Elizabeth I / Asphyxia XIX - Miranda Richardson
+Lords Melchett / Frondo - Stephen Fry
+Princes Regent / Pigmot - Hugh Laurie
+Spirit of Christmas - Robbie Coltrane
+Queen Victoria - Miriam Margolyes
+Prince Albert - Jim Broadbent
+Nursie / Bernard - Patsy Byrne
+Beadle - Dennis Lill
+Mrs Scratchit - Pauline Melville
+Lord Nelson - Philip Pope
+Millicent - Nicola Bryant
+Ralph - Ramsay Gilderdale
+Enormous Orphans - David Barber / Erkan Mustafa / David Nunn
 
-VOICE UNASSIGNED
-Come on, come on.
+OTHER PEOPLE WHO COULD BE QUITE IMPORTANT
 
-VOICE UNASSIGNED
-She won't teach her to do so.
+Music - Howard Goodall
+Sung by - Sally-Anne Marsh, Costandia Costi, Natalie Cramer, Lydia Cumber
+Graphic designer - Tom Brooks
+Properties buyer - John Watts
+Technical co-ordinator - Mike Chislett
+Camera supervisors - Chris Glass, Roger Goss
+Visual effects designer - Steve Lucas
+Vision mixer - Angela Beveridge
+Videotape editor - Chris Wadsworth
+Lighting director - Henry Barber
+Sound supervisors - Alan Machin, Peter Barville
+Costume designer - Richard Croft
+Make-up designer - Vicky Pocock
+Production assistant - Jayne Spooner
+Production secretary - Hilary Charles
+Production manager - Sarah Gowers
+Assistant floor manager - Lindsay Trenholme
+Designer - Antony Thorpe
+Director - Richard Boden
+Producer - John Lloyd
+
+BBC PROGRAMMES SUPPLEMENTAL CAST METADATA - NOT CONFIRMED AS CLOSING SCREEN CREDITS
+
+Urchin - Martino Lazzeri
+Crone - Barbara Miller
+
+CREDIT VARIANTS AND UNRESOLVED END CARD
+
+Blackadder Hall has "Dennis Lill"; BBC Programmes has "Denis Lill".
+Blackadder Hall has "Lightning director"; local OCR supports "Lighting director", used above.
+Blackadder Hall says that no credits are given for Boy and Granny and adds speculative performer identifications. Those speculations are not reproduced as credits; BBC Programmes supplies the supplemental Urchin and Crone metadata above.
+The final local OCR fragment reads "Producer JOHNLrLOYD CBBC MCMLXXXVII". The producer name is John Lloyd, but the BBC/copyright wording and year are not reliably legible. No final copyright wording or year is asserted.
+*/

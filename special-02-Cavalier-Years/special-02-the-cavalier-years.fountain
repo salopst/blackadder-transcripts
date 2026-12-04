@@ -9,40 +9,73 @@ Credit: Music by
 Author: Howard Goodall
 Credit: narrated by
 Author: Harry Enfield
-Source: A BBC Television Production for Comic Relief
+Source: BBC One London - A Night of Comic Relief
 Notes:
     UNOFFICIAL TRANSCRIPTION FROM AIRED SHOW
-    Original air date: 5 February 1988 (BBC One - Red Nose Day)
-    Recorded: 10 January 1988
-Copyright: (c) 1988, British Broadcasting Corporation
+    Original air date: 5 February 1988, from 21:30 (BBC One London - A Night of Comic Relief)
+    BBC Programme Index: https://genome.ch.bbc.co.uk/af45bf6d6a83f41688f2dbfd18187ce7
+    Recorded: 10 January 1988 (reported; primary confirmation pending)
 
 /*
 BLACKADDER TRANSCRIPTION SET - SPECIAL 02
 ITEM: Blackadder: The Cavalier Years
 SET VERSION: 1.2
-FILE REV: 1.1
-DATE: 1 December 2026
-STYLE GUIDE: docs/fountain-style-guide.md (version 2.0)
+FILE REV: 1.2
+DATE: 3 December 2026
+STYLE GUIDE: docs/fountain-style-guide.md (version 2.1)
+STATUS: ASR-assisted editorial review of 00:00-15:00, with targeted OCR and metadata checks; not direct human listening/viewing or full visual/credit verification.
+*/
+
+= In November 1648, after Charles I's defeat in the English Civil War, Sir Edmund Blackadder and his servant Baldrick are the King's last two loyalists. Baldrick inadvertently reveals the King's hiding place to Oliver Cromwell, and Edmund must scheme to save the King and himself.
+
+/*
+TRANSCRIPTION NOTES - 3 December 2026
+
+STATUS: ASR-assisted editorial review, not direct human listening/viewing. Dialogue and existing cues were compared with the recording-derived text below; stage business was not exhaustively image-verified.
+
+OFFICIAL METADATA: BBC Programme Index lists A Night of Comic Relief on 5 February 1988 from 21:30 on BBC One London. Its 9.30 Jasper Carrott Meets Blackadder entry calls this "Blackadder - the Cavalier Years" and names Rowan Atkinson, Tony Robinson, Warren Clarke and Stephen Fry.
+https://genome.ch.bbc.co.uk/af45bf6d6a83f41688f2dbfd18187ce7
+The live Genome page returned a human-verification response; the same BBC page was read in this archive:
+https://web.archive.org/web/20250815113113/https://genome.ch.bbc.co.uk/af45bf6d6a83f41688f2dbfd18187ce7
+The BBC Blackadder brand page is https://www.bbc.co.uk/programmes/b006xxw3 but has no Cavalier Years episode entry. British Comedy Guide reports a discrete 21:45 start; the exact special start within the BBC listing's 21:30 segment remains unresolved.
+Secondary synopsis/timing/cast cross-check: https://www.comedy.co.uk/tv/blackadder/episodes/1988/1/
+
+RECORDING COVERAGE: The supplied MKV is 15:04.72. Local Whisper base.en ASR covered three clips, 00:00-05:00, 05:00-10:00 and 10:00-15:00; the final 4.72 seconds were not ASR-covered. Targeted OCR only: opening title at 00:02; DVD-subtitle candidates around 02:24, 09:01-09:06 and 10:02; closing-credit candidates at 14:56, 14:59, 15:02 and 15:04. This was not a full subtitle or image OCR pass.
+
+SOURCE COMPARISON: The draft was also checked against Ron O'Dell's archived transcript, revision 30 April 2002:
+https://web.archive.org/web/20081218014628/http://www.blackadderhall.com/specials/3.html
+The opening title and narration were restored from ASR and that archive; its `descendent` spelling is retained. DVD subtitles establish `shall` and `once you've`; ASR supports `they'll`, `haven't they` and the missing article in `a large pumpkin`. `Wolf Scheme` and `metely` are retained without normalisation.
+
+UNVERIFIED FIELDS: The 10 January recording date remains reported only. The BBC listing verifies the four principal cast members, not the crew. Secondary references corroborate the writers and Harry Enfield as narrator; director, producer, music and all screen-credit wording remain unverified. The prior production/copyright wording was not established, so Source now follows the BBC listing and the unsupported Copyright field is omitted. Hugh Laurie and Tim McInnerny are reported in the local cast reference but were not established by this review; neither identification is asserted. Closing-credit status appears after Scene 7.
 */
 
 /*
 DRAMATIS PERSONAE
 
-NARRATOR: The Narrator (Harry Enfield)
+NARRATOR (V.O.): Narrator (Harry Enfield, secondary cast reference; screen credit unverified)
 EDMUND: Sir Edmund Blackadder (Rowan Atkinson)
-BALDRICK: Baldrick, Esquire / Sod-Off Baldrick (Tony Robinson)
+BALDRICK: Baldrick (Tony Robinson)
 CROMWELL: Oliver Cromwell (Warren Clarke)
 KING CHARLES: King Charles I of England (Stephen Fry)
-ROUNDHEAD: Roundhead with Cromwell [uncredited] (Hugh Laurie)
-CROWD VOICE: Person Shouting in Crowd [uncredited] (Tim McInnerny)
+HOODED MAN: Edmund disguised as a priest (Rowan Atkinson)
+GUARD: Guard delivering the jury's verdict; performer unverified
+FOOTMAN: Messenger delivering the execution notice; performer unverified
+ROUNDHEAD: Roundhead attending Cromwell; performer unverified
+EDMUND (O.S.): Sir Edmund Blackadder, off screen (Rowan Atkinson)
+CROWD (O.S.): Crowd outside the Tower; performers unverified
+ROUNDHEAD (O.S.): Voice outside Blackadder Hall; performer unverified
 */
 
-= 15-minute Comic Relief special, set in November 1648 during the last days of the English Civil War. Sir Edmund Blackadder and his servant, Baldrick, are the last two men loyal to the defeated King Charles I. Owing to a misunderstanding between Oliver Cromwell and Baldrick, the King is arrested and sent to the Tower of London.
+>BLACKADDER<
 
+>THE CAVALIER YEARS<
+
+NARRATOR (V.O.)
+In 1648, King Charles was in flight from the wrath of Cromwell and his Roundheads. Only two men remained faithful, risking certain death by their fidelity to the Crown. One was the sole descendent of a great historical English dynasty - his name, Sir Edmund Blackadder. The other was the sole descendent of an unfortunate meeting between a pig-farmer and a bearded lady. History has, quite rightly, forgotten his name.
 
 .SCENE 1 - KITCHEN, BLACKADDER HALL - 1648
 
-BALDRICK IS CHOPPING VEGETABLES BY A ROARING FIRE. EDMUND ENTERS.
+BALDRICK IS CUTTING HEADS OFF FISH BY A ROARING FIRE. EDMUND ENTERS.
 
 EDMUND
 Baldrick!
@@ -51,13 +84,13 @@ BALDRICK
 Yes, sir.
 
 EDMUND
-Get me some mulled ale, will you. I'm freezing.
+Get me some mulled ale, will you? I'm freezing.
 
 BALDRICK
 How's the King, sir?
 
 EDMUND
-Uhm. About as comfortable as can be expected for a man who's spending the winter in a blackcurrant bush.
+Erm, about as comfortable as can be expected for a man who's spending the winter in a blackcurrant bush.
 
 BALDRICK
 Do you think the Roundheads will find him?
@@ -89,11 +122,11 @@ Hahahaha. Right, Baldrick, I'm off to answer the call of nature. If by any freak
 EDMUND EXITS.
 
 BALDRICK
-Yessir.
+Yes, sir.
 (singing)
-Greensleeves is...
+~Greensleeves is...
 
-BALDRICK IS INTERRUPTED BY CROMWELL AND TOWER GUARDS.
+BALDRICK IS INTERRUPTED BY CROMWELL AND A ROUNDHEAD.
 
 CROMWELL
 Good evening, citizen. I am Oliver Cromwell. My men have surrounded your house and I am looking for royalist scum.
@@ -120,7 +153,7 @@ ROUNDHEAD
 Men! Come in from the cold, will you!
 
 CROMWELL
-Now, we should all have a cup of milk by your fireside.
+Now, we shall all have a cup of milk by your fireside.
 
 BALDRICK
 All right, but don't touch the purple cup.
@@ -218,7 +251,7 @@ BALDRICK
 Something wrong, sir?
 
 EDMUND
-Yes, Baldrick. Yes, there is. Don't you realise if the King dies we royalists are doomed. We will enter a hideous age of puritanism that'll close all the theatres... lace handkerchiefs for men will be illegal, and I won't be able to find a friendly face to sit on this side of Boulogne. If they so much as suspect our loyalties, our property will be forfeit and we'll be for the chop.
+Yes, Baldrick. Yes, there is. Don't you realise if the King dies we royalists are doomed. We will enter a hideous age of puritanism; they'll close all the theatres... lace handkerchiefs for men will be illegal, and I won't be able to find a friendly face to sit on this side of Boulogne. If they so much as suspect our loyalties, our property will be forfeit and we'll be for the chop.
 
 BALDRICK
 Oh, I love chops.
@@ -279,7 +312,7 @@ EDMUND
 Really...
 
 KING CHARLES
-Yes. On the other hand, of course, I don't want my head cut off... Er, it's a question of balance, isn't it? like with so many things.
+Yes. On the other hand, of course, I don't want my head cut off... Er, it's a question of balance, isn't it? Like with so many things.
 
 EDMUND
 Shut up - with the greatest respect - Your Majesty.
@@ -290,7 +323,7 @@ Thank you.
 EDMUND
 They will never find an executioner, and if they do, may my conjugal dipstick turn into a tennis racket.
 
-A KNOCK AT THE DOOR. EDMUND COVERS HIS HEAD. A GUARD DELIVERS A MESSAGE TO EDMUND.
+A KNOCK AT THE DOOR. EDMUND COVERS HIS HEAD. A FOOTMAN DELIVERS A MESSAGE TO EDMUND.
 
 FOOTMAN
 A message for the King.
@@ -315,7 +348,7 @@ BALDRICK SINGS; CHOPS AT A FISH HEAD.
 
 BALDRICK
 (shout-singing)
-"There's a tavern in the town - IN THE TOWN!"
+~There's a tavern in the town - IN THE TOWN!
 
 EDMUND
 For God's sake, stop that, Baldrick! It's bad enough having one's life in utter ruins without being serenaded by a moron with all the entertainment value of a tap-dancing oyster.
@@ -418,7 +451,7 @@ BALDRICK
 Why not?
 
 EDMUND
-Because, once you cut it off, you have to hold it up in front of the crowd and say, "This is the head of a traitor," at which point, they will shout back, "No it's not; it's large pumpkin with a pathetic moustache drawn on it."
+Because, once you've cut it off, you have to hold it up in front of the crowd and say, "This is the head of a traitor," at which point, they will shout back, "No, it's not; it's a large pumpkin with a pathetic moustache drawn on it."
 
 BALDRICK
 I suppose it's not one hundred percent convincing.
@@ -448,14 +481,13 @@ It was a thousand pounds, actually, sir. Plus tip!
 HE HOLDS UP A PURSE OF MONEY... WHICH EDMUND TAKES.
 
 EDMUND
-Well, I suppose somebody's got to do it, hadn't they! And if it's going to be done, it's got to be done in a single stroke by someone who actually owns an axe. We don't want you hacking away at it all afternoon with that cheap pen-knife of yours. It would be so embarrassing to have King Charles staggering around Hampton Court tomorrow morning with his neck flapping like a fish's gills.
+Well, I suppose somebody's got to do it, haven't they! And if it's going to be done, it's got to be done in a single stroke by someone who actually owns an axe. We don't want you hacking away at it all afternoon with that cheap pen-knife of yours. It would be so embarrassing to have King Charles staggering around Hampton Court tomorrow morning with his neck flapping like a fish's gills.
 
 BALDRICK
 Sir, you don't mean...?
 
 EDMUND
 Yep - I'm doing it. Lend me your costume, then go metely to the King and inform him that Sir Edmund Blackadder cannot be with him tomorrow.
-
 And make sure you think up a *bloody* good excuse.
 
 .SCENE 6 - KING'S BEDCHAMBER, TOWER OF LONDON
@@ -529,9 +561,8 @@ KING CHARLES
 What ballad is that?
 
 EDMUND
-(sings)
-"The Earl he had a thousand sovereigns, hey nonny no!
-He gave them all away to the man with the axe ... oh!"
+~The Earl he had a thousand sovereigns, hey nonny no!
+~He gave them all away to the man with the axe ... oh!
 
 KING CHARLES
 (looking at his purse)
@@ -592,7 +623,7 @@ No, no. After you.
 EDMUND
 Er, yeah, right, yes...
 (thinking)
-Er, oh yes! Yes, right! and it's a very good plan! It's a staggering, bowel-shatteringly good plan!
+Er, oh yes! Yes, right! And it's a very good plan! It's a staggering, bowel-shatteringly good plan!
 
 >TEN MINUTES LATER.<
 
@@ -613,7 +644,7 @@ EDMUND (O.S.)
 This is the head of a traitor!
 
 CROWD (O.S.)
-No it's not; it's a huge pumpkin with a pathetic moustache drawn on it!
+No, it's not; it's a huge pumpkin with a pathetic moustache drawn on it!
 
 EDMUND (O.S.)
 Oh yes - so it is! Sorry! I'll try again.
@@ -661,7 +692,7 @@ THE POUNDING CONTINUES.
 EDMUND
 Fortunately, I'm not a man of honour.
 
-TOSSES THE BABY TO BALDRICK; PULLS OFF HIS LONG BLACK HAIR TO REVEAL SHORT BLOND HAIR; REMOVES HIS MOUSTACHE AND BEARD.
+EDMUND TOSSES THE BABY TO BALDRICK; PULLS OFF HIS LONG BLACK HAIR TO REVEAL SHORT BLOND HAIR; REMOVES HIS MOUSTACHE AND BEARD.
 
 A ROUNDHEAD BREAKS IN AND ENTERS.
 
@@ -669,10 +700,17 @@ EDMUND
 (to Roundhead)
 Thank God you've come!
 (pointing at Baldrick)
-Seize the royalist scum!!!
+Seize the royalist scum!
 
 THE ROUNDHEAD, RAPIER DRAWN, MENACES BALDRICK, WITH THE BABY DANGLING FROM ITS SWADDLING.
 
 >FADE TO SEPIA.
 
-ENDING THEME TUNE. END CREDITS BEGIN.
+ENDING THEME TUNE.
+
+/*
+CLOSING CREDITS - 3 December 2026
+STATUS: UNVERIFIED / NOT TRANSCRIBED
+
+Targeted OCR at 14:56, 14:59, 15:02 and 15:04 found no reliable closing-credit text in the supplied MKV. The archived Ron O'Dell transcript has no closing-credit block. No credits have been invented; the title-page production names are not verified screen credits.
+*/

@@ -7,49 +7,1043 @@ Credit: produced by
 Author: Sophie Clarke-Jervoise
 Credit: music by
 Author: Howard Goodall
-Source: Tiger Aspect / Sky / BBC / New Millennium Experience Company (reported)
-Notes: Millennium Dome Skyscape presentation: 31 December 1999 (reported).
-    Television transmissions reported: Sky One, 1 October 2000; BBC One, 21 April 2002.
-    Outline assembled from published online descriptions; no recording in this folder.
-    This is not a word-for-word transcript. Obtain and check an authorised local recording before adding dialogue.
+Source: Tiger Aspect / New Millennium Experience Company / Blackadder Films / Baldrick Dodgy Catering Co. / Sky Television (BFI catalogue)
+Notes:
+    UNOFFICIAL TRANSCRIPTION - ASSEMBLED FROM AVAILABLE SOURCES AS OF 3 DECEMBER 2026
+    STATUS: SOURCE-ASSEMBLED / NOT RECORDING-VERIFIED; NO LOCAL RECORDING IS PRESENT
+    Millennium Dome SkyScape presentation: 31 December 1999 (reported; see unresolved date discrepancy in transcription notes)
+    Sky One showing: 1 October 2000 (reported)
+    BBC One showing: 21 April 2002, 20:55 (BBC programme record)
+    Source transcript identified by rev 0.5: SPECIALS/Blackadder-Back-and-Forth/archived-originals/blackadder-back-and-forth-subtitle-digitaldistractions.srt
+    The fan subtitle and secondary sources are assembly evidence, not primary verification.
 
 /*
 BLACKADDER TRANSCRIPTION SET - SPECIAL 04
 ITEM: Blackadder: Back & Forth
 SET VERSION: 1.2
-FILE REV: 0.1
-DATE: 1 December 2026
-STYLE GUIDE: docs/fountain-style-guide.md (version 2.0)
-STATUS: SOURCE-BASED SCENE OUTLINE ONLY; DIALOGUE AND PERFORMANCE NOT TRANSCRIBED.
+FILE REV: 0.6
+DATE: 3 December 2026
+STATUS: source-assembled / not recording-verified
+STYLE GUIDE: docs/fountain-style-guide.md (version 2.1)
 */
 
-= On New Year's Eve 1999, Lord Blackadder claims to have built a time machine and bets his guests he can retrieve historical objects. The machine works, sending Blackadder and Baldrick into the past. Their meddling alters history, so they travel again to restore the timeline before returning to the party.
+= On New Year's Eve 1999, Lord Blackadder claims to have built a time machine and bets his guests £10,000 each that he can retrieve historical objects. The machine works. Their meddling alters history, so they travel again to restore the timeline before returning to the party.
 
 /*
-TRANSCRIPTION NOTES - 1 DECEMBER 2026
-- Outline created from the online sources listed in the accompanying synopsis and cast files.
-- Scene labels and descriptions are provisional; check the selected release against the recording.
-- No dialogue has been copied from online transcript pages.
-- No audio or end-credit verification has been performed.
-- Special 04: Rowan Atkinson is reported as an additional writer by some databases; check the chosen release credits.
+TRANSCRIPTION NOTES - 3 DECEMBER 2026
+- Cleaned from composite rev 0.5 only. Dialogue, scene order, uncertain readings and credit phrasing are retained; no audio/video verification was performed.
+- The original composite is preserved unaltered at special-04-Back-and-Forth/archived-originals/special-04-back-and-forth-composite.fountain.
+- Source action formerly isolated in boneyards in scenes 13, 18, 19 and 21 is visible action here, with wording unchanged. Scene 22 retains its three montage units without adding scene numbers.
+- The 31 December 1999 Dome presentation date is reported in the inherited research, but the BFI work history says projection at Skyscape was from 1 January 2000; in70mm also gives 1 January 2000 as the world premiere. The exact first presentation remains unresolved.
+- British Comedy Guide reports the Sky One showing as 1 October 2000. The BBC programme record lists BBC One on 21 April 2002 at 20:55 and a later showing on 31 December 2003 at 00:55.
+- Closing credits are archived from rev 0.5 and cross-checked only against the sources below; they are not verified against the screen. No cut, aspect-ratio or laugh-track identification has been made.
+
+OFFICIAL SOURCES CHECKED
+- BFI Collections Search, work 539655, including its expanded Credits, Cast and Release/TV views: https://collections-search.bfi.org.uk/web/Details/ChoiceFilmWorks/150536533
+  Supports the 1999 copyright year, production companies, synopsis, Paul Weiland, Sophie Clarke-Jervoise, Richard Curtis and Ben Elton, Howard Goodall, Giles Underwood, and the principal cast/crew names. It does not establish the inherited 31 December 1999 presentation date.
+- BBC Programmes, Blackadder Back and Forth: https://www.bbc.co.uk/programmes/p00bf6kr
+  Supports the Millennium Dome synopsis and BBC One showings on 21 April 2002 at 20:55 and 31 December 2003 at 00:55.
+- BBC programme JSON record: https://www.bbc.co.uk/programmes/p00bf6kr.json
+  Records first_broadcast_date as 2002-04-21T20:55:00+01:00 for the BBC One programme record.
+
+SECONDARY-SOURCE LEDGER - ASSEMBLY EVIDENCE ONLY
+- British Comedy Guide: https://www.comedy.co.uk/tv/blackadder/episodes/2000/1/ - Sky One, 1 October 2000; BBC One, 21 April 2002; secondary broadcast commentary.
+- Blackadder Hall (unofficial fan site): https://www.blackadderhall.com/specials/blackadder-back-and-forth.html - Dome/Skyscape background and joint-venture account; no specific presentation date on the fetched page.
+- in70mm, Issue 60 (March 2000), credits assembled by Thomas Hauerslev: https://in70mm.com/presents/1963_blow_up/titel/b/blackadder/blackadder/index.htm - secondary production/presentation record; reports 1 January 2000.
+- Fan subtitle identified in rev 0.5 as blackadder-back-and-forth-subtitle-digitaldistractions.srt: dialogue assembly evidence only; not independently checked in this pass.
 */
 
 /*
 DRAMATIS PERSONAE
-No dialogue cues transcribed. See the accompanying cast reference for source-reported performers and roles.
+BLACKADDER: Lord Edmund Blackadder / King Edmund III (Rowan Atkinson)
+BALDRICK: Baldrick / Prime Minister Baldrick (Tony Robinson)
+MELCHETT: Melchett (Stephen Fry)
+DARLING: Darling (Tim McInnerny)
+GEORGE: George Bufton-Tufton (Hugh Laurie)
+ELIZABETH: Lady Elizabeth / Queen Elizabeth I (Miranda Richardson)
+NURSIE: Nursie (Patsy Byrne)
+SHAKESPEARE: William Shakespeare (Colin Firth)
+ROBIN: Robin Hood (Rik Mayall)
+MERRY MEN: Robin Hood's Merry Men (group cue; ensemble performers unverified)
+MARIAN: Maid Marian / Queen Marian of Sherwood (Kate Moss)
+NAPOLEON: Napoleon (Simon Russell Beale)
+WELLINGTON: Duke of Wellington (Stephen Fry)
+NAPOLEON (O.S.): Napoleon, off-screen (Simon Russell Beale)
+BLACKADDICUS: Centurion Blackaddicus (Rowan Atkinson)
+MELCHIUS: General Flavius Melchius (Stephen Fry)
+BALDRICUS: Legionary Baldricus (Tony Robinson)
+GEORGIUS: Consul Georgius (Hugh Laurie)
+ALL: Dinner guests (group cue; see individual character cues)
+REPORTER (V.O.): Royal reporter (Jennie Bond)
+GILES UNDERWOOD (V.O.): Closing title song (Giles Underwood; BFI catalogue credit, not screen-verified)
 */
 
-.SCENE 1 - BLACKADDER HALL - NEW YEAR'S EVE 1999
-Blackadder hosts a dinner party and wagers that his supposed time machine can retrieve objects from history.
-.SCENE 2 - CRETACEOUS PERIOD
-The machine unexpectedly works. Blackadder and Baldrick encounter a dinosaur and struggle to escape.
-.SCENE 3 - ELIZABETHAN COURT
-They arrive during Elizabeth I's reign; the Queen mistakes Blackadder for an ancestor and demands a gift.
-.SCENE 4 - SHAKESPEARE'S LONDON
-Blackadder encounters Shakespeare; the pair escape from pursuers and return to the machine.
-.SCENE 5 - SHERWOOD FOREST
-Blackadder and Baldrick meet Robin Hood and his companions.
-.SCENE 6 - WATERLOO - 1815
-Their actions threaten the outcome of the battle and the history that follows.
-.SCENE 7 - BLACKADDER HALL - NEW YEAR'S EVE 1999
-The travellers return to a changed present, then attempt to repair the timeline and settle the wager.
+.SCENE 1 - MONTAGE - VARIOUS
+
+STILLS AND PAINTINGS OF BRITISH HISTORY, EACH DOCTORED TO CONTAIN A BLACKADDER: HASTINGS; A COLONIAL DOORWAY IN THE PRESENCE OF QUEEN VICTORIA, WITH BLACKADDER IN INDIAN DRESS; A SECOND WORLD WAR BATTLEFIELD BESIDE CHURCHILL; A THATCHER RALLY. NO DIALOGUE. FULL ORCHESTRAL VERSION OF THE BLACKADDER THEME.
+
+> OPENING CREDITS
+
+.SCENE 2 - BLACKADDER HALL, DINING ROOM - NIGHT
+
+A CHRISTMAS TREE. BLACKADDER AT THE HEAD OF THE TABLE WITH ELIZABETH, MELCHETT, DARLING AND GEORGE. BALDRICK SERVES, WEARING AN APRON AND NOTHING ELSE.
+
+BLACKADDER
+Well, isn't this splendid, and absolutely tuffty (tuffty?)! New Year's Eve, 1999. A new century, and a new millennium. Let's drink a great big slurpy (slurpy?) toast - to peace and understanding around the globe.
+
+ALL
+Bravo!
+
+BLACKADDER
+After all, if history teaches us anything, it is that, in the words of St Burt: "What the world needs now is love, sweet love."
+
+MELCHETT
+What total codswallop! If history has taught us anything, it is that the story of man is one long round of death and torture and burning people as witches, just because they got a wart.
+
+BLACKADDER
+I'm sorry about the food, by the way. Unfortunately my cook got invited to an orgy at Delia Smith's house, and so our chef for this evening is the man who cleans out the septic tank. Baldrick!
+
+BALDRICK
+My lord?
+
+BLACKADDER
+God save us.
+
+BALDRICK
+I trust you are all enjoying your food?
+
+BLACKADDER
+No, not actually, Baldrick. What is this we're eating?
+
+DARLING
+It tastes as if someone with a bad chest cold has taken two spoonfuls of Benylin to loosen the phlegm and then coughed all over an avocado.
+
+BALDRICK
+Well, funny you should say that, sir, because -
+
+BLACKADDER
+Yes, all right, Baldrick, yes, thank you. You may go now. I believe you have some other duties to attend to.
+
+BALDRICK
+Oh, yes. Excuse me, please, everybody.
+
+.SCENE 3 - BLACKADDER HALL, DINING ROOM - CONTINUOUS
+
+BLACKADDER
+Now. Where were we?
+
+GEORGE
+We were jolly well toasting the future.
+
+BLACKADDER
+Yes. And I suppose it might also be a perfect time to look to the past.
+
+DARLING
+How on earth can someone look at the past? You can't see something that has already happened. Unless you are on the toilet.
+
+MELCHETT
+Good point, Bish.
+
+DARLING
+Yes, or unless one has got a time machine. How likely is that?
+
+BLACKADDER
+Well - very likely, actually, Darling. Because I've just built one.
+
+MELCHETT
+Stuff and nonsense! I've heard some rubbish in my time - every time I open my mouth, as a matter of fact - but a time machine? It is just cobblers!
+
+BLACKADDER
+I can assure you it is not. This is the original sketchbook by Leonardo da Vinci. And in the last year I myself have built a time machine, to his exact specifications.
+
+HE RISES.
+
+BLACKADDER
+Ladies and gentlemen: the greatest breakthrough in travel since Mr Rodney Tricycle thought to himself, "I'm bored with walking, I think I'll invent a machine with three wheels and a bell and name it after myself." Behold the time machine!
+
+.SCENE 4 - BLACKADDER HALL, CELLAR - CONTINUOUS
+
+A CARRIAGE-CLOCK CABINET WITH A FRUIT-MACHINE DIAL. MELCHETT, DARLING, GEORGE AND ELIZABETH FOLLOW BLACKADDER DOWN.
+
+MELCHETT
+Well, glaze my nipples and call me Rita!
+
+DARLING
+It can't be real, Blackadder. It's a practical joke, surely.
+
+BLACKADDER
+Certainly not. When was the last time I played a practical joke?
+
+DARLING
+Well, there was the time you said you were dying of kidney failure and I donated one of my kidneys to save your life, and then you said it was an April fool and we had to throw my kidney away.
+
+BLACKADDER
+Well, yes, there has been the odd hilarious practical joke, but not this time. This is a working time machine. And to prove it, I suggest a wager. I will bet you each ten thousand pounds that I can travel through time and bring back any item of historical interest which you choose to nominate. Darling?
+
+DARLING
+Oh, yes, all right. If you can travel through time, I'll pay up - so long as you bring back a genuine Roman centurion's helmet.
+
+BLACKADDER
+Very well. A Roman centurion's helmet.
+
+GEORGE
+Leave it, it's much too easy! What about the actual Wellingtons, actually worn by Wellington on the day he won the Battle of Waterloo?
+
+BLACKADDER
+Lady Elizabeth would like the actual Wellingtons worn by the Duke of Wellington on the day he won the Battle of Waterloo. Anyone else?
+
+MELCHETT
+Oh, yes! I've got one! I want you to get - oh, I'd like to see you get your hands on these - an ancient, reeking, stinking pair of two-hundred-year-old underpants. Eighteenth-century botty-huggers, that's the ticket!
+
+BLACKADDER
+Very well. I should be on my way. It will, of course, take no time at all, at your time. I shall merely step in, there will be a momentary shuddering, and I will emerge triumphant. Farewell, dear friends!
+
+HE STEPS IN AND SHUTS THE DOOR.
+
+.SCENE 5 - TIME MACHINE - CONTINUOUS
+
+BALDRICK IS WAITING WITH A HOLDALL.
+
+BLACKADDER
+Well done, Baldrick. This is very impressive. I'm sorry I didn't have the time to build it myself.
+
+BALDRICK
+Don't worry, my lord, I followed Mr da Vinci's instructions to the letter.
+
+BLACKADDER
+Even though you can't actually read.
+
+BALDRICK
+That's right, my lord. But I have done a lot of Airfix models in my time.
+
+HE PRODUCES THE PROPS.
+
+BALDRICK
+Right - here's the centurion's helmet. And the boots. Excellent. The underpants - where are the underpants? Oh, here you are, my lord. They're my very best pair, and coincidentally also my very worst.
+
+BLACKADDER
+So they are, in fact, your only pair of underpants.
+
+BALDRICK
+That's right, my lord.
+
+BLACKADDER
+Just drop it in the bag. Oh my God. Right, let's get this stuff going, shall we?
+
+BALDRICK
+Right, my lord.
+
+BLACKADDER WORKS THE DIALS AND ROCKS THE CABINET.
+
+BLACKADDER
+Make it look real. The best New Year's Eve prank ever. Here we go. You hide there. Forty thousand pounds, here I come.
+
+.SCENE 6 - CRETACEOUS PLAIN - DAY
+
+THE DOORS OPEN ON FERN AND STEAM. SOMETHING ENORMOUS MOVES.
+
+BLACKADDER
+Interesting.
+
+BALDRICK
+What's happening, my lord?
+
+BLACKADDER
+Well -
+
+A TYRANNOSAURUS REX. THEY RETREAT, THROWING PROPS.
+
+BLACKADDER
+For God's sake, do something, Baldrick! Something useful! Come on, get something, just throw - shoo, go on, go away! Sod off!
+
+BALDRICK
+Him! Not me!
+
+BLACKADDER
+The underpants. Try the underpants.
+
+BALDRICK HOLDS THEM UP.
+
+BALDRICK
+Sniff my skids!
+
+THE DINOSAUR SNIFFS, KEELS OVER, DEAD.
+
+BLACKADDER
+Fascinating. One of history's great mysteries solved: the dinosaurs were, in fact, wiped out by your pants.
+
+.SCENE 7 - TIME MACHINE - CONTINUOUS
+
+BLACKADDER
+Well, Baldrick, this is a turn-up for the books. You have built a working time machine, and are now, therefore, rather surprisingly, the greatest genius who ever lived.
+
+BALDRICK
+Thank you very much, my lord.
+
+BLACKADDER
+Right, let's get out of here, shall we?
+
+BALDRICK
+No problem, my lord.
+
+BLACKADDER
+Can you set the dates, so we can get home?
+
+BALDRICK
+Yes. I just turn that there, pull that there, then we set that there, pull this lever like that - and the date should come up. But unfortunately it doesn't, because I was going to write the numbers on in felt-tip pen but I never got around to it.
+
+BLACKADDER
+Right. So the date we're heading for is two watermelons and a bunch of cherries.
+
+BALDRICK
+That is right, my lord.
+
+BLACKADDER
+In other words, we can't get home.
+
+BALDRICK
+Not as such.
+
+BLACKADDER
+Excellent. Rather a spectacular return to form after the genius moment, Baldrick. Still - I think someone with common sense ought to be able to resolve this. All we've got to do is put these controls back to where they were when we first set off. I think that was about there, and here, and here, there. And that should get us home.
+
+.SCENE 8 - BLACKADDER HALL, CELLAR - NIGHT - 1599
+
+THE DOORS OPEN ON THE SAME CELLAR, EMPTY. BLACKADDER CLIMBS THE STAIRS.
+
+BLACKADDER
+Excellent. You threw away our winning items, but at least we're home. Typical. They must have got bored and gone back for pudding. Right - you are not going to believe this, but -
+
+.SCENE 9 - BLACKADDER HALL, DINING ROOM - CONTINUOUS
+
+QUEEN ELIZABETH I AT THE TABLE WITH LORD MELCHETT AND NURSIE.
+
+ELIZABETH
+Ah. Lord Blackadder. You are wearing very weird clothes. You are looking rather old and ugly, actually.
+
+BLACKADDER
+Is that right?
+
+ELIZABETH
+Of course it's right. I'm always right.
+
+MELCHETT
+Melchy?
+
+ELIZABETH
+Mam?
+
+MELCHETT
+Edmund has been very cheeky. Shall I have him lowered, or chop his ugly head off?
+
+ELIZABETH
+Well, one hates to be harsh, mam, but I do think a bit of choppy-choppy is the only apt reaction.
+
+MELCHETT
+Very well. Kill him!
+
+ELIZABETH
+Unless, of course, Eddy, you've got a present for me.
+
+BLACKADDER
+A present? Yes, certainly, Your Majesty. A present.
+
+ELIZABETH
+Quickly! I'm getting bored now.
+
+HE SEARCHES HIS POCKETS.
+
+BLACKADDER
+Oh, yes. Now - now, these may not look much.
+
+ELIZABETH
+They don't.
+
+BLACKADDER
+No, but - well - let's say, let's say that there was a place where you could buy absolutely everything.
+
+ELIZABETH
+We already have those, Blackadder, and they are called markets.
+
+BLACKADDER
+Right. Well, imagine that, but times ten. As it were, a supermarket. Now, if you gave someone at one of these supermarkets this, he would give you some bonus points, which would mean that once a month you could buy a tin of baked beans at half the normal price.
+
+ELIZABETH
+Kill him!
+
+BLACKADDER
+No! There must be - oh.
+
+HE DROPS A ROLL OF POLOS. SHE POINTS.
+
+ELIZABETH
+What are they?
+
+BLACKADDER
+Oh, they are just sort of - sweets. Minty things.
+
+ELIZABETH
+I want one!
+
+BLACKADDER
+Yes, Your Majesty.
+
+SHE TAKES ONE.
+
+ELIZABETH
+Oh. It's got a hole in it.
+
+BLACKADDER
+No, they're meant to be like that. That is how they're made.
+
+ELIZABETH
+Blacky, you are so naughty! It's the tastiest thing in the history of the world! Try one, Melchy!
+
+MELCHETT
+What do you think?
+
+NURSIE
+Yes indeed, mam, it's most pleasant.
+
+ELIZABETH
+This is incredible, because, Melchy, your mouth usually smells so badly, as if you have eaten a whole stew (stew?) for breakfast.
+
+MELCHETT
+Well, I am aware I have a less than orthodox mouthal odour, mam, yes.
+
+ELIZABETH
+Yes, well, you don't smell like that any more. You smell absolutely yummy now - and that stank (stank?) like a turd. Aww, what a pity. Well done, Blacky. Here, take this, you sexy blood (blood?).
+
+SHE GIVES HIM HER CROWN.
+
+ELIZABETH
+Now go forth and bring back lots more minty things, in the next five minutes, or I come after you and crush your skull like an egg.
+
+BLACKADDER
+Certainly, Your Majesty. I'll be right back, thank you very much.
+
+.SCENE 10 - BLACKADDER HALL, CORRIDOR - CONTINUOUS
+
+BLACKADDER COLLIDES WITH WILLIAM SHAKESPEARE, SCATTERING MANUSCRIPTS. HE HELPS GATHER THEM, AND SEES A TITLE PAGE.
+
+BLACKADDER
+Oh, I'm so sorry. I am sorry. Wait a minute - you're not -
+
+SHAKESPEARE
+Will Shakespeare, yes. And don't say it, I know you hated Two Gentlemen of Verona. This one is much better.
+
+BLACKADDER
+Bugger my giddy aunt. You couldn't just sign something for me, could you?
+
+SHAKESPEARE
+Oh, certainly.
+
+BLACKADDER
+Sorry, it's just a biro. Thank you. Oh - and just one more thing.
+
+SHAKESPEARE
+Yes?
+
+BLACKADDER PUNCHES HIM DOWN.
+
+BLACKADDER
+That is for every schoolboy and schoolgirl for the next four hundred years. Have you any idea how much suffering you are going to cause? Hours spent at school desks trying to find one joke in A Midsummer Night's Dream. Years wearing stupid tights in school plays, saying things like "What ho, my lord" and "Oh, look, here comes Othello, talking total crap as usual." Oh - and that is for Ken Branagh's endless, uncut, four-hour version of Hamlet.
+
+SHAKESPEARE
+Who's Ken Branagh?
+
+BLACKADDER
+I'll tell him you said that. And I think he'll be very hurt. Right, let's get out of here, Baldrick.
+
+.SCENE 11 - TIME MACHINE - CONTINUOUS
+
+BLACKADDER
+By the way, if we are lucky enough to get out of this alive, remind me to kill you, will you?
+
+BALDRICK
+Oh, all right, my lord.
+
+BLACKADDER
+Now - it was down here when we met with the dinosaur, and it's in the middle now, so why don't we try it here? That should do the trick.
+
+.SCENE 12 - SPACE - CONTINUOUS
+
+THE DOORS OPEN ON A STARFIELD AND A BATTLE: CAPITAL SHIPS, LASER FIRE, FIGHTERS STREAKING PAST.
+
+BLACKADDER
+Hm. Yes. As I suspect - it was a little too far forward. Back! Back! Back!
+
+.SCENE 13 - SHERWOOD FOREST - DAY
+
+EMPTY WOOD. THEN NETTING, SHOUTING, MEN IN GREEN.
+
+BLACKADDER
+Oh dear. You think it's safe?
+
+BALDRICK
+I don't know.
+
+BLACKADDER
+Does this look like a dangerous place to you, Baldrick? This empty wood?
+
+ROBIN HOOD DROPS IN FRONT OF THEM.
+
+ROBIN
+Well, well, what have we here, my tough band of freedom fighters, who have good muscles and are gay? Oh God. Look, lads - we've captured Lord Blackadder!
+
+BLACKADDER
+Wait a minute. Aren't you Robin Hood?
+
+ROBIN
+Am I Robin Hood? Is Will Scarlet a poof in tights? Is Friar Tuck a fat tub of lard with a ridiculous haircut? Is Maid Marian a hot little honey with thighs like two halves of a nutcracker? Yes, I am.
+
+BLACKADDER
+Oh, yes. It's nice to meet you at last, because there is one question I've always wanted to ask you.
+
+ROBIN
+Fire away! One final question before I impale you with my magnificent weapon - and I'm not talking about my enormous -
+
+BLACKADDER
+Yes, yes, I know you're not.
+
+ROBIN
+Yes, all right, sorry.
+
+BLACKADDER
+What puzzles me is this. You rob from the rich.
+
+ROBIN
+Yes! That's right, yeah.
+
+BLACKADDER
+And then, when you rob the rich, you give it all to the poor.
+
+ROBIN
+I love giving it to the poor!
+
+BLACKADDER
+Now, that is the bit I don't understand. You men risk your lives in combat.
+
+ROBIN
+Yes!
+
+BLACKADDER
+You risk certain death if you're caught.
+
+ROBIN
+Yes?
+
+BLACKADDER
+You live here, in this forest, in total squalor. I mean, I hate to think what the toilet facilities are like around here.
+
+ROBIN
+Not very nice, actually.
+
+BLACKADDER
+And yet you still give every single penny to these so-called poor, who just sit on their backsides all day -
+
+ROBIN
+Shut up now!
+
+BLACKADDER
+- laughing at you, saying, "Oh, we don't need to go to work today, Robin Hood and his Merry Men will be along in a minute with a big pile of cash."
+
+ROBIN
+I said shut up!
+
+BLACKADDER
+I'm surprised they don't call you Robin Hood and His Bunch of Complete Lunatics.
+
+ROBIN
+Right, that's it! Shoot him, boys! I'm great and he is not!
+
+MERRY MEN
+Robin Hood and his Band of Merry Morons. Ready - aim -
+
+ROBIN
+Fire!
+
+ARROWS. ROBIN FALLS. BEAT.
+
+BLACKADDER
+Can I say that I think you made the right decision?
+
+MAID MARIAN STEPS OUT OF THE TREES.
+
+MARIAN
+So do I, gorgeous.
+
+MARIAN AND BLACKADDER GO OFF TOGETHER. ON RETURN HE IS STRAIGHTENING HIS COLLAR; BALDRICK IS BEAMING. BLACKADDER TAKES ROBIN'S HAT.
+
+.SCENE 14 - TIME MACHINE - CONTINUOUS
+
+BALDRICK
+Well, Maid Marian was pretty friendly.
+
+BLACKADDER
+So was Will Scarlet. Really nice guy. Still, the sooner we get home the better. We have started to affect history, and that is dangerous. We've already wiped out the dinosaurs and killed Robin Hood. God only knows what will happen next time.
+
+.SCENE 15 - FRENCH COMMAND POST - DAY - 1815
+
+NAPOLEON AT A MAP, DUC DE DARLING ATTENDING.
+
+DARLING
+My Lord Emperor, I'm the Duc de Darling, bringing news. The English have reached Waterloo.
+
+NAPOLEON
+Good! Prepare to attack.
+
+DARLING
+Very well. But - first, I would like to ask: why do we want to invade Britain in the first place? I mean, their wine is made of the pee-pee of cows, and their women all have big beards.
+
+NAPOLEON
+We invade, Darling, because the British think they are so tough. They think we French are sissies. They call us wets (wets?) and whoopsies and big girls' blouses.
+
+DARLING
+With respect, my Emperor, we are whoopsies. And we invented the tapestry, the souffle and the sweet liqueur. We will be slaughtered the minute we march up the hill.
+
+NAPOLEON
+Do not despair. It is my firm belief that God hates the British. He will intervene miraculously and send us a glorious victory on this field of Waterloo.
+
+DARLING
+Oh, bravo.
+
+NAPOLEON
+You wear a lovely uniform today, by the way.
+
+DARLING
+Oh, thank you, I think it works.
+
+.SCENE 16 - BRITISH LINES, WATERLOO - CONTINUOUS
+
+DUKE OF WELLINGTON WITH DUKE OF DARLING.
+
+DARLING
+Your Grace, the French are approaching.
+
+WELLINGTON
+Excellent. I have a superb plan which cannot fail, that will result in the complete destruction of the French army.
+
+DARLING
+Oh, splendid. Well, tell me at once, Your Grace, and I will spread the news to the troops.
+
+WELLINGTON
+Very well. The plan is - God, I'm brilliant - you know, I surprise myself sometimes, I really do. The plan is to allow the French to come within a hundred yards, and then - this is the completely original and brilliant part -
+
+DARLING
+Yes?
+
+WELLINGTON
+Then -
+
+THE TIME MACHINE DROPS OUT OF THE SKY ON TOP OF HIM.
+
+DARLING
+Your Grace! The Duke of Wellington is dead!
+
+NAPOLEON (O.S.)
+Whoops.
+
+DARLING
+Lads - without the plan, the day is lost.
+
+BLACKADDER STEPS OUT, PULLS THE BOOTS OFF THE BODY.
+
+BLACKADDER
+Pardon me. Thanks very much. Might as well try and win that cash anyway.
+
+.SCENE 17 - TIME MACHINE - CONTINUOUS
+
+BLACKADDER
+Why don't we try pressing this button? Well - fingers crossed.
+
+.SCENE 18 - HADRIAN'S WALL - DAY - ROMAN BRITAIN
+
+BLACKADDER
+What can you see, Balders?
+
+BALDRICK
+People in very short skirts, my lord.
+
+BLACKADDER
+Ah, excellent. The 1960s. At last we're getting close. I might stay a while, actually, for a bit of hippy free love. Not that free love would make a lot of difference to you, would it, Balders? I mean, what would a sheep do with money?
+
+BALDRICK
+No girls in skirts, my lord. Men.
+
+BLACKADDER
+Ah - sandals. Forty-three (43?).
+
+BALDRICK
+I think not, my lord.
+
+CENTURION BLACKADDICUS, LEGIONARY BALDRICUS, CONSUL GEORGIUS AND GENERAL MELCHIUS AT THE WALL.
+
+BLACKADDICUS
+We are facing a horde of ginger maniacs with wild goats nesting in their huge orange beards. Or, to put it another way: the Scots. And how does our inspired leader Hadrian intend to keep out this vast army of lunatics? By building a three-foot-high wall. A terrifying obstacle. About as frightening as a little rabbit with the word "boo" painted on its nose.
+
+MELCHIUS
+Oh, come now, centurion. I won't have that. This wall is a terrific defence mechanism.
+
+BLACKADDICUS
+Why? Surely you're not suggesting that a rabble of Scots could get the better of Roman soldiers?
+
+MELCHIUS
+Welcome, General. Splendid! Good to see you practising your English, soldiers. Beeeh-us!
+
+BLACKADDICUS
+Did you hear that, Balders?
+
+BALDRICUS
+Oh, I certainly did, our centurion.
+
+MELCHIUS
+Back to Rome at last. It is interesting. There appears to be a large orange hedge moving towards us.
+
+GEORGIUS
+That is not a hedge, Consul. That's the Scots.
+
+BALDRICUS
+Should we run, my lord?
+
+BLACKADDICUS
+Yes. Perhaps we could negotiate. Last one there gets hacked to pieces by Rod Stewart's great-great-grandfather!
+
+BLACKADDER SNATCHES A HELMET; THEY RUN FOR THE MACHINE. SCOTTISH HORDES CHARGE.
+
+.SCENE 19 - TIME MACHINE - CONTINUOUS
+
+BLACKADDER
+Let's get home, Baldrick.
+
+BALDRICK
+But we don't know where home is. We're doomed to float through time for all time. Woe is me.
+
+BLACKADDER
+Shut up, Baldrick. Shut up. There is one final thing to push that may be our salvation -
+
+HE PUSHES. IT IS A LOLLIPOP.
+
+BLACKADDER
+- or not. Because it is, in fact, a lollipop.
+
+BALDRICK
+Raspberry flavoured, my lord.
+
+BLACKADDER
+Oh God. I'm going to spend the rest of my life in a small wooden room with two toilets and the stupidest man in the world.
+
+BALDRICK
+Wait, my lord. Do not despair. For I have a cunning plan.
+
+BLACKADDER
+Can I say I'm not optimistic, Baldrick?
+
+BALDRICK
+To be quite frank, my lord, neither am I. My family have never been very good at plans.
+
+BLACKADDER
+So, with suitably low expectations - what is your cunning plan to get us home?
+
+BALDRICK
+Well, my lord, you know how, when people drown, their whole life flashes in front of them? So if you were to stick your head in a bucket of water and not bring it out again, then your whole life would flash in front of you, and you'd see where all the knobs and levers were when we first set off. And then, if you pulled your head out again just before you died, you could guide us home.
+
+BLACKADDER
+Baldrick, good plan. With perhaps just one tiny modification.
+
+BLACKADDER HOLDS BALDRICK'S HEAD IN THE MACHINE'S TOILET.
+
+BLACKADDER
+How's it going?
+
+BALDRICK
+I'm eighteen years old. I've just left nursery school.
+
+BLACKADDER
+Okie-dokie.
+
+BALDRICK
+I'm twenty-five. I'm back at nursery school. Got it.
+
+BLACKADDER
+Very good.
+
+BALDRICK
+I wish - I wish I'd flushed the loo first.
+
+BLACKADDER
+Oh, yes.
+
+.SCENE 20 - TIME MACHINE - LATER
+
+BALDRICK
+As we approach the end, my lord, what do you think we have learned on our great journey?
+
+BLACKADDER
+Good question, Baldrick. I suppose I have learned that I must buy you a much stronger mouthwash for Christmas this year. How about you?
+
+BALDRICK
+Oh, I don't know. I suppose I have learned that human beings have always been the same. Some nice, some nasty, some clever, some stupid. There is always a Blackadder, and there is always a Baldrick.
+
+BLACKADDER
+Yes. Very profound, Baldrick.
+
+BALDRICK
+Also, it occurs to me -
+
+BLACKADDER
+Oh God, there's not more, is there?
+
+BALDRICK
+- if you are in the right place at the right time, then every person has the power to go out and change the world for the better.
+
+BLACKADDER
+God, you really are as thick as clotted cream that's been left out by some clot until the clots are so clotted up you couldn't unclot them with an electric de-clotter, aren't you, Baldrick? Real change comes from huge social and economic things that individuals have no effect on. Unless you are a king, or a prime minister, or something.
+
+BALDRICK
+Oh, yes. I suppose they can make a difference. But for the rest of us, all we can do in life is try to make a bit of cash.
+
+BLACKADDER
+Which is what I intend to do right now.
+
+.SCENE 21 - BLACKADDER HALL, CELLAR - NIGHT - 1999
+
+THE DOORS OPEN. BLACKADDER STEPS OUT.
+
+GEORGE
+Good Lord, Blackadder, what happened there?
+
+DARLING
+Yes, everything went sort of - squiggly.
+
+BLACKADDER
+I have, in fact, returned from the past.
+
+GEORGE
+Oh, please. You jolly well don't expect us to believe that, Blackadder? Clearly that is all some sort of cheap conjuring trick.
+
+BLACKADDER
+On the contrary, Darling. Well - bravo, with big brass bells on. And as a little bonus - the crown of Queen Elizabeth the First of England.
+
+ELIZABETH
+It fits!
+
+GEORGE
+Well done, Blackadder! Well, tell me - all this stuff about changing history with time travel - you must have had to be damn careful.
+
+BLACKADDER
+Oh, I was. Very careful.
+
+MELCHETT
+So, Blackadder, tell us - did you hang out with any big-time celebs?
+
+BLACKADDER
+Well, yes, I was, actually. For example, this belongs to none other than Robin Hood.
+
+GEORGE
+Ha? Who?
+
+BLACKADDER
+Robin Hood.
+
+GEORGE
+Never heard of him. You'll have to do better than that, Blackadder.
+
+BLACKADDER
+Right. So you've never heard of Robin Hood?
+
+GEORGE
+No.
+
+BLACKADDER
+Well, this is the title page from Macbeth, signed by Shakespeare himself.
+
+GEORGE
+Oh, no, no, no. Come on, you've heard of Shakespeare. He's the fellow who invented the ballpoint pen.
+
+BLACKADDER
+Yes, well, I might have had an effect on one or two things, but nothing important.
+
+GEORGE
+Well, never mind, Blackadder. You certainly won your bet. So here it is - your ten thousand francs. And jolly well deserved, too.
+
+BLACKADDER
+What do you mean, francs?
+
+GEORGE
+What do you mean, "what do I mean, francs"?
+
+DARLING
+Surely you mean ten thousand pounds.
+
+GEORGE
+Pounds? We haven't used those for two hundred years. Not since the Emperor Napoleon won the Battle of Waterloo. Which reminds me - it's time for us to get to the television. Monsieur le President will be broadcasting from Versailles at any moment. Are you coming?
+
+BLACKADDER
+Oh, no. I might just go on one final little trip.
+
+MELCHETT
+Oh, no, don't go. You haven't had a bite of the delicious garlic pudding yet. After which I'm going to do a pretty-pretty ballet.
+
+MELCHETT LIFTS HIS SKIRT INTO A PLIE; DARLING IS IN A TUTU AND BALLET SLIPPERS. A GARLIC PUDDING ON THE TABLE.
+
+BLACKADDER
+Right. That is it. Come on, Balders. We've got to save Britain.
+
+.SCENE 22 - MONTAGE - REPAIRS
+
+A. BRITISH LINES, WATERLOO - DAY. WELLINGTON, ALIVE. BLACKADDER LEANS OUT OF THE MACHINE.
+
+BLACKADDER
+I thought I'd just drop in to wish you good luck with the battle. You can't lose.
+
+B. SHERWOOD FOREST - DAY. BLACKADDER, ARM ROUND ROBIN.
+
+BLACKADDER
+There is one question I've always wanted to ask you.
+
+ROBIN
+Yes?
+
+BLACKADDER
+How come you are so great?
+
+ROBIN
+Because I'm me.
+
+C. SHAKESPEARE'S LONDON - DAY. BLACKADDER, HAND ON HIS SHOULDER.
+
+BLACKADDER
+I'm a very big fan, Will.
+
+SHAKESPEARE
+Thank you.
+
+BLACKADDER
+Keep up the good work. King Lear - very funny.
+
+.SCENE 23 - BLACKADDER HALL, CELLAR - NIGHT
+
+THE DOORS OPEN ON THE RESTORED PRESENT.
+
+GEORGE
+Good Lord, Blackadder, what happened there?
+
+BLACKADDER HANDS OUT THE GOODS.
+
+BLACKADDER
+And here - a front page of Macbeth, signed by Shakespeare himself.
+
+ELIZABETH
+Oh my God!
+
+BLACKADDER
+That is better.
+
+GEORGE
+Well done, Blackadder! But what about this stuff about changing history through time travel - you must have had to be damn careful.
+
+BLACKADDER
+Oh, I was. Very, very careful.
+
+MELCHETT
+Intriguing thought, actually, isn't it? You know, the smallest thing can change history. Imagine if Wellington had died before the Battle of Waterloo - we would all be French. Or if someone hadn't invented deodorant, we would be smelling. The tiniest thing could affect the course of human history. Think what turmoil an unscrupulous person could wreak.
+
+BLACKADDER
+Yes. Could you excuse me for just five seconds?
+
+MELCHETT
+Yes. Absolutely.
+
+BLACKADDER
+Why don't you just go upstairs and watch television? I will be back very, very soon.
+
+GEORGE
+Splendid. But do hurry, Blackadder. Don't want to miss the big shindig at midnight.
+
+BLACKADDER
+Don't worry. I'll be back. Baldrick - I have a very, very, very cunning plan.
+
+BALDRICK
+Is it as cunning as a fox what used to be professor of cunning at Oxford University, but has moved on and is now working for the UN and the High Commission of International Cunning Planning?
+
+BLACKADDER
+Yes it is.
+
+BALDRICK
+That's cunning.
+
+BLACKADDER
+Right. Here goes.
+
+.SCENE 24 - BLACKADDER HALL, DRAWING ROOM - NIGHT
+
+THE FOUR GUESTS SETTLE IN FRONT OF THE TELEVISION WITH DRINKS.
+
+REPORTER (V.O.)
+And now the excitement is reaching fever pitch, as the final guest of honour arrives at the Dome. Many of the crowds have been here for up to thirty-six hours waiting for this moment, and I'm sure they won't be disappointed, as the great car sweeps into view. Because here, at last, is the King himself - King Edmund the Third, universally loved, ninety-eight per cent approval rating across the country. With him, his gorgeous new bride, Queen Marian of Sherwood, the nation's most famous beauty, beloved by all. And here to greet them is the Prime Minister - unmarried, of course, but now entering his fifth term of office. The relationship between the King and his First Minister particularly close nowadays, since the dissolution of Parliament two years ago. And what a great partnership these two have become, leading Britain magnificently into a prosperous and triumphant new millennium.
+
+ON THE SCREEN: BLACKADDER, CROWNED, IN A LIMOUSINE. HE HANDS OUT QUEEN MARIAN, THEN EMBRACES PRIME MINISTER BALDRICK. THEY WAVE AND GO INTO THE DOME. IN THE DRAWING ROOM, THE GUESTS STARE. BLACKADDER GLANCES TO CAMERA; BALDRICK WINKS.
+
+> END CREDITS
+
+> BLACKADDER BACK AND FORTH 2 <
+
+> COMING ... <
+
+> SUMMER 3000 <
+
+> BBC <
+
+SONG OVER THE CREDITS, LYRICS ON SCREEN WITH BLACKADDER'S HEAD AS A BOUNCING BALL, SUNG BY GILES UNDERWOOD:
+
+GILES UNDERWOOD (V.O.)
+~Let joy fill every Briton's heart,
+~For now the country's going to make it.
+~At last a King who looks the part,
+~At last a Queen who looks good naked.
+~Blackadder, Blackadder, a monarch with panache,
+~Blackadder, Blackadder, he's got a nice moustache.
+~Everything he wants he'll get,
+~The world is now Blackadder's oyster.
+~Most Prime Ministers are wet,
+~But Baldrick, he is even moister.
+~Blackadder, Blackadder, a dog who's got his bone,
+~Blackadder, Blackadder, a bastard on the throne.
+~Blackadder, Blackadder, his beard is neatly curled,
+~Blackadder, Blackadder - he's going to rule the world.
+
+/*
+CLOSING CREDITS - ARCHIVED FROM REV 0.5; NOT VERIFIED AGAINST SCREEN
+
+Cast in Order of Blackadderness
+
+All Blackadders . . . . . . . . . Rowan Atkinson
+All Baldricks . . . . . . . . . . Tony Robinson
+All Melchetts . . . . . . . . . . Stephen Fry
+All Georges . . . . . . . . . . . Hugh Laurie
+All Darlings . . . . . . . . . . Tim McInnerny
+All Elizabeths . . . . . . . . . Miranda Richardson
+Dinosaur . . . . . . . . . . . . Tyrannosaurus Rex
+Nursie . . . . . . . . . . . . . Patsy Byrne
+William Shakespeare . . . . . . . Colin Firth
+Robin Hood . . . . . . . . . . . Rik Mayall
+Maid Marian . . . . . . . . . . . Kate Moss
+Friar Tuck . . . . . . . . . . . Crispin Harris
+Napoleon . . . . . . . . . . . . Simon Russell Beale
+Wellington . . . . . . . . . . . Stephen Fry
+Scottish Hordes . . . . . . . . . Hordes of Scots
+Royal Reporter . . . . . . . . . Jennie Bond
+
+Make-up Designer . . . . . . . . Jan Sewell
+Costume Designer . . . . . . . . Hazel Pethig
+Production Designer . . . . . . . Andrew Howe-Davies
+Director of Photography . . . . . Tony Pierce-Roberts BSC
+Music Composed by . . . . . . . . Howard Goodall
+Editor . . . . . . . . . . . . . Guy Bensley
+Script Editor . . . . . . . . . . Emma Freud
+Executive Producers . . . . . . . Peter Bennett-Jones
+                                  Geoffrey Perkins
+*/
+
+> BBC <
